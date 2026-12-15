@@ -1,0 +1,64 @@
+{
+  "shortcuts": [
+    {
+      "shortcutId": "newMessage",
+      "label": "$string:shortcutNewMessageTitle",
+      "icon": "$media:pencil_plain",
+      "wants": [
+        {
+          "bundleName": "com.etspworks.InfomaniakMail.hmos",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "shortcut": "newMessage"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "search",
+      "label": "$string:searchAction",
+      "icon": "$media:search",
+      "wants": [
+        {
+          "bundleName": "com.etspworks.InfomaniakMail.hmos",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "shortcut": "search"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "contactCard",
+      "label": "$string:shortcutContactCardTitle",
+      "icon": "$media:qr_code",
+      "wants": [
+        {
+          "bundleName": "com.etspworks.InfomaniakMail.hmos",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "shortcut": "contactCard"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "support",
+      "label": "$string:shortcutSupportTitle",
+      "icon": "$media:circle_questionmark",
+      "wants": [
+        {
+          "bundleName": "com.etspworks.InfomaniakMail.hmos",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "shortcut": "support"
+          }
+        }
+      ]
+    }
+  ]
+}

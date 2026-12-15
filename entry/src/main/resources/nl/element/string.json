@@ -1,0 +1,3224 @@
+{
+ "string": [
+  {
+   "name": "settingsLanguageTitle",
+   "value": "Taal"
+  },
+  {
+   "name": "NSCameraUsageDescription",
+   "value": "De camera wordt gebruikt om een foto aan uw e-mail toe te voegen."
+  },
+  {
+   "name": "NSContactsUsageDescription",
+   "value": "Lokale contacten worden gebruikt om informatie over ontvangers weer te geven. We sturen ze NIET naar de server."
+  },
+  {
+   "name": "NSFaceIDUsageDescription",
+   "value": "Face ID wordt gebruikt om de applicatie te ontgrendelen."
+  },
+  {
+   "name": "NSPhotoLibraryAddUsageDescription",
+   "value": "Foto-toegang wordt gebruikt om afbeeldingen in uw fotobibliotheek op te slaan."
+  },
+  {
+   "name": "NSPhotoLibraryUsageDescription",
+   "value": "Foto-toegang wordt gebruikt om afbeeldingen in uw fotobibliotheek op te slaan."
+  },
+  {
+   "name": "accentColorBlueTitle",
+   "value": "Blauw"
+  },
+  {
+   "name": "accentColorPinkTitle",
+   "value": "Roze"
+  },
+  {
+   "name": "accentColorSystemTitle",
+   "value": "Systeemkleur"
+  },
+  {
+   "name": "acknowledgementMessage",
+   "value": "De afzender heeft om een leesbewijs gevraagd."
+  },
+  {
+   "name": "acknowledgementMessageSent",
+   "value": "Een leesbewijs is naar de afzender verzonden."
+  },
+  {
+   "name": "actionArchive",
+   "value": "Archiveren"
+  },
+  {
+   "name": "actionBlockSender",
+   "value": "Afzender blokkeren"
+  },
+  {
+   "name": "actionCancelSnooze",
+   "value": "Snooze annuleren"
+  },
+  {
+   "name": "actionCloseSummaryWindow",
+   "value": "Samenvattingsvenster sluiten"
+  },
+  {
+   "name": "actionDelete",
+   "value": "Verwijderen"
+  },
+  {
+   "name": "actionEditMenu",
+   "value": "Menu bewerken"
+  },
+  {
+   "name": "actionForward",
+   "value": "Doorsturen"
+  },
+  {
+   "name": "actionMarkAsRead",
+   "value": "Markeren als gelezen"
+  },
+  {
+   "name": "actionMarkAsUnread",
+   "value": "Markeren als ongelezen"
+  },
+  {
+   "name": "actionModifySnooze",
+   "value": "Snooze wijzigen"
+  },
+  {
+   "name": "actionMove",
+   "value": "Verplaatsen"
+  },
+  {
+   "name": "actionMoveToInbox",
+   "value": "Verplaatsen naar inbox"
+  },
+  {
+   "name": "actionNonSpam",
+   "value": "Rapporteren als geen spam"
+  },
+  {
+   "name": "actionPhishing",
+   "value": "Phishing melden"
+  },
+  {
+   "name": "actionPrint",
+   "value": "Afdrukken"
+  },
+  {
+   "name": "actionRename",
+   "value": "Hernoemen"
+  },
+  {
+   "name": "actionReply",
+   "value": "Beantwoorden"
+  },
+  {
+   "name": "actionReplyAll",
+   "value": "Allen beantwoorden"
+  },
+  {
+   "name": "actionReportDisplayProblem",
+   "value": "Weergaveprobleem melden"
+  },
+  {
+   "name": "actionShortMarkAsRead",
+   "value": "Gelezen"
+  },
+  {
+   "name": "actionShortMarkAsUnread",
+   "value": "Ongelezen"
+  },
+  {
+   "name": "actionShortSpam",
+   "value": "Spam"
+  },
+  {
+   "name": "actionShortStar",
+   "value": "Favorieten"
+  },
+  {
+   "name": "actionSnooze",
+   "value": "Snooze"
+  },
+  {
+   "name": "actionSpam",
+   "value": "Spam rapporteren"
+  },
+  {
+   "name": "actionStar",
+   "value": "Toevoegen aan favorieten"
+  },
+  {
+   "name": "actionSummarize",
+   "value": "Samenvatten"
+  },
+  {
+   "name": "actionUnstar",
+   "value": "Uit favorieten verwijderen"
+  },
+  {
+   "name": "actionViewInDark",
+   "value": "Weergeven in donker thema"
+  },
+  {
+   "name": "actionViewInLight",
+   "value": "Weergeven in licht thema"
+  },
+  {
+   "name": "activeFocusFilterTitle",
+   "value": "Mailboxen filteren"
+  },
+  {
+   "name": "addLinkTextPlaceholder",
+   "value": "Weer te geven tekst"
+  },
+  {
+   "name": "addUnknownRecipientAlreadyUsed",
+   "value": "Het e-mailadres wordt al gebruikt"
+  },
+  {
+   "name": "addUnknownRecipientInvalidEmail",
+   "value": "Het e-mailadres is ongeldig"
+  },
+  {
+   "name": "addUnknownRecipientTitle",
+   "value": "Een ontvanger toevoegen"
+  },
+  {
+   "name": "addressBookTitle",
+   "value": "Adresboek: %s"
+  },
+  {
+   "name": "aiButtonInsert",
+   "value": "Invoegen"
+  },
+  {
+   "name": "aiButtonRefine",
+   "value": "Verfijnen"
+  },
+  {
+   "name": "aiButtonRetry",
+   "value": "Opnieuw proberen"
+  },
+  {
+   "name": "aiDiscoveryDescription",
+   "value": "Vereenvoudig het schrijven van uw berichten met Kunstmatige Intelligentie."
+  },
+  {
+   "name": "aiDiscoveryTitle",
+   "value": "Schrijf uw e-mails met Euria"
+  },
+  {
+   "name": "aiErrorContextMaxTokenReached",
+   "value": "De e-mail waarnaar u antwoordt is te lang voor de AI om een reactie te genereren.\n\nVat samen wat u wilt zeggen om hulp te krijgen."
+  },
+  {
+   "name": "aiErrorMaxTokenReached",
+   "value": "Uw verzoek is te lang, maak het korter."
+  },
+  {
+   "name": "aiErrorTooManyRequests",
+   "value": "Te veel verzoeken in korte tijd. Even geduld."
+  },
+  {
+   "name": "aiErrorUnknown",
+   "value": "Er is een fout opgetreden. Als deze fout blijft optreden, neem dan contact op met onze helpdesk.\nBedankt voor uw geduld."
+  },
+  {
+   "name": "aiMenuEditRequest",
+   "value": "Mijn verzoek bewerken"
+  },
+  {
+   "name": "aiMenuExpand",
+   "value": "Uitbreiden"
+  },
+  {
+   "name": "aiMenuFriendlyWriting",
+   "value": "Vriendelijke schrijfstijl"
+  },
+  {
+   "name": "aiMenuRegenerate",
+   "value": "Een reactie opnieuw genereren"
+  },
+  {
+   "name": "aiMenuSeriousWriting",
+   "value": "Serieuze schrijfstijl"
+  },
+  {
+   "name": "aiMenuShorten",
+   "value": "Inkorten"
+  },
+  {
+   "name": "aiPromptAnswer",
+   "value": "Leg Euria uit hoe u hulp kunt krijgen bij het beantwoorden van deze e-mail."
+  },
+  {
+   "name": "aiPromptExample1",
+   "value": "een bedankmail voor een welkomstgeschenk"
+  },
+  {
+   "name": "aiPromptExample2",
+   "value": "een e-mail met bevestiging van uw hotelreservering"
+  },
+  {
+   "name": "aiPromptExample3",
+   "value": "een bedankmail voor een uitnodiging voor een evenement"
+  },
+  {
+   "name": "aiPromptExample4",
+   "value": "een uitnodiging voor een bedrijfsevenement"
+  },
+  {
+   "name": "aiPromptExample5",
+   "value": "een e-mail met een verzoek om een afspraak met een belangrijke klant"
+  },
+  {
+   "name": "aiPromptGenerationLoader",
+   "value": "Euria is aan het schrijven…"
+  },
+  {
+   "name": "aiPromptPlaceholder",
+   "value": "Vertel Euria wat u wilt schrijven. Bijvoorbeeld \"%s\"."
+  },
+  {
+   "name": "aiPromptTitle",
+   "value": "Euria"
+  },
+  {
+   "name": "aiPromptValidateButton",
+   "value": "Genereren"
+  },
+  {
+   "name": "aiReplaceSubjectDescription",
+   "value": "Het onderwerp wordt:\n\n%s"
+  },
+  {
+   "name": "aiReplaceSubjectTitle",
+   "value": "Het huidige onderwerp vervangen door het voorstel van Euria?"
+  },
+  {
+   "name": "aiReplacementDialogDescription",
+   "value": "Door op \"Vervangen\" te klikken, gaat bestaande inhoud verloren."
+  },
+  {
+   "name": "aiReplacementDialogPositiveButton",
+   "value": "Vervangen"
+  },
+  {
+   "name": "aiReplacementDialogTitle",
+   "value": "Bestaande inhoud vervangen?"
+  },
+  {
+   "name": "alertBlockedImagesDescription",
+   "value": "Voor uw veiligheid zijn bepaalde inhoud van uw bericht geblokkeerd."
+  },
+  {
+   "name": "alertBlockedImagesDisplayContent",
+   "value": "Inhoud weergeven"
+  },
+  {
+   "name": "alertNotificationsDisabledButton",
+   "value": "Instellingen bekijken"
+  },
+  {
+   "name": "alertNotificationsDisabledDescription",
+   "value": "Schakel meldingen voor Infomaniak Mail **in de systeeminstellingen** in om een melding te ontvangen wanneer nieuwe berichten binnenkomen"
+  },
+  {
+   "name": "alertNotificationsDisabledTitle",
+   "value": "Meldingen uitgeschakeld"
+  },
+  {
+   "name": "alertSenderNoReply",
+   "value": "Let op, de verzender van deze e-mail lijkt geen antwoord te wensen."
+  },
+  {
+   "name": "appSecurityDescription",
+   "value": "Bescherm de toegang tot uw app door de vergrendeling van uw telefoon in te schakelen."
+  },
+  {
+   "name": "applock_buttonUnlock",
+   "value": "Ontgrendelen"
+  },
+  {
+   "name": "applock_lockAppTitle",
+   "value": "Applicatie vergrendeld"
+  },
+  {
+   "name": "archiveFolder",
+   "value": "Gearchiveerd"
+  },
+  {
+   "name": "askEuriaTitle",
+   "value": "Vraag het Euria"
+  },
+  {
+   "name": "attachMailboxDescription1",
+   "value": "Als u al een Infomaniak e-mailadres heeft, log dan nu in"
+  },
+  {
+   "name": "attachMailboxDescription2",
+   "value": "Alleen Infomaniak e-mailadressen worden ondersteund"
+  },
+  {
+   "name": "attachMailboxInputHint",
+   "value": "E-mailadres"
+  },
+  {
+   "name": "attachMailboxPasswordInputHint",
+   "value": "Wachtwoord"
+  },
+  {
+   "name": "attachMailboxTitle",
+   "value": "E-mailadres toevoegen"
+  },
+  {
+   "name": "attachmentActionFile",
+   "value": "Een bestand bijvoegen"
+  },
+  {
+   "name": "attachmentActionPhotoLibrary",
+   "value": "Een foto uit de fotobibliotheek versturen"
+  },
+  {
+   "name": "attachmentActionTitle",
+   "value": "Een bijlage toevoegen"
+  },
+  {
+   "name": "attachmentFileLimitReached",
+   "value": "De bestanden die u probeert te versturen overschrijden de limiet van 25 MB voor bijlagen"
+  },
+  {
+   "name": "attachmentsReminderDescription",
+   "value": "U heeft een bijlage genoemd, maar er is geen bestand toegevoegd. Toch versturen?"
+  },
+  {
+   "name": "attachmentsReminderTitle",
+   "value": "Ontbrekende bijlage"
+  },
+  {
+   "name": "attendeesListTitle",
+   "value": "Lijst van deelnemers (%d)"
+  },
+  {
+   "name": "bccTitle",
+   "value": "Bcc:"
+  },
+  {
+   "name": "blockAnExpeditorTitle",
+   "value": "Een afzender blokkeren"
+  },
+  {
+   "name": "blockExpeditorTitle",
+   "value": "%s blokkeren"
+  },
+  {
+   "name": "blockMultipleExpeditorsTitle",
+   "value": "%d afzenders blokkeren"
+  },
+  {
+   "name": "buttonAccept",
+   "value": "Accepteren"
+  },
+  {
+   "name": "buttonAccountDelete",
+   "value": "Account verwijderen"
+  },
+  {
+   "name": "buttonAccountLogOut",
+   "value": "Afmelden"
+  },
+  {
+   "name": "buttonAccountSwitch",
+   "value": "Account wijzigen"
+  },
+  {
+   "name": "buttonActivate",
+   "value": "Activeren"
+  },
+  {
+   "name": "buttonAddAccount",
+   "value": "Een account toevoegen"
+  },
+  {
+   "name": "buttonAddEmailAddress",
+   "value": "Een e-mailadres toevoegen"
+  },
+  {
+   "name": "buttonAddReaction",
+   "value": "Reactie toevoegen"
+  },
+  {
+   "name": "buttonAllReactions",
+   "value": "Alle"
+  },
+  {
+   "name": "buttonAttachMailbox",
+   "value": "Dit e-mailadres toevoegen"
+  },
+  {
+   "name": "buttonAttachment",
+   "value": "Een bijlage toevoegen"
+  },
+  {
+   "name": "buttonAttendees",
+   "value": "Deelnemers"
+  },
+  {
+   "name": "buttonBackToApp",
+   "value": "Terug naar de Mail-app"
+  },
+  {
+   "name": "buttonBlockAnExpeditor",
+   "value": "Blokkeren"
+  },
+  {
+   "name": "buttonBold",
+   "value": "Vet"
+  },
+  {
+   "name": "buttonCamera",
+   "value": "Een foto maken"
+  },
+  {
+   "name": "buttonCancel",
+   "value": "Annuleren"
+  },
+  {
+   "name": "buttonCancelFormatting",
+   "value": "Opmaak annuleren"
+  },
+  {
+   "name": "buttonCancelReminder",
+   "value": "Herinnering annuleren"
+  },
+  {
+   "name": "buttonClose",
+   "value": "Sluiten"
+  },
+  {
+   "name": "buttonConfirm",
+   "value": "Bevestigen"
+  },
+  {
+   "name": "buttonConfirmRestoreEmails",
+   "value": "Herstellen"
+  },
+  {
+   "name": "buttonContinue",
+   "value": "Doorgaan"
+  },
+  {
+   "name": "buttonCopy",
+   "value": "Kopiëren"
+  },
+  {
+   "name": "buttonCopyPassword",
+   "value": "Wachtwoord kopiëren"
+  },
+  {
+   "name": "buttonCreate",
+   "value": "Maken"
+  },
+  {
+   "name": "buttonCreateFolder",
+   "value": "Een map toevoegen"
+  },
+  {
+   "name": "buttonCustomSchedule",
+   "value": "Aangepast schema"
+  },
+  {
+   "name": "buttonDownload",
+   "value": "Downloaden"
+  },
+  {
+   "name": "buttonDownloadAll",
+   "value": "Alles downloaden"
+  },
+  {
+   "name": "buttonEditText",
+   "value": "Tekst bewerken"
+  },
+  {
+   "name": "buttonFeedback",
+   "value": "Feedback"
+  },
+  {
+   "name": "buttonFolders",
+   "value": "Mappen"
+  },
+  {
+   "name": "buttonGoToSettings",
+   "value": "Naar instellingen"
+  },
+  {
+   "name": "buttonHelp",
+   "value": "Help"
+  },
+  {
+   "name": "buttonHyperlink",
+   "value": "Een hyperlink toevoegen"
+  },
+  {
+   "name": "buttonImDone",
+   "value": "Ik ben klaar"
+  },
+  {
+   "name": "buttonImportEmails",
+   "value": "E-mails importeren"
+  },
+  {
+   "name": "buttonItalic",
+   "value": "Cursief"
+  },
+  {
+   "name": "buttonLater",
+   "value": "Later"
+  },
+  {
+   "name": "buttonLoadMore",
+   "value": "Meer gesprekken laden"
+  },
+  {
+   "name": "buttonLogInDifferentAccount",
+   "value": "Inloggen met een ander account"
+  },
+  {
+   "name": "buttonLogin",
+   "value": "Inloggen"
+  },
+  {
+   "name": "buttonMaybe",
+   "value": "Misschien"
+  },
+  {
+   "name": "buttonModify",
+   "value": "Wijzigen"
+  },
+  {
+   "name": "buttonMore",
+   "value": "Meer"
+  },
+  {
+   "name": "buttonMultiselect",
+   "value": "Selecteren"
+  },
+  {
+   "name": "buttonNewMessage",
+   "value": "Nieuw bericht"
+  },
+  {
+   "name": "buttonNewWindow",
+   "value": "Nieuw venster"
+  },
+  {
+   "name": "buttonNo",
+   "value": "Nee"
+  },
+  {
+   "name": "buttonOpenKdrive",
+   "value": "Openen in kDrive"
+  },
+  {
+   "name": "buttonOpenMyCalendar",
+   "value": "Openen in mijn agenda"
+  },
+  {
+   "name": "buttonRefuse",
+   "value": "Weigeren"
+  },
+  {
+   "name": "buttonReschedule",
+   "value": "Herschikken"
+  },
+  {
+   "name": "buttonRestoreEmails",
+   "value": "E-mails herstellen"
+  },
+  {
+   "name": "buttonSee",
+   "value": "Bekijken"
+  },
+  {
+   "name": "buttonSelectAll",
+   "value": "Alle"
+  },
+  {
+   "name": "buttonSendWithDifferentAddress",
+   "value": "Versturen met een ander adres"
+  },
+  {
+   "name": "buttonSetNow",
+   "value": "Nu instellen"
+  },
+  {
+   "name": "buttonShare",
+   "value": "Delen"
+  },
+  {
+   "name": "buttonShowOriginal",
+   "value": "Oorspronkelijk bericht weergeven"
+  },
+  {
+   "name": "buttonStart",
+   "value": "Starten"
+  },
+  {
+   "name": "buttonStrikeThrough",
+   "value": "Doorhalen"
+  },
+  {
+   "name": "buttonTextOptionsClose",
+   "value": "Tekstopmaak sluiten"
+  },
+  {
+   "name": "buttonTextOptionsOpen",
+   "value": "Tekstopmaak openen"
+  },
+  {
+   "name": "buttonTranslate",
+   "value": "Vertaal"
+  },
+  {
+   "name": "buttonTry",
+   "value": "Proberen"
+  },
+  {
+   "name": "buttonUnderline",
+   "value": "Onderstrepen"
+  },
+  {
+   "name": "buttonUnlock",
+   "value": "Ontgrendelen"
+  },
+  {
+   "name": "buttonUnorderedList",
+   "value": "Ongeordende lijst"
+  },
+  {
+   "name": "buttonUnselectAll",
+   "value": "Geen"
+  },
+  {
+   "name": "buttonUpdate",
+   "value": "Bijwerken"
+  },
+  {
+   "name": "buttonUpgrade",
+   "value": "Upgraden"
+  },
+  {
+   "name": "buttonValid",
+   "value": "Valideren"
+  },
+  {
+   "name": "buttonYes",
+   "value": "Ja"
+  },
+  {
+   "name": "calendarAllDayLong",
+   "value": "De hele dag"
+  },
+  {
+   "name": "calendarNotInvited",
+   "value": "U bent niet uitgenodigd"
+  },
+  {
+   "name": "calendarOrganizerName",
+   "value": "%s (Organisator)"
+  },
+  {
+   "name": "ccTitle",
+   "value": "Cc:"
+  },
+  {
+   "name": "cc_addUrl",
+   "value": "URL toevoegen"
+  },
+  {
+   "name": "cc_alertDescription",
+   "value": "Vul alstublieft alle verplichte velden in (voornaam, achternaam, e-mailadres, telefoonnummer)."
+  },
+  {
+   "name": "cc_alertTitle",
+   "value": "Verplichte velden"
+  },
+  {
+   "name": "cc_buttonCreate",
+   "value": "Aanmaken"
+  },
+  {
+   "name": "cc_buttonMore",
+   "value": "Meer"
+  },
+  {
+   "name": "cc_company",
+   "value": "Bedrijf"
+  },
+  {
+   "name": "cc_contactCardOnBoardingDescription",
+   "value": "Laat je QR-code met één enkel gebaar scannen. Je contacten kunnen je in een oogwenk toevoegen, met of zonder internetverbinding."
+  },
+  {
+   "name": "cc_contactCardOnBoardingFirstItem",
+   "value": "Al je gegevens in één QR-code"
+  },
+  {
+   "name": "cc_contactCardOnBoardingSecondItem",
+   "value": "De ontvanger hoeft geen account aan te maken"
+  },
+  {
+   "name": "cc_contactCardOnBoardingStart",
+   "value": "Aan de slag"
+  },
+  {
+   "name": "cc_contactCardOnBoardingThirdItem",
+   "value": "Altijd beschikbaar, zelfs offline"
+  },
+  {
+   "name": "cc_contactCardOnBoardingTitle",
+   "value": "Maak uw visitekaartje"
+  },
+  {
+   "name": "cc_contactCardTitle",
+   "value": "Contactkaart"
+  },
+  {
+   "name": "cc_continueButton",
+   "value": "Doorgaan"
+  },
+  {
+   "name": "cc_deleteAlertDescription",
+   "value": "Weet u zeker dat u de contactkaart die aan dit account is gekoppeld, wilt verwijderen?"
+  },
+  {
+   "name": "cc_deleteAlertTitle",
+   "value": "De contactkaart verwijderen"
+  },
+  {
+   "name": "cc_deleteButton",
+   "value": "Verwijderen"
+  },
+  {
+   "name": "cc_email",
+   "value": "E-mail"
+  },
+  {
+   "name": "cc_facebook",
+   "value": "Facebook"
+  },
+  {
+   "name": "cc_firstName",
+   "value": "Voornaam"
+  },
+  {
+   "name": "cc_generalInformation",
+   "value": "Algemene informatie"
+  },
+  {
+   "name": "cc_instagram",
+   "value": "Instagram"
+  },
+  {
+   "name": "cc_lastName",
+   "value": "Achternaam"
+  },
+  {
+   "name": "cc_linkedIn",
+   "value": "LinkedIn"
+  },
+  {
+   "name": "cc_linksAndSocialNetwork",
+   "value": "Links en sociale netwerken"
+  },
+  {
+   "name": "cc_menuEdit",
+   "value": "Bewerken"
+  },
+  {
+   "name": "cc_otherUrl",
+   "value": "Andere URL"
+  },
+  {
+   "name": "cc_phone",
+   "value": "Telefoon"
+  },
+  {
+   "name": "cc_qrCodeGenerationError",
+   "value": "De QR-code kan niet worden gegenereerd"
+  },
+  {
+   "name": "cc_sharedButton",
+   "value": "Delen"
+  },
+  {
+   "name": "cc_webSite",
+   "value": "Website"
+  },
+  {
+   "name": "cc_x",
+   "value": "X"
+  },
+  {
+   "name": "comingSoon",
+   "value": "Binnenkort…"
+  },
+  {
+   "name": "commercialFolder",
+   "value": "Promoties"
+  },
+  {
+   "name": "composeMailboxCurrentTitle",
+   "value": "Een bericht versturen met het adres:"
+  },
+  {
+   "name": "composeMailboxSelectionTitle",
+   "value": "Selecteer verzendadres:"
+  },
+  {
+   "name": "confirmLogoutDescription",
+   "value": "Weet u zeker dat u wilt afmelden bij %s?"
+  },
+  {
+   "name": "confirmLogoutTitle",
+   "value": "Afmelden"
+  },
+  {
+   "name": "confirmationToBlockAnExpeditorText",
+   "value": "Alle toekomstige berichten van %s worden verplaatst naar de map Ongewenste e-mail."
+  },
+  {
+   "name": "confirmationToBlockMultipleExpeditorsText",
+   "value": "Alle toekomstige berichten van deze afzenders worden naar de map Ongewenste e-mail verplaatst."
+  },
+  {
+   "name": "contactActionAddToContacts",
+   "value": "Toevoegen aan contacten"
+  },
+  {
+   "name": "contactActionCopyEmailAddress",
+   "value": "E-mailadres kopiëren"
+  },
+  {
+   "name": "contactActionWriteEmail",
+   "value": "Een e-mail schrijven"
+  },
+  {
+   "name": "contactMe",
+   "value": "Ik"
+  },
+  {
+   "name": "contactsSearch",
+   "value": "Contacten"
+  },
+  {
+   "name": "contentDescriptionButtonBack",
+   "value": "Terug"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteDraft",
+   "value": "Concept verwijderen"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteHistory",
+   "value": "Geschiedenisingang verwijderen"
+  },
+  {
+   "name": "contentDescriptionButtonExpandAccountSelection",
+   "value": "Accountselectie uitklappen"
+  },
+  {
+   "name": "contentDescriptionButtonExpandCustomFolders",
+   "value": "Aangepaste mappen uitklappen"
+  },
+  {
+   "name": "contentDescriptionButtonExpandFolder",
+   "value": "Map %s uitklappen"
+  },
+  {
+   "name": "contentDescriptionButtonExpandHeader",
+   "value": "Koptekst uitklappen"
+  },
+  {
+   "name": "contentDescriptionButtonExpandRecipients",
+   "value": "Details bekijken"
+  },
+  {
+   "name": "contentDescriptionButtonFilterSearch",
+   "value": "Zoekfilter"
+  },
+  {
+   "name": "contentDescriptionButtonMenu",
+   "value": "Menu"
+  },
+  {
+   "name": "contentDescriptionButtonNext",
+   "value": "Volgende"
+  },
+  {
+   "name": "contentDescriptionButtonSelectSignature",
+   "value": "Een andere handtekening selecteren"
+  },
+  {
+   "name": "contentDescriptionButtonSettings",
+   "value": "Instellingen"
+  },
+  {
+   "name": "contentDescriptionButtonShowPassword",
+   "value": "Wachtwoord tonen"
+  },
+  {
+   "name": "contentDescriptionButtonWarning",
+   "value": "Waarschuwing"
+  },
+  {
+   "name": "contentDescriptionContactAlreadyUsed",
+   "value": "Contact al gebruikt als ontvanger"
+  },
+  {
+   "name": "contentDescriptionIconAttachments",
+   "value": "Heeft bijlagen"
+  },
+  {
+   "name": "contentDescriptionIconCalendar",
+   "value": "Bevat Agenda-evenement"
+  },
+  {
+   "name": "contentDescriptionIconFavorite",
+   "value": "Is favoriet"
+  },
+  {
+   "name": "contentDescriptionIconForward",
+   "value": "Doorgestuurd"
+  },
+  {
+   "name": "contentDescriptionIconMention",
+   "value": "Je bent vermeld."
+  },
+  {
+   "name": "contentDescriptionIconNewMail",
+   "value": "Nieuw"
+  },
+  {
+   "name": "contentDescriptionIconReply",
+   "value": "Antwoord"
+  },
+  {
+   "name": "contentDescriptionIconStorage",
+   "value": "Opslagstatus"
+  },
+  {
+   "name": "contentDescriptionSelectedItem",
+   "value": "Geselecteerd"
+  },
+  {
+   "name": "contentDescriptionUnreadPastille",
+   "value": "Deze map bevat ongelezen berichten"
+  },
+  {
+   "name": "contentDescriptionUserAvatar",
+   "value": "Gebruikersavatar"
+  },
+  {
+   "name": "contentDescriptionWarningIcon",
+   "value": "Waarschuwing"
+  },
+  {
+   "name": "core_anErrorHasOccurred",
+   "value": "Er is een fout opgetreden"
+  },
+  {
+   "name": "core_buttonCancel",
+   "value": "Annuleren"
+  },
+  {
+   "name": "core_buttonClose",
+   "value": "Sluiten"
+  },
+  {
+   "name": "core_buttonCreateAccount",
+   "value": "Een account aanmaken"
+  },
+  {
+   "name": "core_buttonLater",
+   "value": "Later"
+  },
+  {
+   "name": "core_buttonLogin",
+   "value": "Inloggen"
+  },
+  {
+   "name": "core_buttonMaybe",
+   "value": "Misschien"
+  },
+  {
+   "name": "core_buttonNext",
+   "value": "Volgende"
+  },
+  {
+   "name": "core_buttonNo",
+   "value": "Nee"
+  },
+  {
+   "name": "core_buttonRetry",
+   "value": "Opnieuw proberen"
+  },
+  {
+   "name": "core_buttonSave",
+   "value": "Opslaan"
+  },
+  {
+   "name": "core_buttonUploadFromCamera",
+   "value": "Camera"
+  },
+  {
+   "name": "core_buttonUploadFromFiles",
+   "value": "Bestanden doorbladeren"
+  },
+  {
+   "name": "core_buttonUploadFromGallery",
+   "value": "Foto- en videogalerij"
+  },
+  {
+   "name": "core_buttonYes",
+   "value": "Ja"
+  },
+  {
+   "name": "core_errorAppIntegrity",
+   "value": "Uw apparaat wordt niet herkend als veilig"
+  },
+  {
+   "name": "core_errorDownload",
+   "value": "Downloadfout"
+  },
+  {
+   "name": "core_errorDownloadInsufficientSpace",
+   "value": "Kan niet downloaden: Onvoldoende ruimte"
+  },
+  {
+   "name": "core_errorLoginTitle",
+   "value": "Inlogfout"
+  },
+  {
+   "name": "core_joinTheBetaButton",
+   "value": "Deelnemen aan het bètaprogramma"
+  },
+  {
+   "name": "core_reviewAlertTitle",
+   "value": "Vindt u %s leuk?"
+  },
+  {
+   "name": "core_themeDark",
+   "value": "Donker"
+  },
+  {
+   "name": "core_themeLight",
+   "value": "Licht"
+  },
+  {
+   "name": "core_themeSystem",
+   "value": "Systeem"
+  },
+  {
+   "name": "core_themeTitle",
+   "value": "Thema"
+  },
+  {
+   "name": "core_youHaveBeenDisconnectedLabel",
+   "value": "U bent uitgelogd"
+  },
+  {
+   "name": "createFolderName",
+   "value": "Naam van de map"
+  },
+  {
+   "name": "datePickerTitle",
+   "value": "Kies een datum en tijd"
+  },
+  {
+   "name": "dateTitle",
+   "value": "Datum:"
+  },
+  {
+   "name": "deleteAccountWarning",
+   "value": "Het verwijderen van uw account is definitief. U kunt uw account niet opnieuw activeren."
+  },
+  {
+   "name": "deleteFolderDialogDescription",
+   "value": "De inhoud van de map %s wordt definitief verwijderd zonder via de prullenbak te gaan."
+  },
+  {
+   "name": "deleteFolderDialogTitle",
+   "value": "Map verwijderen"
+  },
+  {
+   "name": "disabledFeatureFlagDescription",
+   "value": "U kunt binnenkort de limieten van uw ik.me e-mailadres ontgrendelen\n(opslaglimiet, aangepast schema, verzenden en meer…)"
+  },
+  {
+   "name": "disabledFeatureFlagTitle",
+   "value": "Meer opslag en functies nodig?"
+  },
+  {
+   "name": "downloadAlertDescription",
+   "value": "De download kan enige tijd duren."
+  },
+  {
+   "name": "draftFolder",
+   "value": "Concepten"
+  },
+  {
+   "name": "draftPrefix",
+   "value": "(Concept)"
+  },
+  {
+   "name": "editSendDescription",
+   "value": "Dit bericht wordt naar uw concepten verplaatst om te worden verzonden wanneer u maar wilt."
+  },
+  {
+   "name": "editSendTitle",
+   "value": "Verzenden bewerken"
+  },
+  {
+   "name": "emailWithoutSubjectDescription",
+   "value": "U staat op het punt een bericht zonder onderwerp te verzenden. Wilt u doorgaan?"
+  },
+  {
+   "name": "emailWithoutSubjectTitle",
+   "value": "Leeg onderwerp"
+  },
+  {
+   "name": "emojiPickerCategoryActivities",
+   "value": "Activiteiten"
+  },
+  {
+   "name": "emojiPickerCategoryAnimalsAndNature",
+   "value": "Dieren en natuur"
+  },
+  {
+   "name": "emojiPickerCategoryFlags",
+   "value": "Vlaggen"
+  },
+  {
+   "name": "emojiPickerCategoryFoodAndDrink",
+   "value": "Eten en drinken"
+  },
+  {
+   "name": "emojiPickerCategoryObjects",
+   "value": "Objecten"
+  },
+  {
+   "name": "emojiPickerCategoryPeopleAndBody",
+   "value": "Mensen en lichaam"
+  },
+  {
+   "name": "emojiPickerCategoryRecentlyUsed",
+   "value": "Recent gebruikt"
+  },
+  {
+   "name": "emojiPickerCategorySmileysAndEmotion",
+   "value": "Smileys en emoties"
+  },
+  {
+   "name": "emojiPickerCategorySymbols",
+   "value": "Symbolen"
+  },
+  {
+   "name": "emojiPickerCategoryTravelAndPlaces",
+   "value": "Reizen en plaatsen"
+  },
+  {
+   "name": "emojiPickerResultsTitle",
+   "value": "Resultaten"
+  },
+  {
+   "name": "emptyStateFolderDescription",
+   "value": "Er is hier niets te zien."
+  },
+  {
+   "name": "emptyStateFolderTitle",
+   "value": "Deze map is leeg"
+  },
+  {
+   "name": "emptyStateHistoryDescription",
+   "value": "Zoek op contact of trefwoorden"
+  },
+  {
+   "name": "emptyStateInboxDescription",
+   "value": "Schrijf een nieuwe e-mail door op \"Nieuw bericht\" te klikken in de rechterbenedenhoek."
+  },
+  {
+   "name": "emptyStateInboxTitle",
+   "value": "U heeft geen e-mails"
+  },
+  {
+   "name": "emptyStateNetworkDescription",
+   "value": "Controleer uw verbinding of verbind met internet om uw e-mails te bekijken."
+  },
+  {
+   "name": "emptyStateNetworkTitle",
+   "value": "U bent niet verbonden met internet"
+  },
+  {
+   "name": "emptyStateSearchDescription",
+   "value": "We hebben geen e-mails gevonden die overeenkomen met uw zoekopdracht."
+  },
+  {
+   "name": "emptyStateSearchTitle",
+   "value": "Geen resultaten"
+  },
+  {
+   "name": "emptyStateTrashDescription",
+   "value": "Verplaats de berichten naar de prullenbak. Ze worden na 30 dagen definitief verwijderd."
+  },
+  {
+   "name": "emptyStateTrashTitle",
+   "value": "Prullenbak is leeg"
+  },
+  {
+   "name": "enableFilterButton",
+   "value": "Filter inschakelen"
+  },
+  {
+   "name": "encryptedButtonSeeConcernedRecipients",
+   "value": "Betrokken ontvangers bekijken"
+  },
+  {
+   "name": "encryptedMessageAddPasswordButton",
+   "value": "Beschermen met wachtwoord"
+  },
+  {
+   "name": "encryptedMessageAddPasswordInformation",
+   "value": "Een wachtwoord is alleen vereist voor ontvangers buiten Infomaniak. Voor hen verloopt het bericht 30 dagen na verzending."
+  },
+  {
+   "name": "encryptedMessageDisableEncryptionButton",
+   "value": "Versleuteling uitschakelen"
+  },
+  {
+   "name": "encryptedMessageHeader",
+   "value": "Dit bericht is versleuteld."
+  },
+  {
+   "name": "encryptedMessageHeaderPasswordExpiryDate",
+   "value": "Dit bericht is versleuteld en verloopt op %s alleen voor ontvangers die niet kunnen profiteren van automatische versleuteling."
+  },
+  {
+   "name": "encryptedMessagePasswordConcernedUserTitle",
+   "value": "Betrokken ontvangers"
+  },
+  {
+   "name": "encryptedMessagePasswordLabel",
+   "value": "Deel dit wachtwoord via een privébericht. U kunt het niet meer kopiëren zodra u het heeft verzonden."
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionActivated",
+   "value": "Versleuteling is geactiveerd"
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionDisabled",
+   "value": "Versleuteling is uitgeschakeld"
+  },
+  {
+   "name": "encryptedMessageSnackbarProtectAction",
+   "value": "Beschermen"
+  },
+  {
+   "name": "encryptedMessageSnackbarScheduledUnavailable",
+   "value": "Geplande e-mails niet beschikbaar voor versleutelde berichten"
+  },
+  {
+   "name": "encryptedMessageUpdatePasswordButton",
+   "value": "Wachtwoord wijzigen"
+  },
+  {
+   "name": "encryptedPasswordProtectionTitle",
+   "value": "Wachtwoordbeveiliging"
+  },
+  {
+   "name": "encryptedProtectionAdDescription",
+   "value": "Bescherm uw bericht tegen ongeautoriseerde toegang met Infomaniak-versleuteling."
+  },
+  {
+   "name": "encryptedProtectionAdDescription1",
+   "value": "Het onderwerp van het bericht blijft zichtbaar, maar de inhoud is volledig beveiligd."
+  },
+  {
+   "name": "encryptedProtectionAdDescription2",
+   "value": "Een wachtwoord is vereist voor ontvangers buiten Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdTitle",
+   "value": "Versleutel uw vertrouwelijke berichten"
+  },
+  {
+   "name": "encryptedRecipientRequiringPasswordTitle",
+   "value": "Ontvangers met wachtwoord (%d)"
+  },
+  {
+   "name": "encryptedStatePanelEnable",
+   "value": "Uw bericht is beschermd."
+  },
+  {
+   "name": "encryptedStatePanelIncomplete",
+   "value": "Een wachtwoord is vereist om de verzending te voltooien."
+  },
+  {
+   "name": "encryptedStatePanelStatePartialLabel",
+   "value": "Gedeeltelijk"
+  },
+  {
+   "name": "encryptedStatePanelTitle",
+   "value": "Versleuteling"
+  },
+  {
+   "name": "enterPasswordTitle",
+   "value": "Wachtwoord invoeren"
+  },
+  {
+   "name": "errorAlreadyLinkedMailbox",
+   "value": "Dit e-mailadres is al gekoppeld aan uw account"
+  },
+  {
+   "name": "errorAtLeastOneRecipient",
+   "value": "Er is minstens één ontvanger vereist"
+  },
+  {
+   "name": "errorAttachmentNotFound",
+   "value": "Bijlage niet gevonden"
+  },
+  {
+   "name": "errorCalendarChoiceCouldNotBeSent",
+   "value": "Er is een fout opgetreden tijdens het verzenden van uw antwoord"
+  },
+  {
+   "name": "errorCancelAttachmentsUploadInProgress",
+   "value": "Sommige bijlagen worden nog geïmporteerd. Als u het venster sluit, gaan de bijlagen verloren."
+  },
+  {
+   "name": "errorDraftNotFound",
+   "value": "Concept niet gevonden"
+  },
+  {
+   "name": "errorEditScheduledMessage",
+   "value": "Geplande of verzonden berichten kunnen niet worden bewerkt"
+  },
+  {
+   "name": "errorEmojiReactionAlreadyUsed",
+   "value": "U heeft al met deze reactie gereageerd"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedDraft",
+   "value": "U kunt niet reageren op een concept"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedScheduledDraft",
+   "value": "U kunt niet reageren op een geplande e-mail"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedSpam",
+   "value": "U kunt niet reageren op een e-mail gemarkeerd als spam"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedTrash",
+   "value": "U kunt niet reageren op een e-mail in de prullenbak"
+  },
+  {
+   "name": "errorEmojiReactionMaxReactionReached",
+   "value": "U heeft het maximum aantal reacties voor deze e-mail bereikt"
+  },
+  {
+   "name": "errorEmojiReactionMaxRecipient",
+   "value": "U kunt niet reageren op een e-mail met meer dan 20 ontvangers"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyEncrypted",
+   "value": "U kunt niet reageren op een versleutelde e-mail"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotAllowed",
+   "value": "U kunt niet reageren op dit type e-mail"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotValid",
+   "value": "U kunt niet reageren op deze e-mail"
+  },
+  {
+   "name": "errorEmojiReactionRecipientNotAllowed",
+   "value": "Alleen ontvangers en afzenders kunnen reageren op deze e-mail"
+  },
+  {
+   "name": "errorEventCouldNotBeOpenedInMyCalendar",
+   "value": "Er is een fout opgetreden bij het openen van het evenement in Infomaniak Calendar"
+  },
+  {
+   "name": "errorFolderDoesNotExist",
+   "value": "De map bestaat niet"
+  },
+  {
+   "name": "errorFolderNotFound",
+   "value": "Map niet gevonden"
+  },
+  {
+   "name": "errorInvalidAttachment",
+   "value": "Ongeldige bijlage"
+  },
+  {
+   "name": "errorInvalidCredentials",
+   "value": "Ongeldige e-mail of wachtwoord"
+  },
+  {
+   "name": "errorInvalidEmailAddress",
+   "value": "Ongeldig adres"
+  },
+  {
+   "name": "errorLoadingMessage",
+   "value": "Dit bericht kon niet van de server worden gedownload."
+  },
+  {
+   "name": "errorLoginDescription",
+   "value": "De verbinding is mislukt."
+  },
+  {
+   "name": "errorMailboxLocked",
+   "value": "Dit mailbox is vergrendeld"
+  },
+  {
+   "name": "errorMailboxUnavailable",
+   "value": "Dit e-mailadres is niet beschikbaar"
+  },
+  {
+   "name": "errorMaxNumberOfScheduledSnoozeReached",
+   "value": "U heeft het maximum aantal geplande snoozes bereikt"
+  },
+  {
+   "name": "errorMessageCannotBeSnoozed",
+   "value": "Dit bericht kan niet worden gesnoozed"
+  },
+  {
+   "name": "errorMessageNotFound",
+   "value": "Bericht niet gevonden"
+  },
+  {
+   "name": "errorMessageNotSnoozed",
+   "value": "Dit bericht is momenteel niet gesnoozed"
+  },
+  {
+   "name": "errorMessageSnoozeAlreadyScheduled",
+   "value": "Er is al een snooze gepland voor dit bericht"
+  },
+  {
+   "name": "errorMoveDestinationNotFound",
+   "value": "De doelmap bestaat niet"
+  },
+  {
+   "name": "errorNewFolderAlreadyExists",
+   "value": "De map bestaat al"
+  },
+  {
+   "name": "errorNewFolderInvalidCharacter",
+   "value": "De mapnaam bevat ongeldige tekens"
+  },
+  {
+   "name": "errorNewFolderNameTooLong",
+   "value": "De mapnaam mag niet meer dan 255 tekens bevatten"
+  },
+  {
+   "name": "errorRefusedRecipients",
+   "value": "De server weigert alle ontvangers"
+  },
+  {
+   "name": "errorRefusedSender",
+   "value": "De server weigert de afzender"
+  },
+  {
+   "name": "errorScheduleDelayTooShort",
+   "value": "U kunt geen e-mail plannen over minder dan %d minuten"
+  },
+  {
+   "name": "errorScheduledSnoozeDelayTooShort",
+   "value": "De minimale tijd om een e-mail te snoozen is %d minuten"
+  },
+  {
+   "name": "errorSendLimitExceeded",
+   "value": "Verzendlimiet bereikt"
+  },
+  {
+   "name": "errorTooManyRecipients",
+   "value": "Te veel ontvangers"
+  },
+  {
+   "name": "errorUnableToCreateFolder",
+   "value": "Kan de map niet maken"
+  },
+  {
+   "name": "errorUnableToFlushFolder",
+   "value": "Map kan niet worden geleegd"
+  },
+  {
+   "name": "errorUnknown",
+   "value": "Onbekende fout"
+  },
+  {
+   "name": "euriaTranslateMessage",
+   "value": "Euria vertaalt uw bericht…"
+  },
+  {
+   "name": "expandMessage",
+   "value": "Bericht uitvouwen"
+  },
+  {
+   "name": "expeditorAuthenticationDescription",
+   "value": "De herkomst van deze afzender is geauthenticeerd."
+  },
+  {
+   "name": "externalDialogConfirmButton",
+   "value": "Ik begrijp het"
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor",
+   "value": "De afzender %s maakt geen deel uit van uw organisatie of uw contacten. Wees voorzichtig als u gevoelige informatie deelt."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural",
+   "value": "Sommige afzenders maken geen deel uit van uw organisatie of uw contacten. Wees voorzichtig als u gevoelige informatie deelt."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient",
+   "value": "De ontvanger %s maakt geen deel uit van uw organisatie of uw contacten. Wees voorzichtig als u gevoelige informatie deelt."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural",
+   "value": "Sommige ontvangers maken geen deel uit van uw organisatie of uw contacten. Wees voorzichtig als u gevoelige informatie deelt."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogTitleExpeditor",
+   "value": "Externe afzender"
+  },
+  {
+   "name": "externalDialogTitleRecipient",
+   "value": "Externe ontvanger"
+  },
+  {
+   "name": "externalTag",
+   "value": "Extern"
+  },
+  {
+   "name": "failToOpenDraft",
+   "value": "Concept openen mislukt"
+  },
+  {
+   "name": "faqUrl",
+   "value": "https://www.infomaniak.com/en/support/faq/admin2/email-service"
+  },
+  {
+   "name": "favoritesFolder",
+   "value": "Favorieten"
+  },
+  {
+   "name": "filterFocusAllowedMailboxesTitle",
+   "value": "Toegestane mailboxen"
+  },
+  {
+   "name": "filterFocusDescription",
+   "value": "Meldingen toestaan voor geselecteerde mailboxen."
+  },
+  {
+   "name": "filterFocusTitle",
+   "value": "Mailboxen filteren"
+  },
+  {
+   "name": "fromTitle",
+   "value": "Van:"
+  },
+  {
+   "name": "genericMessageTranslated",
+   "value": "Bericht vertaald"
+  },
+  {
+   "name": "groupContactsTitle",
+   "value": "Groep: %s"
+  },
+  {
+   "name": "helpChatbot",
+   "value": "Chatbot"
+  },
+  {
+   "name": "helpFAQ",
+   "value": "FAQ"
+  },
+  {
+   "name": "helpSubtitle",
+   "value": "Om u te helpen"
+  },
+  {
+   "name": "ial_buttonCreateAccount",
+   "value": "Een account aanmaken"
+  },
+  {
+   "name": "ial_buttonLogin",
+   "value": "Inloggen"
+  },
+  {
+   "name": "ial_buttonStart",
+   "value": "Starten"
+  },
+  {
+   "name": "ial_buttonUseOtherAccount",
+   "value": "Een ander account gebruiken"
+  },
+  {
+   "name": "ial_crossAppLoginAccountsLoaderTitle",
+   "value": "Uw accounts ophalen…"
+  },
+  {
+   "name": "ial_selectAccountPanelTitle",
+   "value": "Selecteer een of meerdere accounts"
+  },
+  {
+   "name": "ial_selectSingleAccountPanelTitle",
+   "value": "Selecteer een account"
+  },
+  {
+   "name": "inboxFolder",
+   "value": "Inbox"
+  },
+  {
+   "name": "kSuiteProQuotasAlertDescription",
+   "value": "Uw Mail-opslagruimte is bijna vol. Upgrade naar onbeperkte opslag en ontgrendel nieuwe functies."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullDescription",
+   "value": "Uw Mail-opslagruimte is vol. Upgrade naar onbeperkte opslag en ontgrendel nieuwe functies."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullTitle",
+   "value": "Uw Mail-opslagruimte is vol"
+  },
+  {
+   "name": "ks_kSuiteBusinessKChatLabel",
+   "value": "kChat: gedeelde kanalen, onbeperkte integratie met andere applicaties"
+  },
+  {
+   "name": "ks_kSuiteBusinessKDriveLabel",
+   "value": "kDrive: inhoudsopzoeking, uitgebreide versiegeschiedenis"
+  },
+  {
+   "name": "ks_kSuiteBusinessMicrosoftLabel",
+   "value": "Microsoft Office Online-integratie"
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferDescription",
+   "value": "Optimaliseer uw uitwisselingen en structureer de samenwerking binnen uw hele organisatie."
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferTitle",
+   "value": "Krijg meer impact en controle met de zakelijke aanbieding"
+  },
+  {
+   "name": "ks_kSuiteBusinessSecurityLabel",
+   "value": "Beveiliging: SSO-login, pc-back-up, enz."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseFunctionalityLabel",
+   "value": "Geavanceerde functies: Premium Support, Aangepaste Huisstijl, enz."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKChatLabel",
+   "value": "kChat: 200 externe gebruikers, tot 1000 openbare/privé-kanalen"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKDriveLabel",
+   "value": "kDrive: 365 dagen bewaren van bestandsversies"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferDescription",
+   "value": "Een veilige samenwerkingsomgeving voor zelfs de meest veeleisende teams."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferTitle",
+   "value": "Beveilig, centraliseer, controleer met de Enterprise-aanbieding"
+  },
+  {
+   "name": "ks_kSuiteGetProDescription",
+   "value": "Creëer en werk samen zonder limieten"
+  },
+  {
+   "name": "ks_kSuiteGetProTitle",
+   "value": "kSuite verkrijgen"
+  },
+  {
+   "name": "ks_kSuiteMoreLabel",
+   "value": "En nog veel, veel meer!"
+  },
+  {
+   "name": "ks_kSuiteStandardEuriaLabel",
+   "value": "Euria: videotranscriptie, beeldcreatie, enz."
+  },
+  {
+   "name": "ks_kSuiteStandardKChatLabel",
+   "value": "kChat: onbeperkte berichtengeschiedenis, meer kanalen, enz."
+  },
+  {
+   "name": "ks_kSuiteStandardMailLabel",
+   "value": "Mail: onbeperkte e-mailopslag, geplande verzendingen, enz."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferDescription",
+   "value": "Geef uw team de essentiële tools om dagelijks effectief samen te werken."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferTitle",
+   "value": "Schakel een versnelling hoger met de standaard aanbieding"
+  },
+  {
+   "name": "ks_kSuiteStorageLabel",
+   "value": "%s per gebruiker voor cloudopslag in kDrive en kChat"
+  },
+  {
+   "name": "ks_kSuiteUpgradeButton",
+   "value": "EVOLUEREN"
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetails",
+   "value": "Om uw aanbieding te upgraden, gebruikt u de webinterface."
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetailsContactAdmin",
+   "value": "Neem contact op met uw beheerder om uw aanbieding te upgraden."
+  },
+  {
+   "name": "lastEventOccurrence",
+   "value": "Terugkerend evenement, laatste keer op"
+  },
+  {
+   "name": "lastSelectedSchedule",
+   "value": "Laatst geselecteerde schema"
+  },
+  {
+   "name": "laterThisMorning",
+   "value": "Later deze ochtend"
+  },
+  {
+   "name": "loadingText",
+   "value": "Laden…"
+  },
+  {
+   "name": "lockAppTitle",
+   "value": "Applicatie vergrendeld"
+  },
+  {
+   "name": "lockedMailboxBottomSheetDescription",
+   "value": "De toegang tot uw mailbox is momenteel geblokkeerd.\nVoor meer informatie, raadpleeg de FAQ."
+  },
+  {
+   "name": "lockedMailboxBottomSheetTitle",
+   "value": "Mailbox %s is geblokkeerd"
+  },
+  {
+   "name": "lockedMailboxViewDescription",
+   "value": "Voor meer informatie:"
+  },
+  {
+   "name": "lockedMailboxViewTitle",
+   "value": "Sommige van uw mailboxen zijn geblokkeerd"
+  },
+  {
+   "name": "macUsageDisclaimerTitle",
+   "value": "Deze app werkt op macOS, maar is geoptimaliseerd voor gebruik op mobiel en tablet."
+  },
+  {
+   "name": "mailPremiumUpgradeDescription",
+   "value": "Krijg meer opslagruimte en nieuwe functies met uw e-mailadres."
+  },
+  {
+   "name": "mailPremiumUpgradeDetails",
+   "value": "Om van Premium te profiteren, wijzigt u uw aanbod via uw webinterface."
+  },
+  {
+   "name": "mailPremiumUpgradeTitle",
+   "value": "Groei met het Premium-plan"
+  },
+  {
+   "name": "manageSignatures",
+   "value": "Mijn handtekeningen beheren"
+  },
+  {
+   "name": "menuDrawerAdvancedActions",
+   "value": "Geavanceerde acties"
+  },
+  {
+   "name": "menuDrawerMailboxStorage",
+   "value": "%1$s / %2$s gebruikt"
+  },
+  {
+   "name": "messageComesFromDiscussionList",
+   "value": "Dit bericht komt van een discussielijst."
+  },
+  {
+   "name": "messageDetailsDateAt",
+   "value": "%1$s om %2$s"
+  },
+  {
+   "name": "messageDetailsYesterday",
+   "value": "Gisteren"
+  },
+  {
+   "name": "messageForwardHeader",
+   "value": "Doorgestuurd bericht"
+  },
+  {
+   "name": "messageHideQuotedText",
+   "value": "Gesprek verbergen"
+  },
+  {
+   "name": "messageIsDraftOption",
+   "value": "Concept"
+  },
+  {
+   "name": "messageIsSending",
+   "value": "Verzenden…"
+  },
+  {
+   "name": "messageIsSpamBecauseSenderIsBlocked",
+   "value": "Dit bericht staat in de spammap omdat %s op de lijst met geblokkeerde afzenders staat."
+  },
+  {
+   "name": "messageIsSpamShouldActivateFilter",
+   "value": "Dit bericht wordt als spam beschouwd. Voor uw veiligheid raden wij u aan uw spamfilter te activeren."
+  },
+  {
+   "name": "messageIsSpamShouldMoveToSpam",
+   "value": "Dit bericht wordt als spam beschouwd. Wij raden u aan het naar de \"Spam\"-map te verplaatsen."
+  },
+  {
+   "name": "messageMenuTitle",
+   "value": "Bericht"
+  },
+  {
+   "name": "messageReplyHeader",
+   "value": "Op %1$s schreef %2$s:"
+  },
+  {
+   "name": "messageShowQuotedText",
+   "value": "Gesprek weergeven"
+  },
+  {
+   "name": "messageSummary",
+   "value": "Samenvatting van het bericht"
+  },
+  {
+   "name": "messageSummaryErrorRetry",
+   "value": "Euria kon dit bericht niet samenvatten. Probeer het opnieuw."
+  },
+  {
+   "name": "messageSummaryLoading",
+   "value": "Samenvatting van het bericht…"
+  },
+  {
+   "name": "messageTranslateErrorRetry",
+   "value": "Euria kon dit bericht niet vertalen. Probeer het opnieuw."
+  },
+  {
+   "name": "messageTranslatedTitle",
+   "value": "Vertaald in %s"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionButton",
+   "value": "Mijn abonnement beheren"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionLabel",
+   "value": "Om uw abonnement op te zeggen of de frequentie te wijzigen, gaat u naar uw Apple Store-instellingen."
+  },
+  {
+   "name": "mks_myKSuiteDashboardDataUnlimited",
+   "value": "Onbeperkt"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeMailLabel",
+   "value": "Een gratis e-mailadres voor het leven"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialButton",
+   "value": "Begin uw gratis proefperiode"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialDescription",
+   "value": "Krijg meer functionaliteit en opslagruimte met mijn kSuite+"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialTitle",
+   "value": "30 dagen gratis"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityCustomReminders",
+   "value": "Pas niet-beschikbare tijden aan voor herinneringen en geplande verzendingen"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityLimit",
+   "value": "Beperkt dagelijkse verzendingen"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityMailAndDrive",
+   "value": "Opslag voor Mail en kDrive"
+  },
+  {
+   "name": "mks_myKSuiteDashboardLimitedFunctionalityLabel",
+   "value": "Beperkte functionaliteit"
+  },
+  {
+   "name": "mks_myKSuiteDashboardPaymentMethod",
+   "value": "Betaalmethode"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTitle",
+   "value": "Mijn abonnement"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTrialPeriod",
+   "value": "Proefperiode"
+  },
+  {
+   "name": "mks_myKSuiteDashboardUntil",
+   "value": "Tot %s"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionButton",
+   "value": "Mijn aanbieding beheren"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionDescription",
+   "value": "Om uw abonnement te beheren of op te zeggen, logt u in op de kSuite-webinterface"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeBenefitsTitle",
+   "value": "UW VOORDELEN"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDescription",
+   "value": "Meer ruimte, meer mogelijkheden en meer flexibiliteit om te doen wat u graag doet."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDetails",
+   "value": "Om te profiteren van mijn kSuite+, wijzigt u uw aanbieding via uw webinterface."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDriveLabel",
+   "value": "1 of 6 TB voor uw foto’s, documenten en bestanden"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDropboxLabel",
+   "value": "Dropboxes, PDF-bewerking…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeLabel",
+   "value": "En nog meer!"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeRedirectLabel",
+   "value": "Doorverwijzingen, aangepaste herinneringen…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeTitle",
+   "value": "Geef uw ideeën meer ruimte"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeUnlimitedMailLabel",
+   "value": "Onbeperkte e-mailopslag en -verzending"
+  },
+  {
+   "name": "mondayAfternoon",
+   "value": "Maandagmiddag"
+  },
+  {
+   "name": "mondayMorning",
+   "value": "Maandagochtend"
+  },
+  {
+   "name": "moreInfo",
+   "value": "Meer informatie"
+  },
+  {
+   "name": "moveInSpamButton",
+   "value": "Naar Spam verplaatsen"
+  },
+  {
+   "name": "myKSuiteQuotasAlertDescription",
+   "value": "Zodra u deze limiet hebt bereikt, kunt u geen berichten meer verzenden of ontvangen. Maak ruimte vrij of upgrade naar my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullDescription",
+   "value": "Maak ruimte vrij of upgrade naar my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullTitle",
+   "value": "Ontvangen en verzenden van berichten geblokkeerd"
+  },
+  {
+   "name": "myKSuiteQuotasAlertTitle",
+   "value": "Opslaglimiet bijna bereikt"
+  },
+  {
+   "name": "myKSuiteSpaceFullAlert",
+   "value": "Er is niet genoeg opslagruimte om deze actie uit te voeren."
+  },
+  {
+   "name": "myKSuiteSubscriptionTitle",
+   "value": "Mijn abonnement"
+  },
+  {
+   "name": "newAccountDescription",
+   "value": "Communiceer en sla uw documenten en foto’s op in een advertentievrij ecosysteem dat uw privacy respecteert"
+  },
+  {
+   "name": "newAccountStorageDrive",
+   "value": "15 GB kDrive-opslag"
+  },
+  {
+   "name": "newAccountStorageMail",
+   "value": "20 GB gratis mailopslag"
+  },
+  {
+   "name": "newAccountTitle",
+   "value": "Maak uw levenslange gratis e-mailadres aan"
+  },
+  {
+   "name": "newFolderDialogHint",
+   "value": "Mapnaam"
+  },
+  {
+   "name": "newFolderDialogMovePositiveButton",
+   "value": "Maken en verplaatsen"
+  },
+  {
+   "name": "newFolderDialogTitle",
+   "value": "Nieuwe map"
+  },
+  {
+   "name": "newMessagePlaceholderTitle",
+   "value": "Typ uw bericht"
+  },
+  {
+   "name": "nextEventOccurrence",
+   "value": "Terugkerend evenement, volgende keer op"
+  },
+  {
+   "name": "nextMonday",
+   "value": "Volgende maandag"
+  },
+  {
+   "name": "noBodyDescription",
+   "value": "Dit bericht is leeg."
+  },
+  {
+   "name": "noConnection",
+   "value": "Geen verbinding"
+  },
+  {
+   "name": "noConversationSelected",
+   "value": "Geen gesprek geselecteerd in %s"
+  },
+  {
+   "name": "noFolderTitle",
+   "value": "U heeft nog geen map…"
+  },
+  {
+   "name": "noMailboxDescription",
+   "value": "U heeft geen e-mailadres gekoppeld aan uw Infomaniak-account."
+  },
+  {
+   "name": "noMailboxTitle",
+   "value": "Geen e-mailadres gekoppeld aan dit account"
+  },
+  {
+   "name": "noNetwork",
+   "value": "Geen internetverbinding"
+  },
+  {
+   "name": "noSubjectTitle",
+   "value": "(geen onderwerp)"
+  },
+  {
+   "name": "noUpdatedAt",
+   "value": "Nooit bijgewerkt"
+  },
+  {
+   "name": "notification2faApproval",
+   "value": "Login bevestigen"
+  },
+  {
+   "name": "notificationGeneralChannelName",
+   "value": "Algemene meldingen"
+  },
+  {
+   "name": "notificationNewEmail",
+   "value": "U zou nieuwe berichten kunnen hebben ontvangen"
+  },
+  {
+   "name": "notificationTitle2faApproval",
+   "value": "Infomaniak Mail"
+  },
+  {
+   "name": "notificationTitleArchive",
+   "value": "Gearchiveerd"
+  },
+  {
+   "name": "notificationTitleCouldNotSaveDraft",
+   "value": "Het concept kon niet worden opgeslagen"
+  },
+  {
+   "name": "notificationTitleCouldNotSendDraft",
+   "value": "De e-mail kon niet worden verzonden"
+  },
+  {
+   "name": "notificationTitleDelete",
+   "value": "Verwijderd"
+  },
+  {
+   "name": "onBoardingContactsDescription",
+   "value": "Met deze toegang kunt u gemakkelijk naar uw contacten schrijven vanuit Infomaniak Mail.\nWe respecteren uw privacy en uw contacten worden niet voor andere doeleinden gebruikt."
+  },
+  {
+   "name": "onBoardingContactsTitle",
+   "value": "De app toestaan uw contacten te raadplegen"
+  },
+  {
+   "name": "onBoardingDescription2",
+   "value": "Pas uw snelkoppelingen vrij aan in de app-instellingen."
+  },
+  {
+   "name": "onBoardingDescription3",
+   "value": "Archiveer, verwijder, verplaats of markeer meerdere berichten tegelijk als favoriet."
+  },
+  {
+   "name": "onBoardingDescription4",
+   "value": "Maak een gratis adres aan of verbind met een bestaand Infomaniak-account."
+  },
+  {
+   "name": "onBoardingNotificationsDescription",
+   "value": "Mis geen belangrijke e-mails en reageer snel door meldingen te activeren."
+  },
+  {
+   "name": "onBoardingNotificationsTitle",
+   "value": "Meldingen inschakelen"
+  },
+  {
+   "name": "onBoardingTitle1",
+   "value": "Kies uw thema"
+  },
+  {
+   "name": "onBoardingTitle2",
+   "value": "Bespaar tijd met veegacties"
+  },
+  {
+   "name": "onBoardingTitle3",
+   "value": "Houd een bericht enkele seconden ingedrukt om meerdere berichten te selecteren"
+  },
+  {
+   "name": "onBoardingTitle4",
+   "value": "Aan de slag!"
+  },
+  {
+   "name": "organizationName",
+   "value": "Organisatie: %s"
+  },
+  {
+   "name": "otherOrganisation",
+   "value": "Andere"
+  },
+  {
+   "name": "pickerNoSelection",
+   "value": "Geen selectie"
+  },
+  {
+   "name": "pleaseLogInFirst",
+   "value": "Log eerst in op de Infomaniak Mail-app."
+  },
+  {
+   "name": "previewMultiReaction",
+   "value": "%1$s %2$s en %3$s persoon hebben gereageerd"
+  },
+  {
+   "name": "previewMultiReaction_plural",
+   "value": "%1$s %2$s en %3$s personen hebben gereageerd"
+  },
+  {
+   "name": "previewMultiReaction_plural_2",
+   "value": ""
+  },
+  {
+   "name": "previewMultiReaction_plural_3",
+   "value": ""
+  },
+  {
+   "name": "previewReaction",
+   "value": "%2$s %1$s heeft gereageerd"
+  },
+  {
+   "name": "reactionsAll",
+   "value": "Alle"
+  },
+  {
+   "name": "reactionsTitle",
+   "value": "Reacties"
+  },
+  {
+   "name": "readFAQ",
+   "value": "FAQ raadplegen"
+  },
+  {
+   "name": "recentSearchesTitle",
+   "value": "Recente zoekopdrachten"
+  },
+  {
+   "name": "renameFolder",
+   "value": "De map hernoemen"
+  },
+  {
+   "name": "reportDisplayProblemDescription",
+   "value": "Gaat u akkoord om uw gegevens te delen met onze ontwikkelaars zodat zij u kunnen helpen met uw probleem?"
+  },
+  {
+   "name": "reportDisplayProblemTitle",
+   "value": "Een weergaveprobleem melden"
+  },
+  {
+   "name": "reportPhishingTitle",
+   "value": "Een phishing-poging melden"
+  },
+  {
+   "name": "restoreEmailsBackupDate",
+   "value": "Back-updatum"
+  },
+  {
+   "name": "restoreEmailsNoBackup",
+   "value": "Geen back-up gevonden"
+  },
+  {
+   "name": "restoreEmailsText",
+   "value": "Alle e-mails komen terug in uw inbox."
+  },
+  {
+   "name": "restoreEmailsTitle",
+   "value": "Uw e-mails herstellen"
+  },
+  {
+   "name": "reviewAlertTitle",
+   "value": "Vindt u Infomaniak Mail leuk?"
+  },
+  {
+   "name": "saveMailInkDrive",
+   "value": "Opslaan in kDrive"
+  },
+  {
+   "name": "scheduleSendingTitle",
+   "value": "Verzending plannen"
+  },
+  {
+   "name": "scheduledEmailHeader",
+   "value": "Deze e-mail wordt verzonden op: %s"
+  },
+  {
+   "name": "scheduledMessagesFolder",
+   "value": "Geplande berichten"
+  },
+  {
+   "name": "searchAction",
+   "value": "Zoeken"
+  },
+  {
+   "name": "searchAllMessages",
+   "value": "Alle berichten"
+  },
+  {
+   "name": "searchFieldPlaceholder",
+   "value": "E-mail zoeken"
+  },
+  {
+   "name": "searchFilterAttachment",
+   "value": "Bijlagen"
+  },
+  {
+   "name": "searchFilterFolder",
+   "value": "Alle mappen"
+  },
+  {
+   "name": "searchFilterRead",
+   "value": "Gelezen"
+  },
+  {
+   "name": "searchFilterUnread",
+   "value": "Ongelezen"
+  },
+  {
+   "name": "searchFolderName",
+   "value": "Zoeken"
+  },
+  {
+   "name": "selectSignatureNone",
+   "value": "Geen handtekening"
+  },
+  {
+   "name": "send",
+   "value": "Verzenden"
+  },
+  {
+   "name": "sendConfirmationAction",
+   "value": "De bevestiging verzenden"
+  },
+  {
+   "name": "sentFolder",
+   "value": "Verzonden berichten"
+  },
+  {
+   "name": "serverUnavailable",
+   "value": "Servers niet beschikbaar"
+  },
+  {
+   "name": "setAsDefaultAppDescription",
+   "value": "Kies standaard voor een veilige e-maildienst die uw privacy en het milieu respecteert."
+  },
+  {
+   "name": "setAsDefaultAppTitle",
+   "value": "Maak van Infomaniak uw standaard Mail-app"
+  },
+  {
+   "name": "settingsAccentColor",
+   "value": "Accentkleur"
+  },
+  {
+   "name": "settingsAccentColorDescription",
+   "value": "Kies de accentkleur voor de applicatie"
+  },
+  {
+   "name": "settingsAccountManagementTitle",
+   "value": "Accountbeheer"
+  },
+  {
+   "name": "settingsAppLock",
+   "value": "App-vergrendeling"
+  },
+  {
+   "name": "settingsAutoAdvanceDescription",
+   "value": "Selecteer wat u wilt weergeven wanneer een bericht wordt gearchiveerd of verwijderd"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadDescription",
+   "value": "Geef de volgende conversatie weer na archivering of verwijdering"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadTitle",
+   "value": "Volgende conversatie"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsDescription",
+   "value": "Geef de lijst met conversaties weer na archivering of verwijdering"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsTitle",
+   "value": "Lijst van conversaties"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadDescription",
+   "value": "Herhaalt de laatste actie die u heeft uitgevoerd"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadHint",
+   "value": "Selecteert automatisch de volgende of vorige conversatie, afhankelijk van uw laatste interactie."
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadTitle",
+   "value": "Laatste actie herhalen"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadDescription",
+   "value": "Geef de vorige conversatie weer na archivering of verwijdering"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadTitle",
+   "value": "Vorige conversatie"
+  },
+  {
+   "name": "settingsAutoAdvanceTitle",
+   "value": "Automatisch doorschakelen"
+  },
+  {
+   "name": "settingsCancellationPeriodDescription",
+   "value": "U heeft de mogelijkheid om het verzenden van uw e-mail tot 30 seconden te annuleren"
+  },
+  {
+   "name": "settingsCancellationPeriodTitle",
+   "value": "Annuleringsperiode voor verzenden"
+  },
+  {
+   "name": "settingsDataManagementTitle",
+   "value": "Gegevensbeheer"
+  },
+  {
+   "name": "settingsDefault",
+   "value": "Standaard"
+  },
+  {
+   "name": "settingsDelaySeconds",
+   "value": "%d seconden"
+  },
+  {
+   "name": "settingsDensityOptionCompact",
+   "value": "Compact"
+  },
+  {
+   "name": "settingsDensityOptionLarge",
+   "value": "Groot"
+  },
+  {
+   "name": "settingsDensityOptionNormal",
+   "value": "Normaal"
+  },
+  {
+   "name": "settingsDisabled",
+   "value": "Uitgeschakeld"
+  },
+  {
+   "name": "settingsEnableMailDarkMode",
+   "value": "E-mails weergeven in de donkere modus"
+  },
+  {
+   "name": "settingsEnableNotifications",
+   "value": "Meldingen inschakelen"
+  },
+  {
+   "name": "settingsEnabled",
+   "value": "Ingeschakeld"
+  },
+  {
+   "name": "settingsExternalContentDescription",
+   "value": "Externe inhoud weergeven"
+  },
+  {
+   "name": "settingsExternalContentTitle",
+   "value": "Externe inhoud"
+  },
+  {
+   "name": "settingsInboxAlias",
+   "value": "Alias"
+  },
+  {
+   "name": "settingsInboxRedirect",
+   "value": "Doorsturingen"
+  },
+  {
+   "name": "settingsInboxRules",
+   "value": "Regels"
+  },
+  {
+   "name": "settingsInboxType",
+   "value": "Type inbox"
+  },
+  {
+   "name": "settingsMailboxGeneralAutoreply",
+   "value": "Automatisch antwoord"
+  },
+  {
+   "name": "settingsMailboxGeneralFolders",
+   "value": "Mapinstellingen"
+  },
+  {
+   "name": "settingsMailboxGeneralNotifications",
+   "value": "Meldingen"
+  },
+  {
+   "name": "settingsMailboxGeneralSignature",
+   "value": "Handtekeninginstellingen"
+  },
+  {
+   "name": "settingsOptionAlways",
+   "value": "Altijd"
+  },
+  {
+   "name": "settingsOptionAskMe",
+   "value": "Vragen"
+  },
+  {
+   "name": "settingsOptionThreadModeConversation",
+   "value": "Discussies"
+  },
+  {
+   "name": "settingsOptionThreadModeMessage",
+   "value": "Berichten"
+  },
+  {
+   "name": "settingsPrivacyDeleteSearchHistory",
+   "value": "Zoekgeschiedenis wissen"
+  },
+  {
+   "name": "settingsPrivacyViewLogs",
+   "value": "Logboeken raadplegen"
+  },
+  {
+   "name": "settingsSectionAppearance",
+   "value": "Weergave"
+  },
+  {
+   "name": "settingsSectionDataPrivacy",
+   "value": "Gegevens & Privacy"
+  },
+  {
+   "name": "settingsSectionEmailAddresses",
+   "value": "E-mailadressen"
+  },
+  {
+   "name": "settingsSectionGeneral",
+   "value": "Algemeen"
+  },
+  {
+   "name": "settingsSectionPrivacy",
+   "value": "Privacy"
+  },
+  {
+   "name": "settingsSectionSecurity",
+   "value": "Beveiliging"
+  },
+  {
+   "name": "settingsSecurityAdsFilter",
+   "value": "Advertentie- en sociale netwerkenfilter"
+  },
+  {
+   "name": "settingsSecurityBlockedRecipients",
+   "value": "Geblokkeerde/geautoriseerde afzenders"
+  },
+  {
+   "name": "settingsSecuritySpamFilter",
+   "value": "Spamfilter"
+  },
+  {
+   "name": "settingsSelectDisplayModeDescription",
+   "value": "Selecteer een weergavemodus"
+  },
+  {
+   "name": "settingsSendAcknowledgementSubtitle",
+   "value": "Vraag een leesbevestiging voor elk verzonden bericht"
+  },
+  {
+   "name": "settingsSendAcknowledgementTitle",
+   "value": "Leesbevestigingen"
+  },
+  {
+   "name": "settingsSendIncludeOriginalMessage",
+   "value": "Het originele bericht opnemen in het antwoord"
+  },
+  {
+   "name": "settingsSendTitle",
+   "value": "Verzenden"
+  },
+  {
+   "name": "settingsSignatureDescription",
+   "value": "Selecteer een standaardhandtekening"
+  },
+  {
+   "name": "settingsSignatureTitle",
+   "value": "Handtekeningen"
+  },
+  {
+   "name": "settingsSwipeActionNone",
+   "value": "Geen"
+  },
+  {
+   "name": "settingsSwipeActionQuickActionsMenu",
+   "value": "Snelle acties-menu"
+  },
+  {
+   "name": "settingsSwipeActionReadUnread",
+   "value": "Gelezen/Ongelezen"
+  },
+  {
+   "name": "settingsSwipeActionToDefine",
+   "value": "In te stellen"
+  },
+  {
+   "name": "settingsSwipeActionsTitle",
+   "value": "Veeg-acties in de e-mailapp"
+  },
+  {
+   "name": "settingsSwipeDescription",
+   "value": "Veeg items in uw inbox en krijg snel toegang tot uw meest voorkomende acties"
+  },
+  {
+   "name": "settingsSwipeLongLeft",
+   "value": "Lange veeg naar links"
+  },
+  {
+   "name": "settingsSwipeLongRight",
+   "value": "Lange veeg naar rechts"
+  },
+  {
+   "name": "settingsSwipeShortLeft",
+   "value": "Korte veeg naar links"
+  },
+  {
+   "name": "settingsSwipeShortRight",
+   "value": "Korte veeg naar rechts"
+  },
+  {
+   "name": "settingsThemeDescription",
+   "value": "Themakeuze"
+  },
+  {
+   "name": "settingsThreadListDensityTitle",
+   "value": "Dichtheid van de conversatielijst"
+  },
+  {
+   "name": "settingsThreadModeTitle",
+   "value": "Weergavemodus van berichten"
+  },
+  {
+   "name": "settingsThreadModeWarningDescription",
+   "value": "Let op: als u deze optie wijzigt, worden al uw berichten opnieuw gedownload"
+  },
+  {
+   "name": "settingsThreadModeWarningTitle",
+   "value": "Overschakelen naar %s modus?"
+  },
+  {
+   "name": "settingsTitle",
+   "value": "Instellingen"
+  },
+  {
+   "name": "settingsTransferAsAttachment",
+   "value": "Als bijlage"
+  },
+  {
+   "name": "settingsTransferEmailsDescription",
+   "value": "Wanneer u een e-mail doorstuurt, kiest u de weergavemodus die het best bij u past"
+  },
+  {
+   "name": "settingsTransferEmailsTitle",
+   "value": "E-mails doorsturen"
+  },
+  {
+   "name": "settingsTransferInBody",
+   "value": "In de tekst van het bericht"
+  },
+  {
+   "name": "shareEmail",
+   "value": "E-mail delen"
+  },
+  {
+   "name": "shortcutContactCardTitle",
+   "value": "Mijn contactkaart"
+  },
+  {
+   "name": "shortcutNewMessageTitle",
+   "value": "Nieuw bericht"
+  },
+  {
+   "name": "shortcutRefreshAction",
+   "value": "Vernieuwen"
+  },
+  {
+   "name": "shortcutSupportTitle",
+   "value": "Hulp & Ondersteuning"
+  },
+  {
+   "name": "snackBarAccountDeleted",
+   "value": "Account verwijderd"
+  },
+  {
+   "name": "snackbarAcknowledgementFailure",
+   "value": "Verzenden mislukt"
+  },
+  {
+   "name": "snackbarAcknowledgementSuccess",
+   "value": "Leesbevestiging verzonden"
+  },
+  {
+   "name": "snackbarAdminDisabledEmailSendingFromAddress",
+   "value": "Een beheerder heeft het verzenden van e-mails vanaf dit adres uitgeschakeld"
+  },
+  {
+   "name": "snackbarAdminDisabledMessageSending",
+   "value": "Een beheerder heeft het verzenden van berichten uitgeschakeld"
+  },
+  {
+   "name": "snackbarBlockUserConfirmation",
+   "value": "De afzender is nu geblokkeerd"
+  },
+  {
+   "name": "snackbarCalendarChoiceSent",
+   "value": "Antwoord verwerkt"
+  },
+  {
+   "name": "snackbarContactSaved",
+   "value": "Nieuw contact succesvol geregistreerd"
+  },
+  {
+   "name": "snackbarDeletedConversation",
+   "value": "Het gesprek bestaat niet meer"
+  },
+  {
+   "name": "snackbarDisplayProblemReported",
+   "value": "Weergaveprobleem gemeld"
+  },
+  {
+   "name": "snackbarDraftDeleted",
+   "value": "Concept verwijderd"
+  },
+  {
+   "name": "snackbarDraftSaved",
+   "value": "Concept opgeslagen"
+  },
+  {
+   "name": "snackbarDraftSaving",
+   "value": "Concept aan het opslaan"
+  },
+  {
+   "name": "snackbarEmailCopiedToClipboard",
+   "value": "E-mailadres gekopieerd naar het klembord"
+  },
+  {
+   "name": "snackbarEmailSending",
+   "value": "E-mail wordt verzonden"
+  },
+  {
+   "name": "snackbarEmailSent",
+   "value": "E-mail verzonden"
+  },
+  {
+   "name": "snackbarInvalidUrl",
+   "value": "Ongeldige URL"
+  },
+  {
+   "name": "snackbarMessageDeletedPermanently",
+   "value": "Bericht verwijderd"
+  },
+  {
+   "name": "snackbarMessageMoved",
+   "value": "Bericht verplaatst naar %s"
+  },
+  {
+   "name": "snackbarMessageMovedToSpam",
+   "value": "Bericht verplaatst naar spam en gebruiker geblokkeerd"
+  },
+  {
+   "name": "snackbarMoveCancelled",
+   "value": "Verplaatsing geannuleerd"
+  },
+  {
+   "name": "snackbarPasswordCopied",
+   "value": "Wachtwoord gekopieerd"
+  },
+  {
+   "name": "snackbarReactionSent",
+   "value": "Reactie %s verzonden"
+  },
+  {
+   "name": "snackbarReportPhishingConfirmation",
+   "value": "Succesvol gemeld"
+  },
+  {
+   "name": "snackbarReportPhishingError",
+   "value": "Er is een fout opgetreden bij het melden, probeer het opnieuw."
+  },
+  {
+   "name": "snackbarRestorationLaunched",
+   "value": "Het herstel starten"
+  },
+  {
+   "name": "snackbarSaveInDraft",
+   "value": "Uw bericht is opgeslagen in concepten."
+  },
+  {
+   "name": "snackbarScheduleSaved",
+   "value": "Het bericht wordt verzonden op %s"
+  },
+  {
+   "name": "snackbarScheduling",
+   "value": "Het bericht wordt gepland"
+  },
+  {
+   "name": "snackbarSendCancelled",
+   "value": "Verzenden geannuleerd"
+  },
+  {
+   "name": "snackbarSnoozeSuccess",
+   "value": "U ontvangt een herinnering voor dit bericht %s"
+  },
+  {
+   "name": "snackbarSubjectCopiedToClipboard",
+   "value": "Onderwerp gekopieerd naar het klembord"
+  },
+  {
+   "name": "snackbarThreadMoved",
+   "value": "Conversatie verplaatst naar %s"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam",
+   "value": "Conversatie verplaatst naar Spam en gebruiker geblokkeerd"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural",
+   "value": "Conversaties verplaatst naar Spam en gebruikers geblokkeerd"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural",
+   "value": "Conversaties verplaatst naar %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarUnsubscribeFailure",
+   "value": "Afmelden niet mogelijk"
+  },
+  {
+   "name": "snackbarUnsubscribeSuccess",
+   "value": "Afmelden voltooid"
+  },
+  {
+   "name": "snoozeAlertTitle",
+   "value": "Uitgesteld tot: %s"
+  },
+  {
+   "name": "snoozedFolder",
+   "value": "Uitgesteld"
+  },
+  {
+   "name": "socialNetworksFolder",
+   "value": "Sociale netwerken"
+  },
+  {
+   "name": "spamFolder",
+   "value": "Spam"
+  },
+  {
+   "name": "subjectTitle",
+   "value": "Onderwerp:"
+  },
+  {
+   "name": "superCollapsedBlock",
+   "value": "Alles bekijken (%d)"
+  },
+  {
+   "name": "syncCalendarsAndContactsDescription",
+   "value": "Bekijk uw contacten en agenda rechtstreeks vanaf uw apparaat."
+  },
+  {
+   "name": "syncCalendarsAndContactsTitle",
+   "value": "Synchronisatie van agenda’s en contacten"
+  },
+  {
+   "name": "syncTutorialCopyPasswordDescription",
+   "value": "Kopieer het wachtwoord, u hebt het nodig om de volgende stap te valideren."
+  },
+  {
+   "name": "syncTutorialCopyPasswordTitle",
+   "value": "Validatiewachtwoord kopiëren"
+  },
+  {
+   "name": "syncTutorialDownloadProfileDescription",
+   "value": "Klik op \"Download\" om het profiel te downloaden en sta daarna de download toe."
+  },
+  {
+   "name": "syncTutorialDownloadProfileTitle",
+   "value": "Configuratieprofiel downloaden"
+  },
+  {
+   "name": "syncTutorialInstallProfileStep1",
+   "value": "Open in uw instellingen het tabblad \"Gedownload profiel\" en klik op installeren."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep2",
+   "value": "Voer de code in: voer de **pincode** van uw telefoon in."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep3",
+   "value": "Klik op **Installeren**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep4",
+   "value": "Voer het validatiewachtwoord **twee keer** in: één keer voor agenda’s en één keer voor adresboeken."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep5",
+   "value": "Ga terug naar uw Mail-applicatie."
+  },
+  {
+   "name": "syncTutorialInstallProfileTip",
+   "value": "Typ \"Gedownload profiel\" in de zoekfunctie van uw instellingen om het tabblad gemakkelijk te vinden!"
+  },
+  {
+   "name": "syncTutorialInstallProfileTitle",
+   "value": "Profiel installeren"
+  },
+  {
+   "name": "syncTutorialStepCount",
+   "value": "%1$d van %2$d"
+  },
+  {
+   "name": "tfa_buttonApprove",
+   "value": "Goedkeuren"
+  },
+  {
+   "name": "tfa_buttonDeny",
+   "value": "Weigeren"
+  },
+  {
+   "name": "tfa_buttonEditPassword",
+   "value": "Wachtwoord bewerken"
+  },
+  {
+   "name": "tfa_twoFactorAuthAlreadyProcessedErrorTitle",
+   "value": "Dit verzoek is al verwerkt"
+  },
+  {
+   "name": "tfa_twoFactorAuthCheckOriginDescription",
+   "value": "Heeft u deze actie niet geïnitieerd?\nControleer uw actieve apparaten en verbind de apparaten die u niet herkent."
+  },
+  {
+   "name": "tfa_twoFactorAuthConfirmationDescription",
+   "value": "Door deze inlogpoging te bevestigen, geeft u dat apparaat toegang tot uw Infomaniak-account"
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedDescription",
+   "value": "U heeft een inlogpoging geweigerd. Om uw account te beveiligen, wijzigt u uw wachtwoord.\n\nAls u de bron bent van deze poging, probeer dan opnieuw in te loggen."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedTitle",
+   "value": "Verbinding geweigerd"
+  },
+  {
+   "name": "tfa_twoFactorAuthDeviceLabel",
+   "value": "Apparaat"
+  },
+  {
+   "name": "tfa_twoFactorAuthExpiredErrorTitle",
+   "value": "Dit inlogverzoek is verlopen"
+  },
+  {
+   "name": "tfa_twoFactorAuthGenericErrorDescription",
+   "value": "Kan de bewerking niet voltooien.\nProbeer het opnieuw."
+  },
+  {
+   "name": "tfa_twoFactorAuthJustNowLabel",
+   "value": "Zojuist"
+  },
+  {
+   "name": "tfa_twoFactorAuthLocationLabel",
+   "value": "Locatie"
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorDescription",
+   "value": "Kan de bewerking niet voltooien.\nControleer uw verbinding en probeer het opnieuw."
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorTitle",
+   "value": "Geen netwerkverbinding"
+  },
+  {
+   "name": "tfa_twoFactorAuthTryingToLogInTitle",
+   "value": "Probeert u in te loggen?"
+  },
+  {
+   "name": "tfa_twoFactorAuthWhenLabel",
+   "value": "Wanneer"
+  },
+  {
+   "name": "thisAfternoon",
+   "value": "Vanmiddag"
+  },
+  {
+   "name": "thisEvening",
+   "value": "Vanavond"
+  },
+  {
+   "name": "threadListEmptyFolderAlertDescription",
+   "value": "Weet u zeker dat u alle berichten in deze map definitief wilt verwijderen?"
+  },
+  {
+   "name": "threadListEmptySpamButton",
+   "value": "Spam leegmaken"
+  },
+  {
+   "name": "threadListEmptyTrashButton",
+   "value": "Prullenbak leegmaken"
+  },
+  {
+   "name": "threadListHeaderLastUpdate",
+   "value": "Bijgewerkt %s"
+  },
+  {
+   "name": "threadListHeaderUnreadCount",
+   "value": "%s ongelezen"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural",
+   "value": "%s ongelezen"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_2",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_3",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUpdating",
+   "value": "Ophalen bezig"
+  },
+  {
+   "name": "threadListSectionLastWeek",
+   "value": "Vorige week"
+  },
+  {
+   "name": "threadListSectionThisMonth",
+   "value": "Deze maand"
+  },
+  {
+   "name": "threadListSectionThisWeek",
+   "value": "Deze week"
+  },
+  {
+   "name": "threadListSectionToday",
+   "value": "Vandaag"
+  },
+  {
+   "name": "threadListSpamHint",
+   "value": "Berichten die langer dan 30 dagen in de spam-map staan, worden automatisch verwijderd."
+  },
+  {
+   "name": "threadListTrashHint",
+   "value": "Berichten die langer dan 30 dagen in de prullenbak staan, worden automatisch verwijderd."
+  },
+  {
+   "name": "toTitle",
+   "value": "Aan:"
+  },
+  {
+   "name": "tomorrowMorning",
+   "value": "Morgenochtend"
+  },
+  {
+   "name": "tooManyRecipients",
+   "value": "U kunt dit adres niet toevoegen omdat u de limiet van ontvangers heeft bereikt"
+  },
+  {
+   "name": "translationTargetSameAsSource",
+   "value": "Dit bericht is al in uw taal"
+  },
+  {
+   "name": "trashFolder",
+   "value": "Prullenbak"
+  },
+  {
+   "name": "unblockButton",
+   "value": "Deblokkeren"
+  },
+  {
+   "name": "unknownDialogTitleExpeditor",
+   "value": "Onbekende afzender"
+  },
+  {
+   "name": "unknownDialogTitleRecipient",
+   "value": "Onbekende ontvanger"
+  },
+  {
+   "name": "unknownRecipientTitle",
+   "value": "(onbekend)"
+  },
+  {
+   "name": "unknownTag",
+   "value": "Onbekend"
+  },
+  {
+   "name": "unsubscribeButtonTitle",
+   "value": "Afmelden"
+  },
+  {
+   "name": "updateAvailableDescription",
+   "value": "Om optimaal van Infomaniak Mail te profiteren, raden we u aan uw applicatie bij te werken."
+  },
+  {
+   "name": "updateAvailableTitle",
+   "value": "Update beschikbaar!"
+  },
+  {
+   "name": "updateVersionDescription",
+   "value": "Voor uw veiligheid en om uw ervaring te verbeteren, werk uw apparaat bij."
+  },
+  {
+   "name": "updateVersionTitle",
+   "value": "Uw ervaring kan minder goed zijn omdat uw apparaat niet up-to-date is"
+  },
+  {
+   "name": "urlEntryTitle",
+   "value": "Een hyperlink maken"
+  },
+  {
+   "name": "urlPlaceholder",
+   "value": "URL"
+  },
+  {
+   "name": "urlUserReportiOS",
+   "value": "https://feedback.userreport.com/d6b0e711-0c77-459c-9d06-79f92264f221/"
+  },
+  {
+   "name": "usernameTitle",
+   "value": "Gebruikersnaam"
+  },
+  {
+   "name": "warningEventHasPassed",
+   "value": "Dit evenement is al voorbij"
+  },
+  {
+   "name": "warningEventIsCancelled",
+   "value": "Dit evenement is geannuleerd"
+  },
+  {
+   "name": "warningNotificationsDisabledButton",
+   "value": "Schakel ze in via de instellingen"
+  },
+  {
+   "name": "warningNotificationsDisabledDescription",
+   "value": "WAARSCHUWING: Pushmeldingen zijn uitgeschakeld."
+  },
+  {
+   "name": "workInProgressTitle",
+   "value": "Binnenkort beschikbaar"
+  },
+  {
+   "name": "buttonSave",
+   "value": "Opslaan"
+  }
+ ]
+}

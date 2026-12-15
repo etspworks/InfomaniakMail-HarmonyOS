@@ -1,0 +1,3224 @@
+{
+ "string": [
+  {
+   "name": "settingsLanguageTitle",
+   "value": "Język"
+  },
+  {
+   "name": "NSCameraUsageDescription",
+   "value": "Aparat będzie używany do dołączenia zdjęcia do Twojego e-maila."
+  },
+  {
+   "name": "NSContactsUsageDescription",
+   "value": "Lokalne kontakty będą używane do wyświetlania informacji o odbiorcach. NIE będziemy ich wysyłać na serwer."
+  },
+  {
+   "name": "NSFaceIDUsageDescription",
+   "value": "Face ID będzie używane do odblokowania aplikacji."
+  },
+  {
+   "name": "NSPhotoLibraryAddUsageDescription",
+   "value": "Dostęp do zdjęć umożliwia zapisywanie obrazów w Twojej bibliotece zdjęć."
+  },
+  {
+   "name": "NSPhotoLibraryUsageDescription",
+   "value": "Dostęp do zdjęć umożliwia zapisywanie obrazów w Twojej bibliotece zdjęć."
+  },
+  {
+   "name": "accentColorBlueTitle",
+   "value": "Niebieski"
+  },
+  {
+   "name": "accentColorPinkTitle",
+   "value": "Różowy"
+  },
+  {
+   "name": "accentColorSystemTitle",
+   "value": "Kolor systemowy"
+  },
+  {
+   "name": "acknowledgementMessage",
+   "value": "Nadawca zażądał potwierdzenia przeczytania."
+  },
+  {
+   "name": "acknowledgementMessageSent",
+   "value": "Potwierdzenie przeczytania zostało wysłane do nadawcy."
+  },
+  {
+   "name": "actionArchive",
+   "value": "Archiwizuj"
+  },
+  {
+   "name": "actionBlockSender",
+   "value": "Zablokuj nadawcę"
+  },
+  {
+   "name": "actionCancelSnooze",
+   "value": "Anuluj uśpienie"
+  },
+  {
+   "name": "actionCloseSummaryWindow",
+   "value": "Zamknij okno podsumowania"
+  },
+  {
+   "name": "actionDelete",
+   "value": "Usuń"
+  },
+  {
+   "name": "actionEditMenu",
+   "value": "Edytuj menu"
+  },
+  {
+   "name": "actionForward",
+   "value": "Prześlij dalej"
+  },
+  {
+   "name": "actionMarkAsRead",
+   "value": "Oznacz jako przeczytane"
+  },
+  {
+   "name": "actionMarkAsUnread",
+   "value": "Oznacz jako nieprzeczytane"
+  },
+  {
+   "name": "actionModifySnooze",
+   "value": "Zmień uśpienie"
+  },
+  {
+   "name": "actionMove",
+   "value": "Przenieś"
+  },
+  {
+   "name": "actionMoveToInbox",
+   "value": "Przenieś do skrzynki odbiorczej"
+  },
+  {
+   "name": "actionNonSpam",
+   "value": "Zgłoś jako nie spam"
+  },
+  {
+   "name": "actionPhishing",
+   "value": "Zgłoś phishing"
+  },
+  {
+   "name": "actionPrint",
+   "value": "Drukuj"
+  },
+  {
+   "name": "actionRename",
+   "value": "Zmień nazwę"
+  },
+  {
+   "name": "actionReply",
+   "value": "Odpowiedz"
+  },
+  {
+   "name": "actionReplyAll",
+   "value": "Odpowiedz wszystkim"
+  },
+  {
+   "name": "actionReportDisplayProblem",
+   "value": "Zgłoś problem wyświetlania"
+  },
+  {
+   "name": "actionShortMarkAsRead",
+   "value": "Przeczytane"
+  },
+  {
+   "name": "actionShortMarkAsUnread",
+   "value": "Nieprzeczytane"
+  },
+  {
+   "name": "actionShortSpam",
+   "value": "Spam"
+  },
+  {
+   "name": "actionShortStar",
+   "value": "Ulubione"
+  },
+  {
+   "name": "actionSnooze",
+   "value": "Uśpij"
+  },
+  {
+   "name": "actionSpam",
+   "value": "Zgłoś jako spam"
+  },
+  {
+   "name": "actionStar",
+   "value": "Dodaj do ulubionych"
+  },
+  {
+   "name": "actionSummarize",
+   "value": "Podsumuj"
+  },
+  {
+   "name": "actionUnstar",
+   "value": "Usuń z ulubionych"
+  },
+  {
+   "name": "actionViewInDark",
+   "value": "Zobacz w ciemnym motywie"
+  },
+  {
+   "name": "actionViewInLight",
+   "value": "Zobacz w jasnym motywie"
+  },
+  {
+   "name": "activeFocusFilterTitle",
+   "value": "Filtrowanie skrzynek pocztowych"
+  },
+  {
+   "name": "addLinkTextPlaceholder",
+   "value": "Tekst do wyświetlenia"
+  },
+  {
+   "name": "addUnknownRecipientAlreadyUsed",
+   "value": "Ten adres e-mail jest już używany"
+  },
+  {
+   "name": "addUnknownRecipientInvalidEmail",
+   "value": "Adres e-mail jest nieprawidłowy"
+  },
+  {
+   "name": "addUnknownRecipientTitle",
+   "value": "Dodaj odbiorcę"
+  },
+  {
+   "name": "addressBookTitle",
+   "value": "Książka adresowa: %s"
+  },
+  {
+   "name": "aiButtonInsert",
+   "value": "Wstaw"
+  },
+  {
+   "name": "aiButtonRefine",
+   "value": "Dopracuj"
+  },
+  {
+   "name": "aiButtonRetry",
+   "value": "Spróbuj ponownie"
+  },
+  {
+   "name": "aiDiscoveryDescription",
+   "value": "Upraszczaj pisanie wiadomości dzięki Sztucznej Inteligencji."
+  },
+  {
+   "name": "aiDiscoveryTitle",
+   "value": "Pisz e-maile z pomocą Euri"
+  },
+  {
+   "name": "aiErrorContextMaxTokenReached",
+   "value": "E-mail, na który odpowiadasz, jest zbyt długi, aby sztuczna inteligencja mogła wygenerować odpowiedź.\n\nPodsumuj, co chcesz powiedzieć, aby uzyskać pomoc."
+  },
+  {
+   "name": "aiErrorMaxTokenReached",
+   "value": "Twoje zapytanie jest zbyt długie, skróć je."
+  },
+  {
+   "name": "aiErrorTooManyRequests",
+   "value": "Zbyt wiele zapytań w krótkim czasie. Poczekaj chwilę."
+  },
+  {
+   "name": "aiErrorUnknown",
+   "value": "Wystąpił błąd. Jeśli błąd będzie się powtarzał, skontaktuj się z naszym działem wsparcia.\nDziękujemy za cierpliwość."
+  },
+  {
+   "name": "aiMenuEditRequest",
+   "value": "Edytuj moje zapytanie"
+  },
+  {
+   "name": "aiMenuExpand",
+   "value": "Rozwiń"
+  },
+  {
+   "name": "aiMenuFriendlyWriting",
+   "value": "Pisanie przyjazne"
+  },
+  {
+   "name": "aiMenuRegenerate",
+   "value": "Wygeneruj odpowiedź ponownie"
+  },
+  {
+   "name": "aiMenuSeriousWriting",
+   "value": "Pisanie formalne"
+  },
+  {
+   "name": "aiMenuShorten",
+   "value": "Skróć"
+  },
+  {
+   "name": "aiPromptAnswer",
+   "value": "Wyjaśnij Euri, jak uzyskać pomoc w odpowiedzi na ten e-mail."
+  },
+  {
+   "name": "aiPromptExample1",
+   "value": "e-mail z podziękowaniem za prezent powitalny"
+  },
+  {
+   "name": "aiPromptExample2",
+   "value": "e-mail potwierdzający rezerwację hotelu"
+  },
+  {
+   "name": "aiPromptExample3",
+   "value": "e-mail z podziękowaniem za zaproszenie na wydarzenie"
+  },
+  {
+   "name": "aiPromptExample4",
+   "value": "zaproszenie na wydarzenie firmowe"
+  },
+  {
+   "name": "aiPromptExample5",
+   "value": "e-mail z prośbą o spotkanie z ważnym klientem"
+  },
+  {
+   "name": "aiPromptGenerationLoader",
+   "value": "Euria pisze…"
+  },
+  {
+   "name": "aiPromptPlaceholder",
+   "value": "Powiedz Euri, co chcesz napisać. Na przykład \"%s\"."
+  },
+  {
+   "name": "aiPromptTitle",
+   "value": "Euria"
+  },
+  {
+   "name": "aiPromptValidateButton",
+   "value": "Wygeneruj"
+  },
+  {
+   "name": "aiReplaceSubjectDescription",
+   "value": "Temat zostanie zmieniony na:\n\n%s"
+  },
+  {
+   "name": "aiReplaceSubjectTitle",
+   "value": "Zamienić obecny temat na propozycję Euri?"
+  },
+  {
+   "name": "aiReplacementDialogDescription",
+   "value": "Klikając \"Zamień\", istniejąca treść zostanie utracona."
+  },
+  {
+   "name": "aiReplacementDialogPositiveButton",
+   "value": "Zamień"
+  },
+  {
+   "name": "aiReplacementDialogTitle",
+   "value": "Zamienić istniejącą treść?"
+  },
+  {
+   "name": "alertBlockedImagesDescription",
+   "value": "Dla Twojego bezpieczeństwa zablokowaliśmy niektóre treści w tej wiadomości."
+  },
+  {
+   "name": "alertBlockedImagesDisplayContent",
+   "value": "Wyświetl treść"
+  },
+  {
+   "name": "alertNotificationsDisabledButton",
+   "value": "Zobacz ustawienia"
+  },
+  {
+   "name": "alertNotificationsDisabledDescription",
+   "value": "Włącz powiadomienia dla Infomaniak Mail **w ustawieniach systemowych**, aby otrzymywać powiadomienia o nowych wiadomościach"
+  },
+  {
+   "name": "alertNotificationsDisabledTitle",
+   "value": "Powiadomienia wyłączone"
+  },
+  {
+   "name": "alertSenderNoReply",
+   "value": "Uwaga, nadawca tej wiadomości e-mail wydaje się nie oczekiwać odpowiedzi."
+  },
+  {
+   "name": "appSecurityDescription",
+   "value": "Chroń dostęp do aplikacji, włączając blokadę telefonu."
+  },
+  {
+   "name": "applock_buttonUnlock",
+   "value": "Odblokuj"
+  },
+  {
+   "name": "applock_lockAppTitle",
+   "value": "Aplikacja zablokowana"
+  },
+  {
+   "name": "archiveFolder",
+   "value": "Zarchiwizowane"
+  },
+  {
+   "name": "askEuriaTitle",
+   "value": "Zapytaj Eurię"
+  },
+  {
+   "name": "attachMailboxDescription1",
+   "value": "Jeśli masz już adres e-mail Infomaniak, zaloguj się teraz"
+  },
+  {
+   "name": "attachMailboxDescription2",
+   "value": "Obsługiwane są tylko adresy e-mail Infomaniak"
+  },
+  {
+   "name": "attachMailboxInputHint",
+   "value": "Adres e-mail"
+  },
+  {
+   "name": "attachMailboxPasswordInputHint",
+   "value": "Hasło"
+  },
+  {
+   "name": "attachMailboxTitle",
+   "value": "Dodaj adres e-mail"
+  },
+  {
+   "name": "attachmentActionFile",
+   "value": "Załącz plik"
+  },
+  {
+   "name": "attachmentActionPhotoLibrary",
+   "value": "Wyślij zdjęcie z biblioteki zdjęć"
+  },
+  {
+   "name": "attachmentActionTitle",
+   "value": "Dodaj załącznik"
+  },
+  {
+   "name": "attachmentFileLimitReached",
+   "value": "Pliki, które próbujesz wysłać, przekraczają limit 25 MB dla załączników"
+  },
+  {
+   "name": "attachmentsReminderDescription",
+   "value": "Wspomniałeś o załączniku, ale nie dodano żadnego pliku. Wysłać mimo to?"
+  },
+  {
+   "name": "attachmentsReminderTitle",
+   "value": "Brakujący załącznik"
+  },
+  {
+   "name": "attendeesListTitle",
+   "value": "Lista uczestników (%d)"
+  },
+  {
+   "name": "bccTitle",
+   "value": "UDW:"
+  },
+  {
+   "name": "blockAnExpeditorTitle",
+   "value": "Zablokuj nadawcę"
+  },
+  {
+   "name": "blockExpeditorTitle",
+   "value": "Zablokuj %s"
+  },
+  {
+   "name": "blockMultipleExpeditorsTitle",
+   "value": "Zablokuj %d nadawców"
+  },
+  {
+   "name": "buttonAccept",
+   "value": "Akceptuj"
+  },
+  {
+   "name": "buttonAccountDelete",
+   "value": "Usuń konto"
+  },
+  {
+   "name": "buttonAccountLogOut",
+   "value": "Wyloguj się"
+  },
+  {
+   "name": "buttonAccountSwitch",
+   "value": "Zmień konto"
+  },
+  {
+   "name": "buttonActivate",
+   "value": "Aktywuj"
+  },
+  {
+   "name": "buttonAddAccount",
+   "value": "Dodaj konto"
+  },
+  {
+   "name": "buttonAddEmailAddress",
+   "value": "Dodaj adres e-mail"
+  },
+  {
+   "name": "buttonAddReaction",
+   "value": "Dodaj reakcję"
+  },
+  {
+   "name": "buttonAllReactions",
+   "value": "Wszystkie"
+  },
+  {
+   "name": "buttonAttachMailbox",
+   "value": "Dodaj ten adres e-mail"
+  },
+  {
+   "name": "buttonAttachment",
+   "value": "Dodaj załącznik"
+  },
+  {
+   "name": "buttonAttendees",
+   "value": "Uczestnicy"
+  },
+  {
+   "name": "buttonBackToApp",
+   "value": "Powrót do aplikacji Mail"
+  },
+  {
+   "name": "buttonBlockAnExpeditor",
+   "value": "Zablokuj"
+  },
+  {
+   "name": "buttonBold",
+   "value": "Pogrubienie"
+  },
+  {
+   "name": "buttonCamera",
+   "value": "Zrób zdjęcie"
+  },
+  {
+   "name": "buttonCancel",
+   "value": "Anuluj"
+  },
+  {
+   "name": "buttonCancelFormatting",
+   "value": "Anuluj formatowanie"
+  },
+  {
+   "name": "buttonCancelReminder",
+   "value": "Anuluj przypomnienie"
+  },
+  {
+   "name": "buttonClose",
+   "value": "Zamknij"
+  },
+  {
+   "name": "buttonConfirm",
+   "value": "Potwierdź"
+  },
+  {
+   "name": "buttonConfirmRestoreEmails",
+   "value": "Przywróć"
+  },
+  {
+   "name": "buttonContinue",
+   "value": "Kontynuuj"
+  },
+  {
+   "name": "buttonCopy",
+   "value": "Kopiuj"
+  },
+  {
+   "name": "buttonCopyPassword",
+   "value": "Kopiuj hasło"
+  },
+  {
+   "name": "buttonCreate",
+   "value": "Utwórz"
+  },
+  {
+   "name": "buttonCreateFolder",
+   "value": "Dodaj folder"
+  },
+  {
+   "name": "buttonCustomSchedule",
+   "value": "Niestandardowy harmonogram"
+  },
+  {
+   "name": "buttonDownload",
+   "value": "Pobierz"
+  },
+  {
+   "name": "buttonDownloadAll",
+   "value": "Pobierz wszystko"
+  },
+  {
+   "name": "buttonEditText",
+   "value": "Edytuj tekst"
+  },
+  {
+   "name": "buttonFeedback",
+   "value": "Opinia"
+  },
+  {
+   "name": "buttonFolders",
+   "value": "Foldery"
+  },
+  {
+   "name": "buttonGoToSettings",
+   "value": "Przejdź do ustawień"
+  },
+  {
+   "name": "buttonHelp",
+   "value": "Pomoc"
+  },
+  {
+   "name": "buttonHyperlink",
+   "value": "Dodaj hiperłącze"
+  },
+  {
+   "name": "buttonImDone",
+   "value": "Gotowe"
+  },
+  {
+   "name": "buttonImportEmails",
+   "value": "Importuj e-maile"
+  },
+  {
+   "name": "buttonItalic",
+   "value": "Kursywa"
+  },
+  {
+   "name": "buttonLater",
+   "value": "Później"
+  },
+  {
+   "name": "buttonLoadMore",
+   "value": "Załaduj więcej rozmów"
+  },
+  {
+   "name": "buttonLogInDifferentAccount",
+   "value": "Zaloguj się innym kontem"
+  },
+  {
+   "name": "buttonLogin",
+   "value": "Zaloguj się"
+  },
+  {
+   "name": "buttonMaybe",
+   "value": "Może"
+  },
+  {
+   "name": "buttonModify",
+   "value": "Modyfikuj"
+  },
+  {
+   "name": "buttonMore",
+   "value": "Więcej"
+  },
+  {
+   "name": "buttonMultiselect",
+   "value": "Wybierz"
+  },
+  {
+   "name": "buttonNewMessage",
+   "value": "Nowa wiadomość"
+  },
+  {
+   "name": "buttonNewWindow",
+   "value": "Nowe okno"
+  },
+  {
+   "name": "buttonNo",
+   "value": "Nie"
+  },
+  {
+   "name": "buttonOpenKdrive",
+   "value": "Otwórz w kDrive"
+  },
+  {
+   "name": "buttonOpenMyCalendar",
+   "value": "Otwórz w moim kalendarzu"
+  },
+  {
+   "name": "buttonRefuse",
+   "value": "Odmów"
+  },
+  {
+   "name": "buttonReschedule",
+   "value": "Przełóż"
+  },
+  {
+   "name": "buttonRestoreEmails",
+   "value": "Przywróć e-maile"
+  },
+  {
+   "name": "buttonSee",
+   "value": "Zobacz"
+  },
+  {
+   "name": "buttonSelectAll",
+   "value": "Wszystko"
+  },
+  {
+   "name": "buttonSendWithDifferentAddress",
+   "value": "Wyślij z innego adresu"
+  },
+  {
+   "name": "buttonSetNow",
+   "value": "Ustaw teraz"
+  },
+  {
+   "name": "buttonShare",
+   "value": "Udostępnij"
+  },
+  {
+   "name": "buttonShowOriginal",
+   "value": "Pokaż oryginalną wiadomość"
+  },
+  {
+   "name": "buttonStart",
+   "value": "Rozpocznij"
+  },
+  {
+   "name": "buttonStrikeThrough",
+   "value": "Przekreślenie"
+  },
+  {
+   "name": "buttonTextOptionsClose",
+   "value": "Zamknij formatowanie tekstu"
+  },
+  {
+   "name": "buttonTextOptionsOpen",
+   "value": "Otwórz formatowanie tekstu"
+  },
+  {
+   "name": "buttonTranslate",
+   "value": "Tłumaczenie"
+  },
+  {
+   "name": "buttonTry",
+   "value": "Wypróbuj"
+  },
+  {
+   "name": "buttonUnderline",
+   "value": "Podkreślenie"
+  },
+  {
+   "name": "buttonUnlock",
+   "value": "Odblokuj"
+  },
+  {
+   "name": "buttonUnorderedList",
+   "value": "Lista nieuporządkowana"
+  },
+  {
+   "name": "buttonUnselectAll",
+   "value": "Nic"
+  },
+  {
+   "name": "buttonUpdate",
+   "value": "Aktualizuj"
+  },
+  {
+   "name": "buttonUpgrade",
+   "value": "Ulepsz"
+  },
+  {
+   "name": "buttonValid",
+   "value": "Zatwierdź"
+  },
+  {
+   "name": "buttonYes",
+   "value": "Tak"
+  },
+  {
+   "name": "calendarAllDayLong",
+   "value": "Cały dzień"
+  },
+  {
+   "name": "calendarNotInvited",
+   "value": "Nie jesteś zaproszony"
+  },
+  {
+   "name": "calendarOrganizerName",
+   "value": "%s (Organizator)"
+  },
+  {
+   "name": "ccTitle",
+   "value": "DW:"
+  },
+  {
+   "name": "cc_addUrl",
+   "value": "Dodaj adres URL"
+  },
+  {
+   "name": "cc_alertDescription",
+   "value": "Proszę wypełnić wszystkie obowiązkowe pola (imię, nazwisko, adres e-mail, numer telefonu)."
+  },
+  {
+   "name": "cc_alertTitle",
+   "value": "Pola obowiązkowe"
+  },
+  {
+   "name": "cc_buttonCreate",
+   "value": "Utwórz"
+  },
+  {
+   "name": "cc_buttonMore",
+   "value": "Więcej"
+  },
+  {
+   "name": "cc_company",
+   "value": "Firma"
+  },
+  {
+   "name": "cc_contactCardOnBoardingDescription",
+   "value": "Wystarczy jeden gest, by zeskanować Twój kod QR. Twoi znajomi mogą dodać Cię do kontaktów w mgnieniu oka – zarówno przy połączeniu z internetem, jak i bez niego."
+  },
+  {
+   "name": "cc_contactCardOnBoardingFirstItem",
+   "value": "Wszystkie Twoje dane w kodzie QR"
+  },
+  {
+   "name": "cc_contactCardOnBoardingSecondItem",
+   "value": "Odbiorca nie musi posiadać konta"
+  },
+  {
+   "name": "cc_contactCardOnBoardingStart",
+   "value": "Zacznij"
+  },
+  {
+   "name": "cc_contactCardOnBoardingThirdItem",
+   "value": "Zawsze dostępne, nawet w trybie offline"
+  },
+  {
+   "name": "cc_contactCardOnBoardingTitle",
+   "value": "Stwórz swoją wizytówkę"
+  },
+  {
+   "name": "cc_contactCardTitle",
+   "value": "Wizytówka"
+  },
+  {
+   "name": "cc_continueButton",
+   "value": "Kontynuuj"
+  },
+  {
+   "name": "cc_deleteAlertDescription",
+   "value": "Czy na pewno chcesz usunąć wizytówkę powiązaną z tym kontem?"
+  },
+  {
+   "name": "cc_deleteAlertTitle",
+   "value": "Usuń wizytówkę"
+  },
+  {
+   "name": "cc_deleteButton",
+   "value": "Usuń"
+  },
+  {
+   "name": "cc_email",
+   "value": "E-mail"
+  },
+  {
+   "name": "cc_facebook",
+   "value": "Facebook"
+  },
+  {
+   "name": "cc_firstName",
+   "value": "Imię"
+  },
+  {
+   "name": "cc_generalInformation",
+   "value": "Informacje ogólne"
+  },
+  {
+   "name": "cc_instagram",
+   "value": "Instagram"
+  },
+  {
+   "name": "cc_lastName",
+   "value": "Nazwisko"
+  },
+  {
+   "name": "cc_linkedIn",
+   "value": "LinkedIn"
+  },
+  {
+   "name": "cc_linksAndSocialNetwork",
+   "value": "Linki i serwisy społecznościowe"
+  },
+  {
+   "name": "cc_menuEdit",
+   "value": "Edytuj"
+  },
+  {
+   "name": "cc_otherUrl",
+   "value": "Inny adres URL"
+  },
+  {
+   "name": "cc_phone",
+   "value": "Telefon"
+  },
+  {
+   "name": "cc_qrCodeGenerationError",
+   "value": "Nie można wygenerować kodu QR"
+  },
+  {
+   "name": "cc_sharedButton",
+   "value": "Udostępnij"
+  },
+  {
+   "name": "cc_webSite",
+   "value": "Strona internetowa"
+  },
+  {
+   "name": "cc_x",
+   "value": "X"
+  },
+  {
+   "name": "comingSoon",
+   "value": "Wkrótce…"
+  },
+  {
+   "name": "commercialFolder",
+   "value": "Promocje"
+  },
+  {
+   "name": "composeMailboxCurrentTitle",
+   "value": "Wyślij wiadomość z adresu:"
+  },
+  {
+   "name": "composeMailboxSelectionTitle",
+   "value": "Wybierz adres nadawcy:"
+  },
+  {
+   "name": "confirmLogoutDescription",
+   "value": "Czy na pewno chcesz się wylogować z konta %s?"
+  },
+  {
+   "name": "confirmLogoutTitle",
+   "value": "Wyloguj się"
+  },
+  {
+   "name": "confirmationToBlockAnExpeditorText",
+   "value": "Wszystkie przyszłe wiadomości od %s zostaną przeniesione do folderu Spam."
+  },
+  {
+   "name": "confirmationToBlockMultipleExpeditorsText",
+   "value": "Wszystkie przyszłe wiadomości od tych nadawców zostaną przeniesione do folderu Spam."
+  },
+  {
+   "name": "contactActionAddToContacts",
+   "value": "Dodaj do kontaktów"
+  },
+  {
+   "name": "contactActionCopyEmailAddress",
+   "value": "Kopiuj adres e-mail"
+  },
+  {
+   "name": "contactActionWriteEmail",
+   "value": "Napisz e-mail"
+  },
+  {
+   "name": "contactMe",
+   "value": "Ja"
+  },
+  {
+   "name": "contactsSearch",
+   "value": "Kontakty"
+  },
+  {
+   "name": "contentDescriptionButtonBack",
+   "value": "Wstecz"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteDraft",
+   "value": "Usuń wersję roboczą"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteHistory",
+   "value": "Usuń wpis historii"
+  },
+  {
+   "name": "contentDescriptionButtonExpandAccountSelection",
+   "value": "Rozwiń wybór konta"
+  },
+  {
+   "name": "contentDescriptionButtonExpandCustomFolders",
+   "value": "Rozwiń niestandardowe foldery"
+  },
+  {
+   "name": "contentDescriptionButtonExpandFolder",
+   "value": "Rozwiń folder %s"
+  },
+  {
+   "name": "contentDescriptionButtonExpandHeader",
+   "value": "Rozwiń nagłówek"
+  },
+  {
+   "name": "contentDescriptionButtonExpandRecipients",
+   "value": "Zobacz szczegóły"
+  },
+  {
+   "name": "contentDescriptionButtonFilterSearch",
+   "value": "Filtruj wyszukiwanie"
+  },
+  {
+   "name": "contentDescriptionButtonMenu",
+   "value": "Menu"
+  },
+  {
+   "name": "contentDescriptionButtonNext",
+   "value": "Dalej"
+  },
+  {
+   "name": "contentDescriptionButtonSelectSignature",
+   "value": "Wybierz inny podpis"
+  },
+  {
+   "name": "contentDescriptionButtonSettings",
+   "value": "Ustawienia"
+  },
+  {
+   "name": "contentDescriptionButtonShowPassword",
+   "value": "Pokaż hasło"
+  },
+  {
+   "name": "contentDescriptionButtonWarning",
+   "value": "Ostrzeżenie"
+  },
+  {
+   "name": "contentDescriptionContactAlreadyUsed",
+   "value": "Kontakt już użyty jako odbiorca"
+  },
+  {
+   "name": "contentDescriptionIconAttachments",
+   "value": "Zawiera załączniki"
+  },
+  {
+   "name": "contentDescriptionIconCalendar",
+   "value": "Zawiera wydarzenie w kalendarzu"
+  },
+  {
+   "name": "contentDescriptionIconFavorite",
+   "value": "Jest w ulubionych"
+  },
+  {
+   "name": "contentDescriptionIconForward",
+   "value": "Przekazane dalej"
+  },
+  {
+   "name": "contentDescriptionIconMention",
+   "value": "Zostałeś wspomniany."
+  },
+  {
+   "name": "contentDescriptionIconNewMail",
+   "value": "Nowe"
+  },
+  {
+   "name": "contentDescriptionIconReply",
+   "value": "Odpowiedź"
+  },
+  {
+   "name": "contentDescriptionIconStorage",
+   "value": "Status pamięci"
+  },
+  {
+   "name": "contentDescriptionSelectedItem",
+   "value": "Wybrane"
+  },
+  {
+   "name": "contentDescriptionUnreadPastille",
+   "value": "Ten folder zawiera nieprzeczytane wiadomości"
+  },
+  {
+   "name": "contentDescriptionUserAvatar",
+   "value": "Awatar użytkownika"
+  },
+  {
+   "name": "contentDescriptionWarningIcon",
+   "value": "Ostrzeżenie"
+  },
+  {
+   "name": "core_anErrorHasOccurred",
+   "value": "Wystąpił błąd"
+  },
+  {
+   "name": "core_buttonCancel",
+   "value": "Anuluj"
+  },
+  {
+   "name": "core_buttonClose",
+   "value": "Zamknij"
+  },
+  {
+   "name": "core_buttonCreateAccount",
+   "value": "Utwórz konto"
+  },
+  {
+   "name": "core_buttonLater",
+   "value": "Później"
+  },
+  {
+   "name": "core_buttonLogin",
+   "value": "Zaloguj"
+  },
+  {
+   "name": "core_buttonMaybe",
+   "value": "Może"
+  },
+  {
+   "name": "core_buttonNext",
+   "value": "Dalej"
+  },
+  {
+   "name": "core_buttonNo",
+   "value": "Nie"
+  },
+  {
+   "name": "core_buttonRetry",
+   "value": "Spróbuj ponownie"
+  },
+  {
+   "name": "core_buttonSave",
+   "value": "Zapisz"
+  },
+  {
+   "name": "core_buttonUploadFromCamera",
+   "value": "Aparat"
+  },
+  {
+   "name": "core_buttonUploadFromFiles",
+   "value": "Przeglądaj pliki"
+  },
+  {
+   "name": "core_buttonUploadFromGallery",
+   "value": "Galeria zdjęć i filmów"
+  },
+  {
+   "name": "core_buttonYes",
+   "value": "Tak"
+  },
+  {
+   "name": "core_errorAppIntegrity",
+   "value": "Twoje urządzenie nie zostało rozpoznane jako bezpieczne"
+  },
+  {
+   "name": "core_errorDownload",
+   "value": "Błąd pobierania"
+  },
+  {
+   "name": "core_errorDownloadInsufficientSpace",
+   "value": "Nie można pobrać: Za mało miejsca"
+  },
+  {
+   "name": "core_errorLoginTitle",
+   "value": "Błąd logowania"
+  },
+  {
+   "name": "core_joinTheBetaButton",
+   "value": "Dołącz do programu beta"
+  },
+  {
+   "name": "core_reviewAlertTitle",
+   "value": "Czy lubisz %s?"
+  },
+  {
+   "name": "core_themeDark",
+   "value": "Ciemny"
+  },
+  {
+   "name": "core_themeLight",
+   "value": "Jasny"
+  },
+  {
+   "name": "core_themeSystem",
+   "value": "Systemowy"
+  },
+  {
+   "name": "core_themeTitle",
+   "value": "Motyw"
+  },
+  {
+   "name": "core_youHaveBeenDisconnectedLabel",
+   "value": "Zostałeś/aś rozłączony/a"
+  },
+  {
+   "name": "createFolderName",
+   "value": "Nazwa folderu"
+  },
+  {
+   "name": "datePickerTitle",
+   "value": "Wybierz datę i godzinę"
+  },
+  {
+   "name": "dateTitle",
+   "value": "Data:"
+  },
+  {
+   "name": "deleteAccountWarning",
+   "value": "Usunięcie konta będzie ostateczne. Nie będziesz mógł/ mogła ponownie aktywować konta."
+  },
+  {
+   "name": "deleteFolderDialogDescription",
+   "value": "Zawartość folderu %s zostanie trwale usunięta bez przenoszenia do kosza."
+  },
+  {
+   "name": "deleteFolderDialogTitle",
+   "value": "Usuń folder"
+  },
+  {
+   "name": "disabledFeatureFlagDescription",
+   "value": "Wkrótce będziesz mógł/ mogła odblokować limity swojego adresu e-mail ik.me\n(limit przechowywania, niestandardowy harmonogram, wysyłanie i więcej…)"
+  },
+  {
+   "name": "disabledFeatureFlagTitle",
+   "value": "Potrzebujesz więcej przestrzeni i funkcji?"
+  },
+  {
+   "name": "downloadAlertDescription",
+   "value": "Pobieranie może potrwać chwilę."
+  },
+  {
+   "name": "draftFolder",
+   "value": "Wersje robocze"
+  },
+  {
+   "name": "draftPrefix",
+   "value": "(Wersja robocza)"
+  },
+  {
+   "name": "editSendDescription",
+   "value": "Ta wiadomość zostanie przeniesiona do wersji roboczych, aby zostać wysłana kiedy chcesz."
+  },
+  {
+   "name": "editSendTitle",
+   "value": "Edytuj wysyłkę"
+  },
+  {
+   "name": "emailWithoutSubjectDescription",
+   "value": "Zamierzasz wysłać wiadomość bez tematu. Czy chcesz kontynuować?"
+  },
+  {
+   "name": "emailWithoutSubjectTitle",
+   "value": "Pusty temat"
+  },
+  {
+   "name": "emojiPickerCategoryActivities",
+   "value": "Aktywności"
+  },
+  {
+   "name": "emojiPickerCategoryAnimalsAndNature",
+   "value": "Zwierzęta i natura"
+  },
+  {
+   "name": "emojiPickerCategoryFlags",
+   "value": "Flagi"
+  },
+  {
+   "name": "emojiPickerCategoryFoodAndDrink",
+   "value": "Jedzenie i napoje"
+  },
+  {
+   "name": "emojiPickerCategoryObjects",
+   "value": "Przedmioty"
+  },
+  {
+   "name": "emojiPickerCategoryPeopleAndBody",
+   "value": "Ludzie i ciało"
+  },
+  {
+   "name": "emojiPickerCategoryRecentlyUsed",
+   "value": "Ostatnio używane"
+  },
+  {
+   "name": "emojiPickerCategorySmileysAndEmotion",
+   "value": "Emotikony i emocje"
+  },
+  {
+   "name": "emojiPickerCategorySymbols",
+   "value": "Symbole"
+  },
+  {
+   "name": "emojiPickerCategoryTravelAndPlaces",
+   "value": "Podróże i miejsca"
+  },
+  {
+   "name": "emojiPickerResultsTitle",
+   "value": "Wyniki"
+  },
+  {
+   "name": "emptyStateFolderDescription",
+   "value": "Nie ma tu nic do wyświetlenia."
+  },
+  {
+   "name": "emptyStateFolderTitle",
+   "value": "Ten folder jest pusty"
+  },
+  {
+   "name": "emptyStateHistoryDescription",
+   "value": "Wyszukaj według kontaktu lub słów kluczowych"
+  },
+  {
+   "name": "emptyStateInboxDescription",
+   "value": "Napisz nowy e-mail, klikając \"Nowa wiadomość\" w prawym dolnym rogu."
+  },
+  {
+   "name": "emptyStateInboxTitle",
+   "value": "Nie masz żadnych wiadomości e-mail"
+  },
+  {
+   "name": "emptyStateNetworkDescription",
+   "value": "Sprawdź połączenie lub połącz się z Internetem, aby sprawdzić wiadomości e-mail."
+  },
+  {
+   "name": "emptyStateNetworkTitle",
+   "value": "Nie jesteś połączony/ połączona z Internetem"
+  },
+  {
+   "name": "emptyStateSearchDescription",
+   "value": "Nie znaleźliśmy żadnych wiadomości e-mail pasujących do Twojego wyszukiwania."
+  },
+  {
+   "name": "emptyStateSearchTitle",
+   "value": "Brak wyników"
+  },
+  {
+   "name": "emptyStateTrashDescription",
+   "value": "Przenieś wiadomości do kosza. Zostaną one trwale usunięte po 30 dniach."
+  },
+  {
+   "name": "emptyStateTrashTitle",
+   "value": "Kosz jest pusty"
+  },
+  {
+   "name": "enableFilterButton",
+   "value": "Włącz filtr"
+  },
+  {
+   "name": "encryptedButtonSeeConcernedRecipients",
+   "value": "Zobacz dotyczących odbiorców"
+  },
+  {
+   "name": "encryptedMessageAddPasswordButton",
+   "value": "Chroń za pomocą hasła"
+  },
+  {
+   "name": "encryptedMessageAddPasswordInformation",
+   "value": "Hasło jest wymagane tylko dla odbiorców spoza Infomaniak. Dla nich wiadomość wygaśnie 30 dni po wysłaniu."
+  },
+  {
+   "name": "encryptedMessageDisableEncryptionButton",
+   "value": "Wyłącz szyfrowanie"
+  },
+  {
+   "name": "encryptedMessageHeader",
+   "value": "Ta wiadomość jest zaszyfrowana."
+  },
+  {
+   "name": "encryptedMessageHeaderPasswordExpiryDate",
+   "value": "Ta wiadomość została zaszyfrowana i wygaśnie %s tylko dla odbiorców, którzy nie mogą korzystać z automatycznego szyfrowania."
+  },
+  {
+   "name": "encryptedMessagePasswordConcernedUserTitle",
+   "value": "Dotyczący odbiorcy"
+  },
+  {
+   "name": "encryptedMessagePasswordLabel",
+   "value": "Udostępnij to hasło w prywatnej wiadomości. Nie będziesz mógł/ mogła go skopiować po wysłaniu."
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionActivated",
+   "value": "Szyfrowanie zostało aktywowane"
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionDisabled",
+   "value": "Szyfrowanie zostało wyłączone"
+  },
+  {
+   "name": "encryptedMessageSnackbarProtectAction",
+   "value": "Chroń"
+  },
+  {
+   "name": "encryptedMessageSnackbarScheduledUnavailable",
+   "value": "Planowane wiadomości nie są dostępne dla zaszyfrowanych wiadomości"
+  },
+  {
+   "name": "encryptedMessageUpdatePasswordButton",
+   "value": "Zmień hasło"
+  },
+  {
+   "name": "encryptedPasswordProtectionTitle",
+   "value": "Ochrona hasłem"
+  },
+  {
+   "name": "encryptedProtectionAdDescription",
+   "value": "Chroń swoją wiadomość przed nieautoryzowanym dostępem dzięki szyfrowaniu Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdDescription1",
+   "value": "Temat wiadomości pozostaje widoczny, ale zawartość jest całkowicie bezpieczna."
+  },
+  {
+   "name": "encryptedProtectionAdDescription2",
+   "value": "Hasło będzie wymagane dla odbiorców spoza Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdTitle",
+   "value": "Szyfruj swoje poufne wiadomości"
+  },
+  {
+   "name": "encryptedRecipientRequiringPasswordTitle",
+   "value": "Odbiorcy z hasłem (%d)"
+  },
+  {
+   "name": "encryptedStatePanelEnable",
+   "value": "Twoja wiadomość jest chroniona."
+  },
+  {
+   "name": "encryptedStatePanelIncomplete",
+   "value": "Wymagane jest hasło, aby zakończyć wysyłkę."
+  },
+  {
+   "name": "encryptedStatePanelStatePartialLabel",
+   "value": "Częściowo"
+  },
+  {
+   "name": "encryptedStatePanelTitle",
+   "value": "Szyfrowanie"
+  },
+  {
+   "name": "enterPasswordTitle",
+   "value": "Wprowadź hasło"
+  },
+  {
+   "name": "errorAlreadyLinkedMailbox",
+   "value": "Ten adres e-mail jest już powiązany z Twoim kontem"
+  },
+  {
+   "name": "errorAtLeastOneRecipient",
+   "value": "Wymagany jest co najmniej jeden odbiorca"
+  },
+  {
+   "name": "errorAttachmentNotFound",
+   "value": "Nie można znaleźć załącznika"
+  },
+  {
+   "name": "errorCalendarChoiceCouldNotBeSent",
+   "value": "Wystąpił błąd podczas wysyłania odpowiedzi"
+  },
+  {
+   "name": "errorCancelAttachmentsUploadInProgress",
+   "value": "Niektóre załączniki są nadal w trakcie przesyłania. Jeśli zamkniesz widok, załączniki zostaną utracone."
+  },
+  {
+   "name": "errorDraftNotFound",
+   "value": "Nie można znaleźć wersji roboczej"
+  },
+  {
+   "name": "errorEditScheduledMessage",
+   "value": "Nie można edytować zaplanowanej lub wysłanej wiadomości"
+  },
+  {
+   "name": "errorEmojiReactionAlreadyUsed",
+   "value": "Już zareagowałeś/ zareagowałaś tą reakcją"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedDraft",
+   "value": "Nie możesz reagować na wersję roboczą"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedScheduledDraft",
+   "value": "Nie możesz reagować na zaplanowaną wiadomość e-mail"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedSpam",
+   "value": "Nie możesz reagować na wiadomość e-mail oznaczoną jako spam"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedTrash",
+   "value": "Nie możesz reagować na wiadomość e-mail w koszu"
+  },
+  {
+   "name": "errorEmojiReactionMaxReactionReached",
+   "value": "Osiągnąłeś/ osiągnęłaś maksymalną liczbę reakcji dla tej wiadomości e-mail"
+  },
+  {
+   "name": "errorEmojiReactionMaxRecipient",
+   "value": "Nie możesz reagować na wiadomość e-mail z więcej niż 20 odbiorcami"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyEncrypted",
+   "value": "Nie możesz reagować na zaszyfrowaną wiadomość e-mail"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotAllowed",
+   "value": "Nie możesz reagować na ten typ wiadomości e-mail"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotValid",
+   "value": "Nie możesz reagować na tę wiadomość e-mail"
+  },
+  {
+   "name": "errorEmojiReactionRecipientNotAllowed",
+   "value": "Tylko odbiorcy i nadawcy mogą reagować na tę wiadomość e-mail"
+  },
+  {
+   "name": "errorEventCouldNotBeOpenedInMyCalendar",
+   "value": "Wystąpił błąd podczas otwierania wydarzenia w Infomaniak Calendar"
+  },
+  {
+   "name": "errorFolderDoesNotExist",
+   "value": "Folder nie istnieje"
+  },
+  {
+   "name": "errorFolderNotFound",
+   "value": "Folder nie został znaleziony"
+  },
+  {
+   "name": "errorInvalidAttachment",
+   "value": "Nieprawidłowy załącznik"
+  },
+  {
+   "name": "errorInvalidCredentials",
+   "value": "Nieprawidłowy e-mail lub hasło"
+  },
+  {
+   "name": "errorInvalidEmailAddress",
+   "value": "Nieprawidłowy adres e-mail"
+  },
+  {
+   "name": "errorLoadingMessage",
+   "value": "Nie udało się pobrać tej wiadomości z serwera."
+  },
+  {
+   "name": "errorLoginDescription",
+   "value": "Połączenie nie powiodło się."
+  },
+  {
+   "name": "errorMailboxLocked",
+   "value": "Ta skrzynka pocztowa jest zablokowana"
+  },
+  {
+   "name": "errorMailboxUnavailable",
+   "value": "Ten adres e-mail jest niedostępny"
+  },
+  {
+   "name": "errorMaxNumberOfScheduledSnoozeReached",
+   "value": "Osiągnąłeś/ osiągnęłaś maksymalną liczbę zaplanowanych uśpić"
+  },
+  {
+   "name": "errorMessageCannotBeSnoozed",
+   "value": "Nie można uśpić tej wiadomości"
+  },
+  {
+   "name": "errorMessageNotFound",
+   "value": "Wiadomość nie została znaleziona"
+  },
+  {
+   "name": "errorMessageNotSnoozed",
+   "value": "Ta wiadomość nie jest obecnie uśpiona"
+  },
+  {
+   "name": "errorMessageSnoozeAlreadyScheduled",
+   "value": "Uśpienie jest już zaplanowane dla tej wiadomości"
+  },
+  {
+   "name": "errorMoveDestinationNotFound",
+   "value": "Folder docelowy nie istnieje"
+  },
+  {
+   "name": "errorNewFolderAlreadyExists",
+   "value": "Folder już istnieje"
+  },
+  {
+   "name": "errorNewFolderInvalidCharacter",
+   "value": "Nazwa folderu zawiera nieprawidłowe znaki"
+  },
+  {
+   "name": "errorNewFolderNameTooLong",
+   "value": "Nazwa folderu nie może przekraczać 255 znaków"
+  },
+  {
+   "name": "errorRefusedRecipients",
+   "value": "Serwer odrzuca wszystkich odbiorców"
+  },
+  {
+   "name": "errorRefusedSender",
+   "value": "Serwer odrzuca nadawcę"
+  },
+  {
+   "name": "errorScheduleDelayTooShort",
+   "value": "Nie możesz zaplanować wiadomości e-mail na mniej niż %d minut w przyszłości"
+  },
+  {
+   "name": "errorScheduledSnoozeDelayTooShort",
+   "value": "Minimalny czas uśpienia wiadomości e-mail to %d minut"
+  },
+  {
+   "name": "errorSendLimitExceeded",
+   "value": "Osiągnięto limit wysyłania"
+  },
+  {
+   "name": "errorTooManyRecipients",
+   "value": "Zbyt wielu odbiorców"
+  },
+  {
+   "name": "errorUnableToCreateFolder",
+   "value": "Nie można utworzyć folderu"
+  },
+  {
+   "name": "errorUnableToFlushFolder",
+   "value": "Nie można opróżnić folderu"
+  },
+  {
+   "name": "errorUnknown",
+   "value": "Nieznany błąd"
+  },
+  {
+   "name": "euriaTranslateMessage",
+   "value": "Euria tłumaczy twoją wiadomość…"
+  },
+  {
+   "name": "expandMessage",
+   "value": "Rozwiń wiadomość"
+  },
+  {
+   "name": "expeditorAuthenticationDescription",
+   "value": "Pochodzenie tego nadawcy zostało uwierzytelnione."
+  },
+  {
+   "name": "externalDialogConfirmButton",
+   "value": "Rozumiem"
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor",
+   "value": "Nadawca %s nie jest częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural",
+   "value": "Niektórzy nadawcy nie są częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_2",
+   "value": "Niektórzy nadawcy nie są częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_3",
+   "value": "Niektórzy nadawcy nie są częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient",
+   "value": "Odbiorca %s nie jest częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural",
+   "value": "Niektórzy odbiorcy nie są częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_2",
+   "value": "Niektórzy odbiorcy nie są częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_3",
+   "value": "Niektórzy odbiorcy nie są częścią Twojej organizacji ani Twoich kontaktów. Zachowaj ostrożność, jeśli udostępniasz poufne informacje."
+  },
+  {
+   "name": "externalDialogTitleExpeditor",
+   "value": "Zewnętrzny nadawca"
+  },
+  {
+   "name": "externalDialogTitleRecipient",
+   "value": "Zewnętrzny odbiorca"
+  },
+  {
+   "name": "externalTag",
+   "value": "Zewnętrzny"
+  },
+  {
+   "name": "failToOpenDraft",
+   "value": "Nie udało się otworzyć wersji roboczej"
+  },
+  {
+   "name": "faqUrl",
+   "value": "https://www.infomaniak.com/en/support/faq/admin2/email-service"
+  },
+  {
+   "name": "favoritesFolder",
+   "value": "Ulubione"
+  },
+  {
+   "name": "filterFocusAllowedMailboxesTitle",
+   "value": "Dozwolone skrzynki pocztowe"
+  },
+  {
+   "name": "filterFocusDescription",
+   "value": "Zezwól na powiadomienia dla wybranych skrzynek pocztowych."
+  },
+  {
+   "name": "filterFocusTitle",
+   "value": "Filtruj skrzynki pocztowe"
+  },
+  {
+   "name": "fromTitle",
+   "value": "Od:"
+  },
+  {
+   "name": "genericMessageTranslated",
+   "value": "Wiadomość przetłumaczona"
+  },
+  {
+   "name": "groupContactsTitle",
+   "value": "Grupa: %s"
+  },
+  {
+   "name": "helpChatbot",
+   "value": "Chatbot"
+  },
+  {
+   "name": "helpFAQ",
+   "value": "FAQ"
+  },
+  {
+   "name": "helpSubtitle",
+   "value": "Aby Ci pomóc"
+  },
+  {
+   "name": "ial_buttonCreateAccount",
+   "value": "Utwórz konto"
+  },
+  {
+   "name": "ial_buttonLogin",
+   "value": "Zaloguj"
+  },
+  {
+   "name": "ial_buttonStart",
+   "value": "Start"
+  },
+  {
+   "name": "ial_buttonUseOtherAccount",
+   "value": "Użyj innego konta"
+  },
+  {
+   "name": "ial_crossAppLoginAccountsLoaderTitle",
+   "value": "Pobieranie kont…"
+  },
+  {
+   "name": "ial_selectAccountPanelTitle",
+   "value": "Wybierz jedno lub wiele kont"
+  },
+  {
+   "name": "ial_selectSingleAccountPanelTitle",
+   "value": "Wybierz jedno konto"
+  },
+  {
+   "name": "inboxFolder",
+   "value": "Skrzynka odbiorcza"
+  },
+  {
+   "name": "kSuiteProQuotasAlertDescription",
+   "value": "Miejsce do przechowywania Twojej poczty jest prawie pełne. Przejdź na nieograniczoną przestrzeń i odblokuj nowe funkcje."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullDescription",
+   "value": "Miejsce do przechowywania Twojej poczty jest pełne. Przejdź na nieograniczoną przestrzeń i odblokuj nowe funkcje."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullTitle",
+   "value": "Miejsce do przechowywania Twojej poczty jest pełne"
+  },
+  {
+   "name": "ks_kSuiteBusinessKChatLabel",
+   "value": "kChat: współdzielone kanały, nieograniczona integracja z innymi aplikacjami"
+  },
+  {
+   "name": "ks_kSuiteBusinessKDriveLabel",
+   "value": "kDrive: wyszukiwanie treści, rozszerzona historia wersji"
+  },
+  {
+   "name": "ks_kSuiteBusinessMicrosoftLabel",
+   "value": "Integracja Microsoft Office Online"
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferDescription",
+   "value": "Optymalizuj wymianę informacji i strukturyzuj współpracę w całej organizacji."
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferTitle",
+   "value": "Zyskaj wpływ i kontrolę z ofertą biznesową"
+  },
+  {
+   "name": "ks_kSuiteBusinessSecurityLabel",
+   "value": "Bezpieczeństwo: logowanie SSO, kopie zapasowe PC, itp."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseFunctionalityLabel",
+   "value": "Zaawansowane funkcje: Premium Support, Niestandardowa Marka, itp."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKChatLabel",
+   "value": "kChat: 200 użytkowników zewnętrznych, do 1000 kanałów publicznych/prywatnych"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKDriveLabel",
+   "value": "kDrive: 365-dniowe przechowywanie wersji plików"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferDescription",
+   "value": "Bezpieczne środowisko współpracy nawet dla najbardziej wymagających zespołów."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferTitle",
+   "value": "Zabezpiecz, scentralizuj, kontroluj z ofertą Enterprise"
+  },
+  {
+   "name": "ks_kSuiteGetProDescription",
+   "value": "Twórz i współpracuj bez ograniczeń"
+  },
+  {
+   "name": "ks_kSuiteGetProTitle",
+   "value": "Uzyskaj kSuite"
+  },
+  {
+   "name": "ks_kSuiteMoreLabel",
+   "value": "I wiele, wiele więcej!"
+  },
+  {
+   "name": "ks_kSuiteStandardEuriaLabel",
+   "value": "Euria: transkrypcje wideo, tworzenie obrazów, itp."
+  },
+  {
+   "name": "ks_kSuiteStandardKChatLabel",
+   "value": "kChat: nieograniczona historia wiadomości, więcej kanałów, itp."
+  },
+  {
+   "name": "ks_kSuiteStandardMailLabel",
+   "value": "Mail: nieograniczona przestrzeń pocztowa, zaplanowane wysyłki, itp."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferDescription",
+   "value": "Daj swojemu zespołowi niezbędne narzędzia do efektywnej codziennej współpracy."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferTitle",
+   "value": "Przejdź na wyższy poziom z ofertą standardową"
+  },
+  {
+   "name": "ks_kSuiteStorageLabel",
+   "value": "%s na użytkownika w przechowywaniu w chmurze kDrive i kChat"
+  },
+  {
+   "name": "ks_kSuiteUpgradeButton",
+   "value": "EWOLUUJ"
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetails",
+   "value": "Aby uaktualnić ofertę, użyj interfejsu internetowego."
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetailsContactAdmin",
+   "value": "Skontaktuj się z administratorem, aby uaktualnić ofertę."
+  },
+  {
+   "name": "lastEventOccurrence",
+   "value": "Wydarzenie cykliczne, ostatnie wystąpienie"
+  },
+  {
+   "name": "lastSelectedSchedule",
+   "value": "Ostatnio wybrany harmonogram"
+  },
+  {
+   "name": "laterThisMorning",
+   "value": "Później dziś rano"
+  },
+  {
+   "name": "loadingText",
+   "value": "Ładowanie…"
+  },
+  {
+   "name": "lockAppTitle",
+   "value": "Aplikacja zablokowana"
+  },
+  {
+   "name": "lockedMailboxBottomSheetDescription",
+   "value": "Dostęp do Twojej skrzynki pocztowej jest obecnie zablokowany.\nAby uzyskać więcej informacji, przeczytaj FAQ."
+  },
+  {
+   "name": "lockedMailboxBottomSheetTitle",
+   "value": "Skrzynka pocztowa %s jest zablokowana"
+  },
+  {
+   "name": "lockedMailboxViewDescription",
+   "value": "Aby uzyskać więcej informacji:"
+  },
+  {
+   "name": "lockedMailboxViewTitle",
+   "value": "Niektóre z Twoich skrzynek pocztowych są zablokowane"
+  },
+  {
+   "name": "macUsageDisclaimerTitle",
+   "value": "Ta aplikacja działa na macOS, ale jest zoptymalizowana do użytku na telefonie i tablecie."
+  },
+  {
+   "name": "mailPremiumUpgradeDescription",
+   "value": "Uzyskaj więcej przestrzeni do przechowywania i nowe funkcje wraz ze swoim adresem e-mail."
+  },
+  {
+   "name": "mailPremiumUpgradeDetails",
+   "value": "Aby skorzystać z Premium, zmień swoją ofertę z poziomu interfejsu sieciowego."
+  },
+  {
+   "name": "mailPremiumUpgradeTitle",
+   "value": "Przejdź na wyższy poziom dzięki planowi Premium"
+  },
+  {
+   "name": "manageSignatures",
+   "value": "Zarządzaj moimi podpisami"
+  },
+  {
+   "name": "menuDrawerAdvancedActions",
+   "value": "Działania zaawansowane"
+  },
+  {
+   "name": "menuDrawerMailboxStorage",
+   "value": "Wykorzystano %1$s / %2$s"
+  },
+  {
+   "name": "messageComesFromDiscussionList",
+   "value": "Ta wiadomość pochodzi z listy dyskusyjnej."
+  },
+  {
+   "name": "messageDetailsDateAt",
+   "value": "%1$s o %2$s"
+  },
+  {
+   "name": "messageDetailsYesterday",
+   "value": "Wczoraj"
+  },
+  {
+   "name": "messageForwardHeader",
+   "value": "Przekazana wiadomość"
+  },
+  {
+   "name": "messageHideQuotedText",
+   "value": "Ukryj rozmowę"
+  },
+  {
+   "name": "messageIsDraftOption",
+   "value": "Wersja robocza"
+  },
+  {
+   "name": "messageIsSending",
+   "value": "Wysyłanie…"
+  },
+  {
+   "name": "messageIsSpamBecauseSenderIsBlocked",
+   "value": "Ta wiadomość pojawia się w folderze spam, ponieważ %s znajduje się na liście zablokowanych nadawców."
+  },
+  {
+   "name": "messageIsSpamShouldActivateFilter",
+   "value": "Ta wiadomość jest uznawana za spam. W celu zapewnienia bezpieczeństwa zalecamy aktywację filtra antyspamowego."
+  },
+  {
+   "name": "messageIsSpamShouldMoveToSpam",
+   "value": "Ta wiadomość jest uznawana za spam. Zalecamy przeniesienie jej do folderu \"Spam\"."
+  },
+  {
+   "name": "messageMenuTitle",
+   "value": "Wiadomość"
+  },
+  {
+   "name": "messageReplyHeader",
+   "value": "Dnia %1$s, %2$s napisał/ napisała:"
+  },
+  {
+   "name": "messageShowQuotedText",
+   "value": "Wyświetl rozmowę"
+  },
+  {
+   "name": "messageSummary",
+   "value": "Podsumowanie wiadomości"
+  },
+  {
+   "name": "messageSummaryErrorRetry",
+   "value": "Euria nie mógł podsumować tej wiadomości. Spróbuj ponownie."
+  },
+  {
+   "name": "messageSummaryLoading",
+   "value": "Podsumowanie wiadomości…"
+  },
+  {
+   "name": "messageTranslateErrorRetry",
+   "value": "Euria nie mógł przetłumaczyć tej wiadomości. Spróbuj ponownie."
+  },
+  {
+   "name": "messageTranslatedTitle",
+   "value": "Przetłumaczone w %s"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionButton",
+   "value": "Zarządzaj moją subskrypcją"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionLabel",
+   "value": "Aby anulować lub zmienić częstotliwość subskrypcji, przejdź do ustawień Apple Store."
+  },
+  {
+   "name": "mks_myKSuiteDashboardDataUnlimited",
+   "value": "Nieograniczone"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeMailLabel",
+   "value": "Darmowy adres e-mail na całe życie"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialButton",
+   "value": "Rozpocznij bezpłatny okres próbny"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialDescription",
+   "value": "Uzyskaj więcej funkcjonalności i przestrzeni dyskowej z my kSuite+"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialTitle",
+   "value": "30 dni za darmo"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityCustomReminders",
+   "value": "Dostosuj niedostępne godziny dla przypomnień i zaplanowanych wysyłek"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityLimit",
+   "value": "Ograniczone dzienne wysyłki"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityMailAndDrive",
+   "value": "Przestrzeń dla Mail i kDrive"
+  },
+  {
+   "name": "mks_myKSuiteDashboardLimitedFunctionalityLabel",
+   "value": "Ograniczone funkcjonalności"
+  },
+  {
+   "name": "mks_myKSuiteDashboardPaymentMethod",
+   "value": "Metoda płatności"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTitle",
+   "value": "Moja subskrypcja"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTrialPeriod",
+   "value": "Okres próbny"
+  },
+  {
+   "name": "mks_myKSuiteDashboardUntil",
+   "value": "Do %s"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionButton",
+   "value": "Zarządzaj moją ofertą"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionDescription",
+   "value": "Aby zarządzać lub anulować subskrypcję, zaloguj się do interfejsu internetowego kSuite"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeBenefitsTitle",
+   "value": "TWOJE KORZYŚCI"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDescription",
+   "value": "Więcej przestrzeni, więcej możliwości i więcej elastyczności, aby robić to, co kochasz."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDetails",
+   "value": "Aby skorzystać z my kSuite+, zmień ofertę w interfejsie internetowym."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDriveLabel",
+   "value": "1 lub 6 TB na Twoje zdjęcia, dokumenty i pliki"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDropboxLabel",
+   "value": "Skrzynki odbiorcze, edycja PDF…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeLabel",
+   "value": "I jeszcze więcej!"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeRedirectLabel",
+   "value": "Przekierowania, dostosowane przypomnienia…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeTitle",
+   "value": "Daj więcej przestrzeni swoim pomysłom"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeUnlimitedMailLabel",
+   "value": "Nieograniczona przestrzeń pocztowa i wysyłanie"
+  },
+  {
+   "name": "mondayAfternoon",
+   "value": "Poniedziałek po południu"
+  },
+  {
+   "name": "mondayMorning",
+   "value": "Poniedziałek rano"
+  },
+  {
+   "name": "moreInfo",
+   "value": "Więcej informacji"
+  },
+  {
+   "name": "moveInSpamButton",
+   "value": "Przenieś do Spam"
+  },
+  {
+   "name": "myKSuiteQuotasAlertDescription",
+   "value": "Po osiągnięciu tego limitu nie będziesz już mógł/ mogła wysyłać ani odbierać wiadomości. Zwolnij miejsce lub przejdź na my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullDescription",
+   "value": "Zwolnij miejsce lub przejdź na my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullTitle",
+   "value": "Odbieranie i wysyłanie wiadomości zablokowane"
+  },
+  {
+   "name": "myKSuiteQuotasAlertTitle",
+   "value": "Limit przechowywania prawie osiągnięty"
+  },
+  {
+   "name": "myKSuiteSpaceFullAlert",
+   "value": "Nie ma wystarczającej ilości miejsca do wykonania tej akcji."
+  },
+  {
+   "name": "myKSuiteSubscriptionTitle",
+   "value": "Moja subskrypcja"
+  },
+  {
+   "name": "newAccountDescription",
+   "value": "Komunikuj się i przechowuj swoje dokumenty oraz zdjęcia w ekosystemie bez reklam, który szanuje Twoją prywatność"
+  },
+  {
+   "name": "newAccountStorageDrive",
+   "value": "15 GB przestrzeni kDrive"
+  },
+  {
+   "name": "newAccountStorageMail",
+   "value": "20 GB darmowej przestrzeni pocztowej"
+  },
+  {
+   "name": "newAccountTitle",
+   "value": "Utwórz swój bezpłatny adres e-mail na całe życie"
+  },
+  {
+   "name": "newFolderDialogHint",
+   "value": "Nazwa folderu"
+  },
+  {
+   "name": "newFolderDialogMovePositiveButton",
+   "value": "Utwórz i przenieś"
+  },
+  {
+   "name": "newFolderDialogTitle",
+   "value": "Nowy folder"
+  },
+  {
+   "name": "newMessagePlaceholderTitle",
+   "value": "Napisz swoją wiadomość"
+  },
+  {
+   "name": "nextEventOccurrence",
+   "value": "Wydarzenie cykliczne, następne wystąpienie"
+  },
+  {
+   "name": "nextMonday",
+   "value": "Przyszły poniedziałek"
+  },
+  {
+   "name": "noBodyDescription",
+   "value": "Ta wiadomość jest pusta."
+  },
+  {
+   "name": "noConnection",
+   "value": "Brak połączenia"
+  },
+  {
+   "name": "noConversationSelected",
+   "value": "Nie wybrano rozmowy w %s"
+  },
+  {
+   "name": "noFolderTitle",
+   "value": "Nie masz jeszcze żadnego folderu…"
+  },
+  {
+   "name": "noMailboxDescription",
+   "value": "Nie masz adresu e-mail powiązanego z Twoim kontem Infomaniak."
+  },
+  {
+   "name": "noMailboxTitle",
+   "value": "Nie ma adresu e-mail powiązanego z tym kontem"
+  },
+  {
+   "name": "noNetwork",
+   "value": "Brak połączenia z Internetem"
+  },
+  {
+   "name": "noSubjectTitle",
+   "value": "(brak tematu)"
+  },
+  {
+   "name": "noUpdatedAt",
+   "value": "Nigdy nie aktualizowano"
+  },
+  {
+   "name": "notification2faApproval",
+   "value": "Potwierdź logowanie"
+  },
+  {
+   "name": "notificationGeneralChannelName",
+   "value": "Powiadomienia ogólne"
+  },
+  {
+   "name": "notificationNewEmail",
+   "value": "Być może otrzymałeś nowe wiadomości"
+  },
+  {
+   "name": "notificationTitle2faApproval",
+   "value": "Infomaniak Mail"
+  },
+  {
+   "name": "notificationTitleArchive",
+   "value": "Zarchiwizowano"
+  },
+  {
+   "name": "notificationTitleCouldNotSaveDraft",
+   "value": "Nie można było zapisać wersji roboczej"
+  },
+  {
+   "name": "notificationTitleCouldNotSendDraft",
+   "value": "Nie można było wysłać wiadomości e-mail"
+  },
+  {
+   "name": "notificationTitleDelete",
+   "value": "Usunięto"
+  },
+  {
+   "name": "onBoardingContactsDescription",
+   "value": "Ten dostęp umożliwi Ci łatwe pisanie do kontaktów z poziomu Infomaniak Mail.\nSzanujemy Twoją prywatność i Twoje kontakty nie będą wykorzystywane w żadnym innym celu."
+  },
+  {
+   "name": "onBoardingContactsTitle",
+   "value": "Zezwól aplikacji na dostęp do Twoich kontaktów"
+  },
+  {
+   "name": "onBoardingDescription2",
+   "value": "Dostosuj skróty w ustawieniach aplikacji."
+  },
+  {
+   "name": "onBoardingDescription3",
+   "value": "Archiwizuj, usuwaj, przenoś lub dodawaj do ulubionych wiele wiadomości naraz."
+  },
+  {
+   "name": "onBoardingDescription4",
+   "value": "Utwórz bezpłatny adres lub połącz się z istniejącym kontem Infomaniak."
+  },
+  {
+   "name": "onBoardingNotificationsDescription",
+   "value": "Nie przegap żadnych ważnych wiadomości e-mail i bądź w stanie szybko odpowiadać, aktywując powiadomienia."
+  },
+  {
+   "name": "onBoardingNotificationsTitle",
+   "value": "Włącz powiadomienia"
+  },
+  {
+   "name": "onBoardingTitle1",
+   "value": "Wybierz swój motyw"
+  },
+  {
+   "name": "onBoardingTitle2",
+   "value": "Oszczędzaj czas dzięki czynnościom przesunięcia"
+  },
+  {
+   "name": "onBoardingTitle3",
+   "value": "Przytrzymaj wiadomość przez kilka sekund, aby zaznaczyć wiele wiadomości"
+  },
+  {
+   "name": "onBoardingTitle4",
+   "value": "Zaczynajmy!"
+  },
+  {
+   "name": "organizationName",
+   "value": "Organizacja: %s"
+  },
+  {
+   "name": "otherOrganisation",
+   "value": "Inne"
+  },
+  {
+   "name": "pickerNoSelection",
+   "value": "Brak zaznaczenia"
+  },
+  {
+   "name": "pleaseLogInFirst",
+   "value": "Najpierw zaloguj się w aplikacji Infomaniak Mail."
+  },
+  {
+   "name": "previewMultiReaction",
+   "value": "%1$s %2$s i %3$s osoba zareagowali"
+  },
+  {
+   "name": "previewMultiReaction_plural",
+   "value": "%1$s %2$s i %3$s osoby zareagowali"
+  },
+  {
+   "name": "previewMultiReaction_plural_2",
+   "value": "%1$s %2$s i %3$s osób zareagowało"
+  },
+  {
+   "name": "previewMultiReaction_plural_3",
+   "value": "%1$s %2$s i %3$s osoby zareagowali"
+  },
+  {
+   "name": "previewReaction",
+   "value": "%2$s %1$s zareagował/a"
+  },
+  {
+   "name": "reactionsAll",
+   "value": "Wszystkie"
+  },
+  {
+   "name": "reactionsTitle",
+   "value": "Reakcje"
+  },
+  {
+   "name": "readFAQ",
+   "value": "Przeczytaj FAQ"
+  },
+  {
+   "name": "recentSearchesTitle",
+   "value": "Ostatnie wyszukiwania"
+  },
+  {
+   "name": "renameFolder",
+   "value": "Zmień nazwę folderu"
+  },
+  {
+   "name": "reportDisplayProblemDescription",
+   "value": "Czy wyrażasz zgodę na udostępnienie swoich danych naszym deweloperom, aby mogli Ci pomóc w rozwiązaniu problemu?"
+  },
+  {
+   "name": "reportDisplayProblemTitle",
+   "value": "Zgłoś problem z wyświetlaniem"
+  },
+  {
+   "name": "reportPhishingTitle",
+   "value": "Zgłoś próbę phishingu"
+  },
+  {
+   "name": "restoreEmailsBackupDate",
+   "value": "Data kopii zapasowej"
+  },
+  {
+   "name": "restoreEmailsNoBackup",
+   "value": "Nie znaleziono kopii zapasowej"
+  },
+  {
+   "name": "restoreEmailsText",
+   "value": "Wszystkie wiadomości powrócą do Twojej skrzynki odbiorczej."
+  },
+  {
+   "name": "restoreEmailsTitle",
+   "value": "Przywróć swoje wiadomości"
+  },
+  {
+   "name": "reviewAlertTitle",
+   "value": "Czy lubisz Infomaniak Mail?"
+  },
+  {
+   "name": "saveMailInkDrive",
+   "value": "Zapisz w kDrive"
+  },
+  {
+   "name": "scheduleSendingTitle",
+   "value": "Zaplanuj wysyłkę"
+  },
+  {
+   "name": "scheduledEmailHeader",
+   "value": "Ta wiadomość zostanie wysłana w tym dniu: %s"
+  },
+  {
+   "name": "scheduledMessagesFolder",
+   "value": "Zaplanowane wiadomości"
+  },
+  {
+   "name": "searchAction",
+   "value": "Szukaj"
+  },
+  {
+   "name": "searchAllMessages",
+   "value": "Wszystkie wiadomości"
+  },
+  {
+   "name": "searchFieldPlaceholder",
+   "value": "Wyszukaj wiadomość"
+  },
+  {
+   "name": "searchFilterAttachment",
+   "value": "Załączniki"
+  },
+  {
+   "name": "searchFilterFolder",
+   "value": "Wszystkie foldery"
+  },
+  {
+   "name": "searchFilterRead",
+   "value": "Przeczytane"
+  },
+  {
+   "name": "searchFilterUnread",
+   "value": "Nieprzeczytane"
+  },
+  {
+   "name": "searchFolderName",
+   "value": "Wyszukiwanie"
+  },
+  {
+   "name": "selectSignatureNone",
+   "value": "Brak podpisu"
+  },
+  {
+   "name": "send",
+   "value": "Wyślij"
+  },
+  {
+   "name": "sendConfirmationAction",
+   "value": "Wyślij potwierdzenie"
+  },
+  {
+   "name": "sentFolder",
+   "value": "Wysłane wiadomości"
+  },
+  {
+   "name": "serverUnavailable",
+   "value": "Serwery niedostępne"
+  },
+  {
+   "name": "setAsDefaultAppDescription",
+   "value": "Domyślnie wybierz bezpieczną usługę poczty elektronicznej, która szanuje Twoją prywatność i środowisko."
+  },
+  {
+   "name": "setAsDefaultAppTitle",
+   "value": "Ustaw Infomaniak jako domyślną aplikację Mail"
+  },
+  {
+   "name": "settingsAccentColor",
+   "value": "Kolor akcentu"
+  },
+  {
+   "name": "settingsAccentColorDescription",
+   "value": "Wybierz kolor akcentu dla aplikacji"
+  },
+  {
+   "name": "settingsAccountManagementTitle",
+   "value": "Zarządzanie kontem"
+  },
+  {
+   "name": "settingsAppLock",
+   "value": "Blokada aplikacji"
+  },
+  {
+   "name": "settingsAutoAdvanceDescription",
+   "value": "Wybierz co wyświetlić, gdy wiadomość jest archiwizowana lub usuwana"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadDescription",
+   "value": "Wyświetl następną konwersację po archiwizacji lub usunięciu"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadTitle",
+   "value": "Następna konwersacja"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsDescription",
+   "value": "Wyświetl listę konwersacji po archiwizacji lub usunięciu"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsTitle",
+   "value": "Lista konwersacji"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadDescription",
+   "value": "Powtarza ostatnią wykonaną akcję"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadHint",
+   "value": "Automatycznie wybiera następną lub poprzednią konwersację w zależności od ostatniej interakcji."
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadTitle",
+   "value": "Powtórz ostatnią akcję"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadDescription",
+   "value": "Wyświetl poprzednią konwersację po archiwizacji lub usunięciu"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadTitle",
+   "value": "Poprzednia konwersacja"
+  },
+  {
+   "name": "settingsAutoAdvanceTitle",
+   "value": "Automatyczne przewijanie"
+  },
+  {
+   "name": "settingsCancellationPeriodDescription",
+   "value": "Masz możliwość anulowania wysyłki wiadomości email przez 30 sekund"
+  },
+  {
+   "name": "settingsCancellationPeriodTitle",
+   "value": "Czas anulowania wysyłki"
+  },
+  {
+   "name": "settingsDataManagementTitle",
+   "value": "Zarządzanie danymi"
+  },
+  {
+   "name": "settingsDefault",
+   "value": "Domyślne"
+  },
+  {
+   "name": "settingsDelaySeconds",
+   "value": "%d sekund"
+  },
+  {
+   "name": "settingsDensityOptionCompact",
+   "value": "Kompaktowa"
+  },
+  {
+   "name": "settingsDensityOptionLarge",
+   "value": "Duża"
+  },
+  {
+   "name": "settingsDensityOptionNormal",
+   "value": "Normalna"
+  },
+  {
+   "name": "settingsDisabled",
+   "value": "Wyłączone"
+  },
+  {
+   "name": "settingsEnableMailDarkMode",
+   "value": "Wyświetlanie wiadomości e-mail w trybie ciemnym"
+  },
+  {
+   "name": "settingsEnableNotifications",
+   "value": "Włącz powiadomienia"
+  },
+  {
+   "name": "settingsEnabled",
+   "value": "Włączone"
+  },
+  {
+   "name": "settingsExternalContentDescription",
+   "value": "Wyświetlaj treść zewnętrzną"
+  },
+  {
+   "name": "settingsExternalContentTitle",
+   "value": "Treść zewnętrzna"
+  },
+  {
+   "name": "settingsInboxAlias",
+   "value": "Alias"
+  },
+  {
+   "name": "settingsInboxRedirect",
+   "value": "Przekierowania"
+  },
+  {
+   "name": "settingsInboxRules",
+   "value": "Reguły"
+  },
+  {
+   "name": "settingsInboxType",
+   "value": "Typ skrzynki odbiorczej"
+  },
+  {
+   "name": "settingsMailboxGeneralAutoreply",
+   "value": "Automatyczna odpowiedź"
+  },
+  {
+   "name": "settingsMailboxGeneralFolders",
+   "value": "Ustawienia folderów"
+  },
+  {
+   "name": "settingsMailboxGeneralNotifications",
+   "value": "Powiadomienia"
+  },
+  {
+   "name": "settingsMailboxGeneralSignature",
+   "value": "Ustawienia podpisu"
+  },
+  {
+   "name": "settingsOptionAlways",
+   "value": "Zawsze"
+  },
+  {
+   "name": "settingsOptionAskMe",
+   "value": "Zapytaj mnie"
+  },
+  {
+   "name": "settingsOptionThreadModeConversation",
+   "value": "Rozmowy"
+  },
+  {
+   "name": "settingsOptionThreadModeMessage",
+   "value": "Wiadomości"
+  },
+  {
+   "name": "settingsPrivacyDeleteSearchHistory",
+   "value": "Usuń historię wyszukiwania"
+  },
+  {
+   "name": "settingsPrivacyViewLogs",
+   "value": "Przeglądaj logi"
+  },
+  {
+   "name": "settingsSectionAppearance",
+   "value": "Wygląd"
+  },
+  {
+   "name": "settingsSectionDataPrivacy",
+   "value": "Dane i prywatność"
+  },
+  {
+   "name": "settingsSectionEmailAddresses",
+   "value": "Adresy email"
+  },
+  {
+   "name": "settingsSectionGeneral",
+   "value": "Ogólne"
+  },
+  {
+   "name": "settingsSectionPrivacy",
+   "value": "Prywatność"
+  },
+  {
+   "name": "settingsSectionSecurity",
+   "value": "Bezpieczeństwo"
+  },
+  {
+   "name": "settingsSecurityAdsFilter",
+   "value": "Filtr reklam i sieci społecznościowych"
+  },
+  {
+   "name": "settingsSecurityBlockedRecipients",
+   "value": "Zablokowani/autoryzowani odbiorcy"
+  },
+  {
+   "name": "settingsSecuritySpamFilter",
+   "value": "Filtr antyspamowy"
+  },
+  {
+   "name": "settingsSelectDisplayModeDescription",
+   "value": "Wybierz tryb wyświetlania"
+  },
+  {
+   "name": "settingsSendAcknowledgementSubtitle",
+   "value": "poproś o potwierdzenie odbioru dla każdej wysłanej wiadomości"
+  },
+  {
+   "name": "settingsSendAcknowledgementTitle",
+   "value": "Potwierdzenia odbioru"
+  },
+  {
+   "name": "settingsSendIncludeOriginalMessage",
+   "value": "Dołącz oryginalną wiadomość do odpowiedzi"
+  },
+  {
+   "name": "settingsSendTitle",
+   "value": "Wysyłka"
+  },
+  {
+   "name": "settingsSignatureDescription",
+   "value": "Wybierz domyślny podpis"
+  },
+  {
+   "name": "settingsSignatureTitle",
+   "value": "Podpisy"
+  },
+  {
+   "name": "settingsSwipeActionNone",
+   "value": "Brak"
+  },
+  {
+   "name": "settingsSwipeActionQuickActionsMenu",
+   "value": "Menu szybkich akcji"
+  },
+  {
+   "name": "settingsSwipeActionReadUnread",
+   "value": "Przeczytane/nieprzeczytane"
+  },
+  {
+   "name": "settingsSwipeActionToDefine",
+   "value": "Do zdefiniowania"
+  },
+  {
+   "name": "settingsSwipeActionsTitle",
+   "value": "Akcje przesunięcia"
+  },
+  {
+   "name": "settingsSwipeDescription",
+   "value": "Przesuwaj elementy w skrzynce odbiorczej i uzyskaj szybki dostęp do najczęściej używanych akcji"
+  },
+  {
+   "name": "settingsSwipeLongLeft",
+   "value": "Długie przesunięcie w lewo"
+  },
+  {
+   "name": "settingsSwipeLongRight",
+   "value": "Długie przesunięcie w prawo"
+  },
+  {
+   "name": "settingsSwipeShortLeft",
+   "value": "Krótkie przesunięcie w lewo"
+  },
+  {
+   "name": "settingsSwipeShortRight",
+   "value": "Krótkie przesunięcie w prawo"
+  },
+  {
+   "name": "settingsThemeDescription",
+   "value": "Wybór motywu"
+  },
+  {
+   "name": "settingsThreadListDensityTitle",
+   "value": "Gęstość listy konwersacji"
+  },
+  {
+   "name": "settingsThreadModeTitle",
+   "value": "Tryb wyświetlania wiadomości"
+  },
+  {
+   "name": "settingsThreadModeWarningDescription",
+   "value": "Uwaga, zmiana tej opcji spowoduje ponowne pobranie wszystkich wiadomości"
+  },
+  {
+   "name": "settingsThreadModeWarningTitle",
+   "value": "Przełączyć na tryb %s?"
+  },
+  {
+   "name": "settingsTitle",
+   "value": "Ustawienia"
+  },
+  {
+   "name": "settingsTransferAsAttachment",
+   "value": "Jako załącznik"
+  },
+  {
+   "name": "settingsTransferEmailsDescription",
+   "value": "Podczas przekazywania wiadomości email wybierz tryb wyświetlanie, który najbardziej Ci odpowiada"
+  },
+  {
+   "name": "settingsTransferEmailsTitle",
+   "value": "Przekaż wiadomości"
+  },
+  {
+   "name": "settingsTransferInBody",
+   "value": "W treści wiadomości"
+  },
+  {
+   "name": "shareEmail",
+   "value": "Udostępnij wiadomość"
+  },
+  {
+   "name": "shortcutContactCardTitle",
+   "value": "Moja wizytówka"
+  },
+  {
+   "name": "shortcutNewMessageTitle",
+   "value": "Nowa wiadomość"
+  },
+  {
+   "name": "shortcutRefreshAction",
+   "value": "Odśwież"
+  },
+  {
+   "name": "shortcutSupportTitle",
+   "value": "Pomoc i wsparcie"
+  },
+  {
+   "name": "snackBarAccountDeleted",
+   "value": "Konto usunięte"
+  },
+  {
+   "name": "snackbarAcknowledgementFailure",
+   "value": "Nie udało się wysłać"
+  },
+  {
+   "name": "snackbarAcknowledgementSuccess",
+   "value": "Potwierdzenie odbioru wysłane"
+  },
+  {
+   "name": "snackbarAdminDisabledEmailSendingFromAddress",
+   "value": "Administrator wyłączył wysyłanie wiadomości e-mail z tego adresu"
+  },
+  {
+   "name": "snackbarAdminDisabledMessageSending",
+   "value": "Administrator wyłączył wysyłanie wiadomości"
+  },
+  {
+   "name": "snackbarBlockUserConfirmation",
+   "value": "Nadawca został zablokowany"
+  },
+  {
+   "name": "snackbarCalendarChoiceSent",
+   "value": "Odpowiedź uwzględniona"
+  },
+  {
+   "name": "snackbarContactSaved",
+   "value": "Nowy kontakt został pomyślnie zapisany"
+  },
+  {
+   "name": "snackbarDeletedConversation",
+   "value": "Konwersacja już nie istnieje"
+  },
+  {
+   "name": "snackbarDisplayProblemReported",
+   "value": "Problem z wyświetlaniem zgłoszony"
+  },
+  {
+   "name": "snackbarDraftDeleted",
+   "value": "Wersja robocza usunięta"
+  },
+  {
+   "name": "snackbarDraftSaved",
+   "value": "Wersja robocza zapisana"
+  },
+  {
+   "name": "snackbarDraftSaving",
+   "value": "Zapisywanie wersji roboczej"
+  },
+  {
+   "name": "snackbarEmailCopiedToClipboard",
+   "value": "Adres email skopiowany do schowka"
+  },
+  {
+   "name": "snackbarEmailSending",
+   "value": "Wysyłanie wiadomości w toku"
+  },
+  {
+   "name": "snackbarEmailSent",
+   "value": "E-mail wysłany"
+  },
+  {
+   "name": "snackbarInvalidUrl",
+   "value": "Nieprawidłowy URL"
+  },
+  {
+   "name": "snackbarMessageDeletedPermanently",
+   "value": "Wiadomość usunięta"
+  },
+  {
+   "name": "snackbarMessageMoved",
+   "value": "Wiadomość przeniesiona do %s"
+  },
+  {
+   "name": "snackbarMessageMovedToSpam",
+   "value": "Wiadomość przeniesiona do spamu i użytkownik zablokowany"
+  },
+  {
+   "name": "snackbarMoveCancelled",
+   "value": "Przeniesienie anulowane"
+  },
+  {
+   "name": "snackbarPasswordCopied",
+   "value": "Hasło skopiowane"
+  },
+  {
+   "name": "snackbarReactionSent",
+   "value": "Reakcja %s wysłana"
+  },
+  {
+   "name": "snackbarReportPhishingConfirmation",
+   "value": "Pomyślnie zgłoszono"
+  },
+  {
+   "name": "snackbarReportPhishingError",
+   "value": "Wystąpił błąd podczas zgłaszania, spróbuj ponownie."
+  },
+  {
+   "name": "snackbarRestorationLaunched",
+   "value": "Uruchamianie przywracania"
+  },
+  {
+   "name": "snackbarSaveInDraft",
+   "value": "Twoja wiadomość została zapisana w wersjach roboczych."
+  },
+  {
+   "name": "snackbarScheduleSaved",
+   "value": "Wiadomość zostanie wysłana %s"
+  },
+  {
+   "name": "snackbarScheduling",
+   "value": "Wiadomość jest planowana"
+  },
+  {
+   "name": "snackbarSendCancelled",
+   "value": "Wysyłanie anulowane"
+  },
+  {
+   "name": "snackbarSnoozeSuccess",
+   "value": "Otrzymasz przypomnienie o tej wiadomości %s"
+  },
+  {
+   "name": "snackbarSubjectCopiedToClipboard",
+   "value": "Temat skopiowany do schowka"
+  },
+  {
+   "name": "snackbarThreadMoved",
+   "value": "Konwersacja przeniesiona do %s"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam",
+   "value": "Konwersacja przeniesiona do Spam i użytkownik zablokowany"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural",
+   "value": "Konwersacje przeniesione do Spam i użytkownicy zablokowani"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_2",
+   "value": "Konwersacji przeniesionych do Spam i użytkowników zablokowanych"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_3",
+   "value": "Konwersacji przeniesionych do Spam i użytkowników zablokowanych"
+  },
+  {
+   "name": "snackbarThreadMoved_plural",
+   "value": "Konwersacje przeniesione do %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_2",
+   "value": "Konwersacji przeniesionych do %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_3",
+   "value": "Konwersacji przeniesionych do %s"
+  },
+  {
+   "name": "snackbarUnsubscribeFailure",
+   "value": "Nie można wypisać się"
+  },
+  {
+   "name": "snackbarUnsubscribeSuccess",
+   "value": "Wypisanie zakończone"
+  },
+  {
+   "name": "snoozeAlertTitle",
+   "value": "Wstrzymane do: %s"
+  },
+  {
+   "name": "snoozedFolder",
+   "value": "Wstrzymane"
+  },
+  {
+   "name": "socialNetworksFolder",
+   "value": "Sieci społecznościowe"
+  },
+  {
+   "name": "spamFolder",
+   "value": "Spam"
+  },
+  {
+   "name": "subjectTitle",
+   "value": "Temat:"
+  },
+  {
+   "name": "superCollapsedBlock",
+   "value": "Zobacz wszystkie (%d)"
+  },
+  {
+   "name": "syncCalendarsAndContactsDescription",
+   "value": "Przeglądaj swoje kontakty i kalendarze bezpośrednio z urządzenia."
+  },
+  {
+   "name": "syncCalendarsAndContactsTitle",
+   "value": "Synchronizacja kalendarzy i kontaktów"
+  },
+  {
+   "name": "syncTutorialCopyPasswordDescription",
+   "value": "Skopiuj hasło, będzie potrzebne do potwierdzenia następnego kroku."
+  },
+  {
+   "name": "syncTutorialCopyPasswordTitle",
+   "value": "Skopiuj hasło weryfikacyjne"
+  },
+  {
+   "name": "syncTutorialDownloadProfileDescription",
+   "value": "Aby pobrać profil, kliknij „Pobierz”, a następnie zezwól na pobranie."
+  },
+  {
+   "name": "syncTutorialDownloadProfileTitle",
+   "value": "Pobierz profil konfiguracji"
+  },
+  {
+   "name": "syncTutorialInstallProfileStep1",
+   "value": "W ustawieniach otwórz kartę „Pobrany profil”, a następnie kliknij zainstaluj."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep2",
+   "value": "Wprowadź kod: wpisz **kod PIN** swojego telefonu."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep3",
+   "value": "Kliknij **Zainstaluj**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep4",
+   "value": "Wprowadź hasło weryfikacyjne **dwukrotnie**: raz dla kalendarzy i raz dla książek adresowych."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep5",
+   "value": "Wróć do aplikacji Mail."
+  },
+  {
+   "name": "syncTutorialInstallProfileTip",
+   "value": "Wpisz „Pobrany profil” w wyszukiwarce ustawień, aby łatwo znaleźć tę kartę!"
+  },
+  {
+   "name": "syncTutorialInstallProfileTitle",
+   "value": "Zainstaluj profil"
+  },
+  {
+   "name": "syncTutorialStepCount",
+   "value": "%1$d z %2$d"
+  },
+  {
+   "name": "tfa_buttonApprove",
+   "value": "Zatwierdź"
+  },
+  {
+   "name": "tfa_buttonDeny",
+   "value": "Odmów"
+  },
+  {
+   "name": "tfa_buttonEditPassword",
+   "value": "Edytuj hasło"
+  },
+  {
+   "name": "tfa_twoFactorAuthAlreadyProcessedErrorTitle",
+   "value": "To żądanie zostało już przetworzone"
+  },
+  {
+   "name": "tfa_twoFactorAuthCheckOriginDescription",
+   "value": "Nie rozpocząłeś tej akcji?\nSprawdź aktywne urządzenia i rozłącz te, których nie rozpoznajesz."
+  },
+  {
+   "name": "tfa_twoFactorAuthConfirmationDescription",
+   "value": "Potwierdzenie tej próby logowania pozwoli temu urządzeniu uzyskać dostęp do Twojego konta Infomaniak"
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedDescription",
+   "value": "Odrzuciłeś próbę logowania. Aby zabezpieczyć konto, zmień hasło.\n\nJeśli jesteś źródłem tej próby, spróbuj zalogować się ponownie."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedTitle",
+   "value": "Połączenie odrzucone"
+  },
+  {
+   "name": "tfa_twoFactorAuthDeviceLabel",
+   "value": "Urządzenie"
+  },
+  {
+   "name": "tfa_twoFactorAuthExpiredErrorTitle",
+   "value": "To żądanie logowania wygasło"
+  },
+  {
+   "name": "tfa_twoFactorAuthGenericErrorDescription",
+   "value": "Nie można ukończyć operacji.\nSpróbuj ponownie."
+  },
+  {
+   "name": "tfa_twoFactorAuthJustNowLabel",
+   "value": "Właśnie teraz"
+  },
+  {
+   "name": "tfa_twoFactorAuthLocationLabel",
+   "value": "Lokalizacja"
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorDescription",
+   "value": "Nie można ukończyć operacji.\nSprawdź połączenie i spróbuj ponownie."
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorTitle",
+   "value": "Brak połączenia z siecią"
+  },
+  {
+   "name": "tfa_twoFactorAuthTryingToLogInTitle",
+   "value": "Czy próbujesz się zalogować?"
+  },
+  {
+   "name": "tfa_twoFactorAuthWhenLabel",
+   "value": "Kiedy"
+  },
+  {
+   "name": "thisAfternoon",
+   "value": "Dzisiejsze popołudnie"
+  },
+  {
+   "name": "thisEvening",
+   "value": "Dzisiejszy wieczór"
+  },
+  {
+   "name": "threadListEmptyFolderAlertDescription",
+   "value": "Czy na pewno chcesz trwale usunąć wszystkie wiadomości z tego folderu?"
+  },
+  {
+   "name": "threadListEmptySpamButton",
+   "value": "Opróżnij spam"
+  },
+  {
+   "name": "threadListEmptyTrashButton",
+   "value": "Opróżnij kosz"
+  },
+  {
+   "name": "threadListHeaderLastUpdate",
+   "value": "Zaktualizowano %s"
+  },
+  {
+   "name": "threadListHeaderUnreadCount",
+   "value": "%s nieprzeczytana"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural",
+   "value": "%s nieprzeczytane"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_2",
+   "value": "%s nieprzeczytanych"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_3",
+   "value": "%s nieprzeczytanych"
+  },
+  {
+   "name": "threadListHeaderUpdating",
+   "value": "Pobieranie w toku"
+  },
+  {
+   "name": "threadListSectionLastWeek",
+   "value": "Ostatni tydzień"
+  },
+  {
+   "name": "threadListSectionThisMonth",
+   "value": "Ten miesiąc"
+  },
+  {
+   "name": "threadListSectionThisWeek",
+   "value": "Ten tydzień"
+  },
+  {
+   "name": "threadListSectionToday",
+   "value": "Dzisiaj"
+  },
+  {
+   "name": "threadListSpamHint",
+   "value": "Wiadomości przebywające w folderze spam przez więcej niż 30 dni zostaną automatycznie usunięte."
+  },
+  {
+   "name": "threadListTrashHint",
+   "value": "Wiadomości przebywające w koszu przez więcej niż 30 dni zostaną automatycznie usunięte."
+  },
+  {
+   "name": "toTitle",
+   "value": "Do:"
+  },
+  {
+   "name": "tomorrowMorning",
+   "value": "Jutro rano"
+  },
+  {
+   "name": "tooManyRecipients",
+   "value": "Nie możesz dodać tego adresu, ponieważ osiągnąłeś/aś limit odbiorców"
+  },
+  {
+   "name": "translationTargetSameAsSource",
+   "value": "Ta wiadomość jest już w Twoim języku"
+  },
+  {
+   "name": "trashFolder",
+   "value": "Kosz"
+  },
+  {
+   "name": "unblockButton",
+   "value": "Odblokuj"
+  },
+  {
+   "name": "unknownDialogTitleExpeditor",
+   "value": "Nieznany nadawca"
+  },
+  {
+   "name": "unknownDialogTitleRecipient",
+   "value": "Nieznany odbiorca"
+  },
+  {
+   "name": "unknownRecipientTitle",
+   "value": "(nieznany)"
+  },
+  {
+   "name": "unknownTag",
+   "value": "Nieznane"
+  },
+  {
+   "name": "unsubscribeButtonTitle",
+   "value": "Wypisz się"
+  },
+  {
+   "name": "updateAvailableDescription",
+   "value": "Aby w pełni korzystać z Infomaniak Mail, zalecamy aktualizację aplikacji."
+  },
+  {
+   "name": "updateAvailableTitle",
+   "value": "Dostępna aktualizacja!"
+  },
+  {
+   "name": "updateVersionDescription",
+   "value": "Dla Twojego bezpieczeństwa i lepszego doświadczenia zaktualizuj swoje urządzenie."
+  },
+  {
+   "name": "updateVersionTitle",
+   "value": "Twoje doświadczenie może być pogorszone, ponieważ Twoje urządzenie nie jest aktualne"
+  },
+  {
+   "name": "urlEntryTitle",
+   "value": "Utwórz hiperłącze"
+  },
+  {
+   "name": "urlPlaceholder",
+   "value": "URL"
+  },
+  {
+   "name": "urlUserReportiOS",
+   "value": "https://feedback.userreport.com/d6b0e711-0c77-459c-9d06-79f92264f221/"
+  },
+  {
+   "name": "usernameTitle",
+   "value": "Nazwa użytkownika"
+  },
+  {
+   "name": "warningEventHasPassed",
+   "value": "To wydarzenie już się odbyło"
+  },
+  {
+   "name": "warningEventIsCancelled",
+   "value": "To wydarzenie zostało anulowane"
+  },
+  {
+   "name": "warningNotificationsDisabledButton",
+   "value": "Włącz je w ustawieniach"
+  },
+  {
+   "name": "warningNotificationsDisabledDescription",
+   "value": "OSTRZEŻENIE: Powiadomienia push są wyłączone."
+  },
+  {
+   "name": "workInProgressTitle",
+   "value": "Dostępne wkrótce"
+  },
+  {
+   "name": "buttonSave",
+   "value": "Zapisz"
+  }
+ ]
+}

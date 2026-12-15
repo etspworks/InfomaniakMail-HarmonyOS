@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d συνημμένο"
+    },
+    {
+     "quantity": "other",
+     "value": "%d συνημμένα"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ο λογαριασμός μου"
+    },
+    {
+     "quantity": "other",
+     "value": "Οι λογαριασμοί μου"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Η κρυπτογράφηση δεν υποστηρίζεται από %d παραλήπτη."
+    },
+    {
+     "quantity": "other",
+     "value": "Η κρυπτογράφηση δεν υποστηρίζεται από %d παραλήπτες."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d αρχείο στάλθηκε μέσω SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d αρχεία στάλθηκαν μέσω SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Συνέχεια με αυτόν τον λογαριασμό"
+    },
+    {
+     "quantity": "other",
+     "value": "Συνέχεια με αυτούς τους λογαριασμούς"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d λογαριασμός επιλεγμένος"
+    },
+    {
+     "quantity": "other",
+     "value": "%d λογαριασμοί επιλεγμένοι"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Μπλοκαρισμένο γραμματοκιβώτιο"
+    },
+    {
+     "quantity": "other",
+     "value": "Μπλοκαρισμένα γραμματοκιβώτια"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Διαγραφή %d μηνύματος"
+    },
+    {
+     "quantity": "other",
+     "value": "Διαγραφή %d μηνυμάτων"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d επιλεγμένο"
+    },
+    {
+     "quantity": "other",
+     "value": "%d επιλεγμένα"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Αν αυτό το μήνυμα προσπαθεί να κλέψει ευαίσθητες πληροφορίες (κωδικό πρόσβασης, τραπεζικά στοιχεία κ.λπ.) και/ή προσποιείται γνωστή ταυτότητα, τότε είναι phishing.\n\nΜε την αναφορά του σε εμάς, επιταχύνετε την ανίχνευση επικίνδυνων μηνυμάτων για όλους τους χρήστες μας.\n\nΗ αναφορά θα σταλεί στην ομάδα ασφαλείας μας για ανάλυση και ενέργειες. Το email θα μετακινηθεί επίσης αυτόματα στον φάκελο ανεπιθύμητων."
+    },
+    {
+     "quantity": "other",
+     "value": "Αν αυτά τα μηνύματα προσπαθούν να κλέψουν ευαίσθητες πληροφορίες (κωδικούς πρόσβασης, τραπεζικά στοιχεία κ.λπ.) και/ή προσποιούνται γνωστές ταυτότητες, τότε είναι phishing.\n\nΜε την αναφορά τους σε εμάς, επιταχύνετε την ανίχνευση επικίνδυνων μηνυμάτων για όλους τους χρήστες μας.\n\nΟι αναφορές θα σταλούν στην ομάδα ασφαλείας μας για ανάλυση και ενέργειες. Τα emails θα μετακινηθούν επίσης αυτόματα στον φάκελο ανεπιθύμητων."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Αυτή η συνομιλία θα διαγραφεί και όλες οι προγραμματισμένες παραδόσεις θα ακυρωθούν."
+    },
+    {
+     "quantity": "other",
+     "value": "Αυτές οι συνομιλίες θα διαγραφούν και όλες οι προγραμματισμένες παραδόσεις θα ακυρωθούν."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ο αποστολέας προστέθηκε επιτυχώς στη μαύρη λίστα"
+    },
+    {
+     "quantity": "other",
+     "value": "Οι αποστολείς προστέθηκαν επιτυχώς στη μαύρη λίστα"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Η συνομιλία διαγράφηκε"
+    },
+    {
+     "quantity": "other",
+     "value": "Οι συνομιλίες διαγράφηκαν"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Η υπενθύμιση ακυρώθηκε. Το μήνυμά σας επέστρεψε στα εισερχόμενά σας"
+    },
+    {
+     "quantity": "other",
+     "value": "Οι υπενθυμίσεις ακυρώθηκαν. Τα μηνύματά σας επέστρεψαν στα εισερχόμενά σας"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Αυτή η συνομιλία δεν θα είναι πλέον σε αναμονή και θα αρχειοθετηθεί"
+    },
+    {
+     "quantity": "other",
+     "value": "Αυτές οι συνομιλίες δεν θα είναι πλέον σε αναμονή και θα αρχειοθετηθούν"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Αυτή η συνομιλία δεν θα είναι πλέον σε αναμονή και θα διαγραφεί"
+    },
+    {
+     "quantity": "other",
+     "value": "Αυτές οι συνομιλίες δεν θα είναι πλέον σε αναμονή και θα διαγραφούν"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Αυτή η συνομιλία δεν θα είναι πλέον σε αναμονή και θα μετακινηθεί"
+    },
+    {
+     "quantity": "other",
+     "value": "Αυτές οι συνομιλίες δεν θα είναι πλέον σε αναμονή και θα μετακινηθούν"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ένα λεπτό πριν"
+    },
+    {
+     "quantity": "other",
+     "value": "%d λεπτά πριν"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτή τη συνομιλία οριστικά;"
+    },
+    {
+     "quantity": "other",
+     "value": "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτές τις συνομιλίες οριστικά;"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Διαγραφή %d συνομιλίας"
+    },
+    {
+     "quantity": "other",
+     "value": "Διαγραφή %d συνομιλιών"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ο λογαριασμός μου"
+    },
+    {
+     "quantity": "other",
+     "value": "Οι λογαριασμοί μου"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d attachment"
+    },
+    {
+     "quantity": "other",
+     "value": "%d attachments"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "My account"
+    },
+    {
+     "quantity": "other",
+     "value": "My accounts"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Encryption is not supported by %d recipient."
+    },
+    {
+     "quantity": "other",
+     "value": "Encryption is not supported by %d recipients."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d file sent by SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d files sent by SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Continue with this account"
+    },
+    {
+     "quantity": "other",
+     "value": "Continue with these accounts"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d account selected"
+    },
+    {
+     "quantity": "other",
+     "value": "%d accounts selected"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Blocked mailbox"
+    },
+    {
+     "quantity": "other",
+     "value": "Blocked mailboxes"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Delete %d message"
+    },
+    {
+     "quantity": "other",
+     "value": "Delete %d messages"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d selected"
+    },
+    {
+     "quantity": "other",
+     "value": "%d selected"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "If this message attempts to steal sensitive information (password, bank details, etc.) and/or impersonates a recognised identity then it is phishing.\n\nBy reporting it to us, you speed up the detection of dangerous messages for all our users.\n\nThe report will be sent to our security team for analysis and action. The email will also be automatically moved to your spam folder."
+    },
+    {
+     "quantity": "other",
+     "value": "If these messages attempt to steal sensitive information (passwords, bank details, etc.) and/or impersonate recognized identities, then they are phishing.\n\nBy reporting them to us, you speed up the detection of dangerous messages for all our users.\n\nThe reports will be sent to our security team for analysis and action. The emails will also be automatically moved to your spam folder."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "This conversation will be deleted and any scheduled deliveries will be cancelled."
+    },
+    {
+     "quantity": "other",
+     "value": "These conversations will be deleted and any scheduled deliveries will be cancelled."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Sender successfully blacklisted"
+    },
+    {
+     "quantity": "other",
+     "value": "Senders successfully blacklisted"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Conversation deleted"
+    },
+    {
+     "quantity": "other",
+     "value": "Conversations deleted"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Reminder canceled. Your message is back in your inbox"
+    },
+    {
+     "quantity": "other",
+     "value": "Reminders canceled. Your messages are back in your inbox"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "This conversation will no longer be snoozed and will be archived"
+    },
+    {
+     "quantity": "other",
+     "value": "These conversations will no longer be snoozed and will be archived"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "This conversation will no longer be snoozed and will be deleted"
+    },
+    {
+     "quantity": "other",
+     "value": "These conversations will no longer be snoozed and will be deleted"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "This conversation will no longer be snoozed and will be moved"
+    },
+    {
+     "quantity": "other",
+     "value": "These conversations will no longer be snoozed and will be moved"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "A minute ago"
+    },
+    {
+     "quantity": "other",
+     "value": "%d minutes ago"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Are you sure you want to delete this conversation permanently?"
+    },
+    {
+     "quantity": "other",
+     "value": "Are you sure you want to delete these conversations permanently?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Delete %d conversation"
+    },
+    {
+     "quantity": "other",
+     "value": "Delete %d conversations"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "My account"
+    },
+    {
+     "quantity": "other",
+     "value": "My accounts"
+    }
+   ]
+  }
+ ]
+}

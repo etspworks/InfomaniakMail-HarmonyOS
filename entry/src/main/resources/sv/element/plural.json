@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d bilaga"
+    },
+    {
+     "quantity": "other",
+     "value": "%d bilagor"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mitt konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Mina konton"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Kryptering stöds inte av %d mottagare."
+    },
+    {
+     "quantity": "other",
+     "value": "Kryptering stöds inte av %d mottagare."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d fil skickad via SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d filer skickade via SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Fortsätt med detta konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Fortsätt med dessa konton"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d konto valt"
+    },
+    {
+     "quantity": "other",
+     "value": "%d konton valda"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Blockerad postlåda"
+    },
+    {
+     "quantity": "other",
+     "value": "Blockerade postlådor"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ta bort %d meddelande"
+    },
+    {
+     "quantity": "other",
+     "value": "Ta bort %d meddelanden"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d vald"
+    },
+    {
+     "quantity": "other",
+     "value": "%d valda"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Om detta meddelande försöker stjäla känslig information (lösenord, bankuppgifter osv.) och/eller utger sig för att vara en betrodd identitet är det nätfiske.\n\nGenom att rapportera det till oss hjälper du oss att snabbare upptäcka farliga meddelanden för alla våra användare.\n\nRapporten skickas till vårt säkerhetsteam för analys och åtgärd. E-postmeddelandet flyttas också automatiskt till din skräppostmapp."
+    },
+    {
+     "quantity": "other",
+     "value": "Om dessa meddelanden försöker stjäla känslig information (lösenord, bankuppgifter osv.) och/eller utger sig för att vara betrodda identiteter är de nätfiske.\n\nGenom att rapportera dem till oss hjälper du oss att snabbare upptäcka farliga meddelanden för alla våra användare.\n\nRapporterna skickas till vårt säkerhetsteam för analys och åtgärd. E-postmeddelandena flyttas också automatiskt till din skräppostmapp."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denna konversation kommer att raderas och alla schemalagda leveranser kommer att ställas in."
+    },
+    {
+     "quantity": "other",
+     "value": "Dessa konversationer kommer att raderas och alla schemalagda leveranser kommer att ställas in."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Avsändaren har lagts till i svartlistan"
+    },
+    {
+     "quantity": "other",
+     "value": "Avsändarna har lagts till i svartlistan"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Konversationen har raderats"
+    },
+    {
+     "quantity": "other",
+     "value": "Konversationerna har raderats"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Påminnelsen har avbrutits. Ditt meddelande är tillbaka i din inkorg"
+    },
+    {
+     "quantity": "other",
+     "value": "Påminnelserna har avbrutits. Dina meddelanden är tillbaka i din inkorg"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Den här konversationen kommer inte längre att vara uppskjuten och kommer att arkiveras"
+    },
+    {
+     "quantity": "other",
+     "value": "Dessa konversationer kommer inte längre att vara uppskjutna och kommer att arkiveras"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Den här konversationen kommer inte längre att vara uppskjuten och kommer att raderas"
+    },
+    {
+     "quantity": "other",
+     "value": "Dessa konversationer kommer inte längre att vara uppskjutna och kommer att raderas"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Den här konversationen kommer inte längre att vara uppskjuten och kommer att flyttas"
+    },
+    {
+     "quantity": "other",
+     "value": "Dessa konversationer kommer inte längre att vara uppskjutna och kommer att flyttas"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "För en minut sedan"
+    },
+    {
+     "quantity": "other",
+     "value": "För %d minuter sedan"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Är du säker på att du vill radera den här konversationen permanent?"
+    },
+    {
+     "quantity": "other",
+     "value": "Är du säker på att du vill radera dessa konversationer permanent?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Radera %d konversation"
+    },
+    {
+     "quantity": "other",
+     "value": "Radera %d konversationer"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mitt konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Mina konton"
+    }
+   ]
+  }
+ ]
+}

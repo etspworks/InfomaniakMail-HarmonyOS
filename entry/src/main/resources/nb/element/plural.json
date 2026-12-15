@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d vedlegg"
+    },
+    {
+     "quantity": "other",
+     "value": "%d vedlegg"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Min konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Mine kontoer"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Kryptering støttes ikke av %d mottaker."
+    },
+    {
+     "quantity": "other",
+     "value": "Kryptering støttes ikke av %d mottakere."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d fil sendt via SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d filer sendt via SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Fortsett med denne kontoen"
+    },
+    {
+     "quantity": "other",
+     "value": "Fortsett med disse kontoene"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d konto valgt"
+    },
+    {
+     "quantity": "other",
+     "value": "%d kontoer valgt"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Blokkert postboks"
+    },
+    {
+     "quantity": "other",
+     "value": "Blokkerte postbokser"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Slett %d melding"
+    },
+    {
+     "quantity": "other",
+     "value": "Slett %d meldinger"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d valgt"
+    },
+    {
+     "quantity": "other",
+     "value": "%d valgt"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Hvis denne meldingen prøver å stjele sensitiv informasjon (passord, bankdetaljer, etc.) og/eller etterligner en kjent identitet, er det phishing.\n\nVed å rapportere det til oss, fremskynder du oppdagelsen av farlige meldinger for alle brukerne våre.\n\nRapporten vil bli sendt til sikkerhetsteamet vårt for analyse og handling. E-posten vil også automatisk bli flyttet til spam-mappen din."
+    },
+    {
+     "quantity": "other",
+     "value": "Hvis disse meldingene prøver å stjele sensitiv informasjon (passord, bankdetaljer, etc.) og/eller etterligne kjente identiteter, er det phishing.\n\nVed å rapportere dem til oss, fremskynder du oppdagelsen av farlige meldinger for alle brukerne våre.\n\nRapportene vil bli sendt til sikkerhetsteamet vårt for analyse og handling. E-postene vil også automatisk bli flyttet til spam-mappen din."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtalen vil bli slettet, og alle planlagte leveranser vil bli kansellert."
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtalene vil bli slettet, og alle planlagte leveranser vil bli kansellert."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Avsender blokkert"
+    },
+    {
+     "quantity": "other",
+     "value": "Avsendere blokkert"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Samtale slettet"
+    },
+    {
+     "quantity": "other",
+     "value": "Samtaler slettet"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Påminnelse avbrutt. Meldingen din er tilbake i innboksen"
+    },
+    {
+     "quantity": "other",
+     "value": "Påminnelser avbrutt. Meldingene dine er tilbake i innboksen"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtalen vil ikke lenger være utsatt og vil bli arkivert"
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtalene vil ikke lenger være utsatt og vil bli arkivert"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtalen vil ikke lenger være utsatt og vil bli slettet"
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtalene vil ikke lenger være utsatt og vil bli slettet"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtalen vil ikke lenger være utsatt og vil bli flyttet"
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtalene vil ikke lenger være utsatt og vil bli flyttet"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Et minutt siden"
+    },
+    {
+     "quantity": "other",
+     "value": "%d minutter siden"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Er du sikker på at du vil slette denne samtalen permanent?"
+    },
+    {
+     "quantity": "other",
+     "value": "Er du sikker på at du vil slette disse samtalene permanent?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Slett %d samtale"
+    },
+    {
+     "quantity": "other",
+     "value": "Slett %d samtaler"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Min konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Mine kontoer"
+    }
+   ]
+  }
+ ]
+}

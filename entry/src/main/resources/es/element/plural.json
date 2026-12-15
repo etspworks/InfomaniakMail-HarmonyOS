@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d anexo"
+    },
+    {
+     "quantity": "other",
+     "value": "%d archivos adjuntos"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mi cuenta"
+    },
+    {
+     "quantity": "other",
+     "value": "Mis cuentas"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "El destinatario %d no admite el cifrado."
+    },
+    {
+     "quantity": "other",
+     "value": "El cifrado no es compatible con %d destinatarios."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d archivo enviado por SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d archivos enviados por SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Continuar con esta cuenta"
+    },
+    {
+     "quantity": "other",
+     "value": "Continuar con estas cuentas"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d cuenta seleccionada"
+    },
+    {
+     "quantity": "other",
+     "value": "%d cuentas seleccionadas"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Dirección de correo electrónico bloqueada"
+    },
+    {
+     "quantity": "other",
+     "value": "Buzones de correo bloqueados"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Borrar %d mensaje"
+    },
+    {
+     "quantity": "other",
+     "value": "Borrar %d mensajes"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d seleccionado"
+    },
+    {
+     "quantity": "other",
+     "value": "%d seleccionados"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Si este mensaje intenta robar información sensible (contraseña, datos bancarios, etc.) y/o suplanta una identidad reconocida, entonces se trata de phishing.\n\nInformándonos de ello, aceleras la detección de mensajes peligrosos para todos nuestros usuarios.\n\nEl informe se enviará a nuestro equipo de seguridad para que lo analice y actúe en consecuencia. Además, el mensaje se moverá automáticamente a la carpeta de spam."
+    },
+    {
+     "quantity": "other",
+     "value": "Si estos mensajes intentan robar información confidencial (contraseñas, datos bancarios, etc.) y/o se hacen pasar por identidades reconocidas, se trata de phishing.\n\nAl denunciar a nosotros estos mensajes, pueden ayudar a acelerar la detección de mensajes peligrosos para todos nuestros usuarios.\n\nLas denuncias serán remitidas a nuestro equipo de seguridad, que las analizará y tomará medidas. Los correos electrónicos también se moverán automáticamente a su carpeta de spam."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversación será eliminada y todos los envíos programados serán cancelados."
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversaciones serán eliminadas y todos los envíos programados serán cancelados."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Remitente incluido en la lista negra"
+    },
+    {
+     "quantity": "other",
+     "value": "Remitentes incluidos con éxito en la lista negra"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Conversación eliminada"
+    },
+    {
+     "quantity": "other",
+     "value": "Conversaciones eliminadas"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Recordatorio cancelado. Tu mensaje ha vuelto a tu bandeja de entrada"
+    },
+    {
+     "quantity": "other",
+     "value": "Recordatorios cancelados. Tus mensajes han vuelto a tu bandeja de entrada"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversación ya no estará en espera y será archivada"
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversaciones ya no estarán en espera y serán archivadas"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversación ya no estará en espera y será eliminada"
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversaciones ya no estarán en espera y serán eliminadas"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversación ya no estará en espera y será movida"
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversaciones ya no estarán en espera y serán movidas"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "hace un minuto"
+    },
+    {
+     "quantity": "other",
+     "value": "hace %d minutos"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "¿Estás seguro de que quieres borrar este conversación permanentemente?"
+    },
+    {
+     "quantity": "other",
+     "value": "¿Estás seguro de que quieres borrar estos conversaciones permanentemente?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Borrar %d conversación"
+    },
+    {
+     "quantity": "other",
+     "value": "Borrar %d conversaciones"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mi cuenta"
+    },
+    {
+     "quantity": "other",
+     "value": "Mis cuentas"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3224 @@
+{
+ "string": [
+  {
+   "name": "settingsLanguageTitle",
+   "value": "Γλώσσα"
+  },
+  {
+   "name": "NSCameraUsageDescription",
+   "value": "Η κάμερα θα χρησιμοποιηθεί για την επισύναψη φωτογραφίας στο email σας."
+  },
+  {
+   "name": "NSContactsUsageDescription",
+   "value": "Οι τοπικές επαφές θα χρησιμοποιηθούν για την εμφάνιση πληροφοριών παραληπτών. ΔΕΝ θα σταλούν στον διακομιστή."
+  },
+  {
+   "name": "NSFaceIDUsageDescription",
+   "value": "Το Face ID θα χρησιμοποιηθεί για το ξεκλείδωμα της εφαρμογής."
+  },
+  {
+   "name": "NSPhotoLibraryAddUsageDescription",
+   "value": "Η πρόσβαση στις φωτογραφίες θα χρησιμοποιηθεί για την αποθήκευση εικόνων στη βιβλιοθήκη φωτογραφιών σας."
+  },
+  {
+   "name": "NSPhotoLibraryUsageDescription",
+   "value": "Η πρόσβαση στις φωτογραφίες θα χρησιμοποιηθεί για την αποθήκευση εικόνων στη βιβλιοθήκη φωτογραφιών σας."
+  },
+  {
+   "name": "accentColorBlueTitle",
+   "value": "Μπλε"
+  },
+  {
+   "name": "accentColorPinkTitle",
+   "value": "Ροζ"
+  },
+  {
+   "name": "accentColorSystemTitle",
+   "value": "Χρώμα συστήματος"
+  },
+  {
+   "name": "acknowledgementMessage",
+   "value": "Ο αποστολέας ζήτησε απόδειξη ανάγνωσης."
+  },
+  {
+   "name": "acknowledgementMessageSent",
+   "value": "Μια απόδειξη ανάγνωσης στάλθηκε στον αποστολέα."
+  },
+  {
+   "name": "actionArchive",
+   "value": "Αρχειοθέτηση"
+  },
+  {
+   "name": "actionBlockSender",
+   "value": "Αποκλεισμός αποστολέα"
+  },
+  {
+   "name": "actionCancelSnooze",
+   "value": "Ακύρωση αναβολής"
+  },
+  {
+   "name": "actionCloseSummaryWindow",
+   "value": "Κλείσιμο του παραθύρου σύνοψης"
+  },
+  {
+   "name": "actionDelete",
+   "value": "Διαγραφή"
+  },
+  {
+   "name": "actionEditMenu",
+   "value": "Επεξεργασία μενού"
+  },
+  {
+   "name": "actionForward",
+   "value": "Προώθηση"
+  },
+  {
+   "name": "actionMarkAsRead",
+   "value": "Επισήμανση ως αναγνωσμένο"
+  },
+  {
+   "name": "actionMarkAsUnread",
+   "value": "Επισήμανση ως μη αναγνωσμένο"
+  },
+  {
+   "name": "actionModifySnooze",
+   "value": "Τροποποίηση αναβολής"
+  },
+  {
+   "name": "actionMove",
+   "value": "Μετακίνηση"
+  },
+  {
+   "name": "actionMoveToInbox",
+   "value": "Μετακίνηση στα εισερχόμενα"
+  },
+  {
+   "name": "actionNonSpam",
+   "value": "Αναφορά ως μη spam"
+  },
+  {
+   "name": "actionPhishing",
+   "value": "Αναφορά phishing"
+  },
+  {
+   "name": "actionPrint",
+   "value": "Εκτύπωση"
+  },
+  {
+   "name": "actionRename",
+   "value": "Μετονομασία"
+  },
+  {
+   "name": "actionReply",
+   "value": "Απάντηση"
+  },
+  {
+   "name": "actionReplyAll",
+   "value": "Απάντηση σε όλους"
+  },
+  {
+   "name": "actionReportDisplayProblem",
+   "value": "Αναφορά προβλήματος εμφάνισης"
+  },
+  {
+   "name": "actionShortMarkAsRead",
+   "value": "Αναγνωσμένο"
+  },
+  {
+   "name": "actionShortMarkAsUnread",
+   "value": "Μη αναγνωσμένο"
+  },
+  {
+   "name": "actionShortSpam",
+   "value": "Spam"
+  },
+  {
+   "name": "actionShortStar",
+   "value": "Αγαπημένα"
+  },
+  {
+   "name": "actionSnooze",
+   "value": "Αναβολή"
+  },
+  {
+   "name": "actionSpam",
+   "value": "Αναφορά ως spam"
+  },
+  {
+   "name": "actionStar",
+   "value": "Προσθήκη στα αγαπημένα"
+  },
+  {
+   "name": "actionSummarize",
+   "value": "Σύνοψη"
+  },
+  {
+   "name": "actionUnstar",
+   "value": "Διαγραφή από τα αγαπημένα"
+  },
+  {
+   "name": "actionViewInDark",
+   "value": "Προβολή σε σκούρο θέμα"
+  },
+  {
+   "name": "actionViewInLight",
+   "value": "Προβολή σε φωτεινό θέμα"
+  },
+  {
+   "name": "activeFocusFilterTitle",
+   "value": "Φιλτράρισμα γραμματοκιβωτίων"
+  },
+  {
+   "name": "addLinkTextPlaceholder",
+   "value": "Κείμενο για εμφάνιση"
+  },
+  {
+   "name": "addUnknownRecipientAlreadyUsed",
+   "value": "Το e-mail χρησιμοποιείται ήδη"
+  },
+  {
+   "name": "addUnknownRecipientInvalidEmail",
+   "value": "Το e-mail δεν είναι έγκυρο"
+  },
+  {
+   "name": "addUnknownRecipientTitle",
+   "value": "Προσθήκη παραλήπτη"
+  },
+  {
+   "name": "addressBookTitle",
+   "value": "Ευρετήριο διευθύνσεων: %s"
+  },
+  {
+   "name": "aiButtonInsert",
+   "value": "Εισαγωγή"
+  },
+  {
+   "name": "aiButtonRefine",
+   "value": "Βελτίωση"
+  },
+  {
+   "name": "aiButtonRetry",
+   "value": "Επανάληψη"
+  },
+  {
+   "name": "aiDiscoveryDescription",
+   "value": "Απλοποιήστε τη συγγραφή των μηνυμάτων σας με Τεχνητή Νοημοσύνη."
+  },
+  {
+   "name": "aiDiscoveryTitle",
+   "value": "Συγγράψτε τα e-mail σας με τη Euria"
+  },
+  {
+   "name": "aiErrorContextMaxTokenReached",
+   "value": "Το e-mail στο οποίο απαντάτε είναι πολύ μεγάλο για να μπορεί η ΤΝ να δημιουργήσει απάντηση.\n\nΠεριγράψτε συνοπτικά ό,τι θέλετε να πείτε για να λάβετε βοήθεια."
+  },
+  {
+   "name": "aiErrorMaxTokenReached",
+   "value": "Το αίτημά σας είναι πολύ μεγάλο, παρακαλούμε συντομεύστε το."
+  },
+  {
+   "name": "aiErrorTooManyRequests",
+   "value": "Πάρα πολλά αιτήματα σε σύντομο χρονικό διάστημα. Παρακαλούμε περιμένετε."
+  },
+  {
+   "name": "aiErrorUnknown",
+   "value": "Προέκυψε σφάλμα. Αν το σφάλμα επιμένει, παρακαλούμε επικοινωνήστε με την υποστήριξή μας.\nΕυχαριστούμε για την υπομονή σας."
+  },
+  {
+   "name": "aiMenuEditRequest",
+   "value": "Επεξεργασία αιτήματος"
+  },
+  {
+   "name": "aiMenuExpand",
+   "value": "Επέκταση"
+  },
+  {
+   "name": "aiMenuFriendlyWriting",
+   "value": "Φιλικό ύφος γραφής"
+  },
+  {
+   "name": "aiMenuRegenerate",
+   "value": "Επαναδημιουργία απάντησης"
+  },
+  {
+   "name": "aiMenuSeriousWriting",
+   "value": "Επίσημο ύφος γραφής"
+  },
+  {
+   "name": "aiMenuShorten",
+   "value": "Συντόμευση"
+  },
+  {
+   "name": "aiPromptAnswer",
+   "value": "Εξηγήστε στη Euria πώς να λάβετε βοήθεια για να απαντήσετε σε αυτό το e-mail."
+  },
+  {
+   "name": "aiPromptExample1",
+   "value": "ένα e-mail ευχαριστίας για ένα δώρο καλωσορίσματος"
+  },
+  {
+   "name": "aiPromptExample2",
+   "value": "ένα e-mail επιβεβαίωσης της κράτησής σας σε ξενοδοχείο"
+  },
+  {
+   "name": "aiPromptExample3",
+   "value": "ένα e-mail ευχαριστίας για πρόσκληση σε εκδήλωση"
+  },
+  {
+   "name": "aiPromptExample4",
+   "value": "μια πρόσκληση σε εταιρική εκδήλωση"
+  },
+  {
+   "name": "aiPromptExample5",
+   "value": "ένα e-mail αίτησης ραντεβού με έναν σημαντικό πελάτη"
+  },
+  {
+   "name": "aiPromptGenerationLoader",
+   "value": "Η Euria γράφει…"
+  },
+  {
+   "name": "aiPromptPlaceholder",
+   "value": "Πείτε στη Euria τι θέλετε να γράψετε. Για παράδειγμα \"%s\"."
+  },
+  {
+   "name": "aiPromptTitle",
+   "value": "Euria"
+  },
+  {
+   "name": "aiPromptValidateButton",
+   "value": "Δημιουργία"
+  },
+  {
+   "name": "aiReplaceSubjectDescription",
+   "value": "Το θέμα θα γίνει:\n\n%s"
+  },
+  {
+   "name": "aiReplaceSubjectTitle",
+   "value": "Να αντικατασταθεί το τρέχον θέμα με την πρόταση της Euria;"
+  },
+  {
+   "name": "aiReplacementDialogDescription",
+   "value": "Κάνοντας κλικ σε \"Αντικατάσταση\", το προϋπάρχον περιεχόμενο θα χαθεί."
+  },
+  {
+   "name": "aiReplacementDialogPositiveButton",
+   "value": "Αντικατάσταση"
+  },
+  {
+   "name": "aiReplacementDialogTitle",
+   "value": "Να αντικατασταθεί το υπάρχον περιεχόμενο;"
+  },
+  {
+   "name": "alertBlockedImagesDescription",
+   "value": "Για την ασφάλειά σας, ορισμένα περιεχόμενα του μηνύματός σας έχουν μπλοκαριστεί."
+  },
+  {
+   "name": "alertBlockedImagesDisplayContent",
+   "value": "Εμφάνιση περιεχομένου"
+  },
+  {
+   "name": "alertNotificationsDisabledButton",
+   "value": "Προβολή ρυθμίσεων"
+  },
+  {
+   "name": "alertNotificationsDisabledDescription",
+   "value": "Παρακαλούμε ενεργοποιήστε τις ειδοποιήσεις για το Infomaniak Mail **στις ρυθμίσεις του συστήματος** ώστε να ειδοποιείστε όταν λαμβάνονται νέα μηνύματα"
+  },
+  {
+   "name": "alertNotificationsDisabledTitle",
+   "value": "Οι ειδοποιήσεις είναι απενεργοποιημένες"
+  },
+  {
+   "name": "alertSenderNoReply",
+   "value": "Προσοχή, ο αποστολέας αυτού του email φαίνεται να μην επιθυμεί απάντηση."
+  },
+  {
+   "name": "appSecurityDescription",
+   "value": "Προστατέψτε την πρόσβαση στην εφαρμογή σας ενεργοποιώντας το κλείδωμα του τηλεφώνου σας."
+  },
+  {
+   "name": "applock_buttonUnlock",
+   "value": "Ξεκλείδωμα"
+  },
+  {
+   "name": "applock_lockAppTitle",
+   "value": "Η εφαρμογή είναι κλειδωμένη"
+  },
+  {
+   "name": "archiveFolder",
+   "value": "Αρχειοθετημένα"
+  },
+  {
+   "name": "askEuriaTitle",
+   "value": "Ρωτήστε την Euria"
+  },
+  {
+   "name": "attachMailboxDescription1",
+   "value": "Αν διαθέτετε ήδη διεύθυνση e-mail Infomaniak, συνδεθείτε τώρα"
+  },
+  {
+   "name": "attachMailboxDescription2",
+   "value": "Υποστηρίζονται μόνο διευθύνσεις e-mail Infomaniak"
+  },
+  {
+   "name": "attachMailboxInputHint",
+   "value": "Διεύθυνση e-mail"
+  },
+  {
+   "name": "attachMailboxPasswordInputHint",
+   "value": "Κωδικός πρόσβασης"
+  },
+  {
+   "name": "attachMailboxTitle",
+   "value": "Προσθήκη διεύθυνσης e-mail"
+  },
+  {
+   "name": "attachmentActionFile",
+   "value": "Επισύναψη αρχείου"
+  },
+  {
+   "name": "attachmentActionPhotoLibrary",
+   "value": "Αποστολή φωτογραφίας από τη συλλογή φωτογραφιών"
+  },
+  {
+   "name": "attachmentActionTitle",
+   "value": "Προσθήκη συνημμένου"
+  },
+  {
+   "name": "attachmentFileLimitReached",
+   "value": "Τα αρχεία που προσπαθείτε να στείλετε υπερβαίνουν το όριο των 25 MB για συνημμένα"
+  },
+  {
+   "name": "attachmentsReminderDescription",
+   "value": "Αναφέρατε συνημμένο, αλλά δεν προστέθηκε κανένα αρχείο. Να σταλεί ούτως ή άλλως;"
+  },
+  {
+   "name": "attachmentsReminderTitle",
+   "value": "Λείπει συνημμένο"
+  },
+  {
+   "name": "attendeesListTitle",
+   "value": "Λίστα συμμετεχόντων (%d)"
+  },
+  {
+   "name": "bccTitle",
+   "value": "Κρυφή κοινοποίηση:"
+  },
+  {
+   "name": "blockAnExpeditorTitle",
+   "value": "Αποκλεισμός αποστολέα"
+  },
+  {
+   "name": "blockExpeditorTitle",
+   "value": "Αποκλεισμός %s"
+  },
+  {
+   "name": "blockMultipleExpeditorsTitle",
+   "value": "Αποκλεισμός %d αποστολέων"
+  },
+  {
+   "name": "buttonAccept",
+   "value": "Αποδοχή"
+  },
+  {
+   "name": "buttonAccountDelete",
+   "value": "Διαγραφή λογαριασμού"
+  },
+  {
+   "name": "buttonAccountLogOut",
+   "value": "Αποσύνδεση"
+  },
+  {
+   "name": "buttonAccountSwitch",
+   "value": "Αλλαγή λογαριασμού"
+  },
+  {
+   "name": "buttonActivate",
+   "value": "Ενεργοποίηση"
+  },
+  {
+   "name": "buttonAddAccount",
+   "value": "Προσθήκη λογαριασμού"
+  },
+  {
+   "name": "buttonAddEmailAddress",
+   "value": "Προσθήκη διεύθυνσης e-mail"
+  },
+  {
+   "name": "buttonAddReaction",
+   "value": "Προσθήκη αντίδρασης"
+  },
+  {
+   "name": "buttonAllReactions",
+   "value": "Όλες"
+  },
+  {
+   "name": "buttonAttachMailbox",
+   "value": "Προσθήκη αυτής της διεύθυνσης e-mail"
+  },
+  {
+   "name": "buttonAttachment",
+   "value": "Προσθήκη συνημμένου"
+  },
+  {
+   "name": "buttonAttendees",
+   "value": "Συμμετέχοντες"
+  },
+  {
+   "name": "buttonBackToApp",
+   "value": "Επιστροφή στην εφαρμογή Mail"
+  },
+  {
+   "name": "buttonBlockAnExpeditor",
+   "value": "Αποκλεισμός"
+  },
+  {
+   "name": "buttonBold",
+   "value": "Έντονα"
+  },
+  {
+   "name": "buttonCamera",
+   "value": "Λήψη φωτογραφίας"
+  },
+  {
+   "name": "buttonCancel",
+   "value": "Ακύρωση"
+  },
+  {
+   "name": "buttonCancelFormatting",
+   "value": "Ακύρωση μορφοποίησης"
+  },
+  {
+   "name": "buttonCancelReminder",
+   "value": "Ακύρωση υπενθύμισης"
+  },
+  {
+   "name": "buttonClose",
+   "value": "Κλείσιμο"
+  },
+  {
+   "name": "buttonConfirm",
+   "value": "Επιβεβαίωση"
+  },
+  {
+   "name": "buttonConfirmRestoreEmails",
+   "value": "Επαναφορά"
+  },
+  {
+   "name": "buttonContinue",
+   "value": "Συνέχεια"
+  },
+  {
+   "name": "buttonCopy",
+   "value": "Αντιγραφή"
+  },
+  {
+   "name": "buttonCopyPassword",
+   "value": "Αντιγραφή κωδικού πρόσβασης"
+  },
+  {
+   "name": "buttonCreate",
+   "value": "Δημιουργία"
+  },
+  {
+   "name": "buttonCreateFolder",
+   "value": "Προσθήκη φακέλου"
+  },
+  {
+   "name": "buttonCustomSchedule",
+   "value": "Προσαρμοσμένο πρόγραμμα"
+  },
+  {
+   "name": "buttonDownload",
+   "value": "Λήψη"
+  },
+  {
+   "name": "buttonDownloadAll",
+   "value": "Λήψη όλων"
+  },
+  {
+   "name": "buttonEditText",
+   "value": "Επεξεργασία κειμένου"
+  },
+  {
+   "name": "buttonFeedback",
+   "value": "Σχόλια"
+  },
+  {
+   "name": "buttonFolders",
+   "value": "Φάκελοι"
+  },
+  {
+   "name": "buttonGoToSettings",
+   "value": "Μετάβαση στις ρυθμίσεις"
+  },
+  {
+   "name": "buttonHelp",
+   "value": "Βοήθεια"
+  },
+  {
+   "name": "buttonHyperlink",
+   "value": "Προσθήκη συνδέσμου"
+  },
+  {
+   "name": "buttonImDone",
+   "value": "Τελείωσα"
+  },
+  {
+   "name": "buttonImportEmails",
+   "value": "Εισαγωγή e-mail"
+  },
+  {
+   "name": "buttonItalic",
+   "value": "Πλάγια"
+  },
+  {
+   "name": "buttonLater",
+   "value": "Αργότερα"
+  },
+  {
+   "name": "buttonLoadMore",
+   "value": "Φόρτωση περισσότερων συζητήσεων"
+  },
+  {
+   "name": "buttonLogInDifferentAccount",
+   "value": "Σύνδεση με άλλο λογαριασμό"
+  },
+  {
+   "name": "buttonLogin",
+   "value": "Σύνδεση"
+  },
+  {
+   "name": "buttonMaybe",
+   "value": "Ίσως"
+  },
+  {
+   "name": "buttonModify",
+   "value": "Τροποποίηση"
+  },
+  {
+   "name": "buttonMore",
+   "value": "Περισσότερα"
+  },
+  {
+   "name": "buttonMultiselect",
+   "value": "Επιλογή"
+  },
+  {
+   "name": "buttonNewMessage",
+   "value": "Νέο μήνυμα"
+  },
+  {
+   "name": "buttonNewWindow",
+   "value": "Νέο παράθυρο"
+  },
+  {
+   "name": "buttonNo",
+   "value": "Όχι"
+  },
+  {
+   "name": "buttonOpenKdrive",
+   "value": "Άνοιγμα στο kDrive"
+  },
+  {
+   "name": "buttonOpenMyCalendar",
+   "value": "Άνοιγμα στο ημερολόγιό μου"
+  },
+  {
+   "name": "buttonRefuse",
+   "value": "Απόρριψη"
+  },
+  {
+   "name": "buttonReschedule",
+   "value": "Επαναπρογραμματισμός"
+  },
+  {
+   "name": "buttonRestoreEmails",
+   "value": "Επαναφορά e-mail"
+  },
+  {
+   "name": "buttonSee",
+   "value": "Προβολή"
+  },
+  {
+   "name": "buttonSelectAll",
+   "value": "Όλα"
+  },
+  {
+   "name": "buttonSendWithDifferentAddress",
+   "value": "Αποστολή με διαφορετική διεύθυνση"
+  },
+  {
+   "name": "buttonSetNow",
+   "value": "Ορισμός τώρα"
+  },
+  {
+   "name": "buttonShare",
+   "value": "Κοινοποίηση"
+  },
+  {
+   "name": "buttonShowOriginal",
+   "value": "Εμφάνιση αρχικού μηνύματος"
+  },
+  {
+   "name": "buttonStart",
+   "value": "Έναρξη"
+  },
+  {
+   "name": "buttonStrikeThrough",
+   "value": "Διακριτή διαγραφή"
+  },
+  {
+   "name": "buttonTextOptionsClose",
+   "value": "Κλείσιμο μορφοποίησης κειμένου"
+  },
+  {
+   "name": "buttonTextOptionsOpen",
+   "value": "Άνοιγμα μορφοποίησης κειμένου"
+  },
+  {
+   "name": "buttonTranslate",
+   "value": "Μεταφράστε"
+  },
+  {
+   "name": "buttonTry",
+   "value": "Δοκιμή"
+  },
+  {
+   "name": "buttonUnderline",
+   "value": "Υπογράμμιση"
+  },
+  {
+   "name": "buttonUnlock",
+   "value": "Ξεκλείδωμα"
+  },
+  {
+   "name": "buttonUnorderedList",
+   "value": "Μη ταξινομημένη λίστα"
+  },
+  {
+   "name": "buttonUnselectAll",
+   "value": "Κανένα"
+  },
+  {
+   "name": "buttonUpdate",
+   "value": "Ενημέρωση"
+  },
+  {
+   "name": "buttonUpgrade",
+   "value": "Αναβάθμιση"
+  },
+  {
+   "name": "buttonValid",
+   "value": "Επικύρωση"
+  },
+  {
+   "name": "buttonYes",
+   "value": "Ναι"
+  },
+  {
+   "name": "calendarAllDayLong",
+   "value": "Όλη την ημέρα"
+  },
+  {
+   "name": "calendarNotInvited",
+   "value": "Δεν είστε προσκεκλημένος"
+  },
+  {
+   "name": "calendarOrganizerName",
+   "value": "%s (Διοργανωτής)"
+  },
+  {
+   "name": "ccTitle",
+   "value": "Κοινοποίηση:"
+  },
+  {
+   "name": "cc_addUrl",
+   "value": "Προσθήκη διεύθυνσης URL"
+  },
+  {
+   "name": "cc_alertDescription",
+   "value": "Παρακαλώ συμπληρώστε όλα τα υποχρεωτικά πεδία (όνομα, επώνυμο, διεύθυνση ηλεκτρονικού ταχυδρομείου, αριθμός τηλεφώνου)."
+  },
+  {
+   "name": "cc_alertTitle",
+   "value": "Υποχρεωτικά πεδία"
+  },
+  {
+   "name": "cc_buttonCreate",
+   "value": "Δημιουργία"
+  },
+  {
+   "name": "cc_buttonMore",
+   "value": "Περισσότερα"
+  },
+  {
+   "name": "cc_company",
+   "value": "Εταιρεία"
+  },
+  {
+   "name": "cc_contactCardOnBoardingDescription",
+   "value": "Ο κωδικός QR σας μπορεί να σαρωθεί με μια απλή κίνηση. Οι επαφές σας μπορούν να σας προσθέσουν σε χρόνο μηδέν, είτε υπάρχει σύνδεση στο διαδίκτυο είτε όχι."
+  },
+  {
+   "name": "cc_contactCardOnBoardingFirstItem",
+   "value": "Όλες οι πληροφορίες σας σε έναν κωδικό QR"
+  },
+  {
+   "name": "cc_contactCardOnBoardingSecondItem",
+   "value": "Δεν απαιτείται λογαριασμός από την πλευρά του παραλήπτη"
+  },
+  {
+   "name": "cc_contactCardOnBoardingStart",
+   "value": "Ξεκινήστε"
+  },
+  {
+   "name": "cc_contactCardOnBoardingThirdItem",
+   "value": "Πάντα προσβάσιμο, ακόμη και εκτός σύνδεσης"
+  },
+  {
+   "name": "cc_contactCardOnBoardingTitle",
+   "value": "Δημιουργήστε την επαγγελματική σας κάρτα"
+  },
+  {
+   "name": "cc_contactCardTitle",
+   "value": "Κάρτα επαφών"
+  },
+  {
+   "name": "cc_continueButton",
+   "value": "Συνέχεια"
+  },
+  {
+   "name": "cc_deleteAlertDescription",
+   "value": "Είστε σίγουροι ότι θέλετε να διαγράψετε την κάρτα επαφής που σχετίζεται με αυτόν τον λογαριασμό;"
+  },
+  {
+   "name": "cc_deleteAlertTitle",
+   "value": "Διαγραφή της κάρτας επαφής"
+  },
+  {
+   "name": "cc_deleteButton",
+   "value": "Διαγραφή"
+  },
+  {
+   "name": "cc_email",
+   "value": "Ηλεκτρονικό ταχυδρομείο"
+  },
+  {
+   "name": "cc_facebook",
+   "value": "Facebook"
+  },
+  {
+   "name": "cc_firstName",
+   "value": "Όνομα"
+  },
+  {
+   "name": "cc_generalInformation",
+   "value": "Γενικές πληροφορίες"
+  },
+  {
+   "name": "cc_instagram",
+   "value": "Instagram"
+  },
+  {
+   "name": "cc_lastName",
+   "value": "Επώνυμο"
+  },
+  {
+   "name": "cc_linkedIn",
+   "value": "LinkedIn"
+  },
+  {
+   "name": "cc_linksAndSocialNetwork",
+   "value": "Σύνδεσμοι και κοινωνικά δίκτυα"
+  },
+  {
+   "name": "cc_menuEdit",
+   "value": "Επεξεργασία"
+  },
+  {
+   "name": "cc_otherUrl",
+   "value": "Άλλη διεύθυνση URL"
+  },
+  {
+   "name": "cc_phone",
+   "value": "Τηλέφωνο"
+  },
+  {
+   "name": "cc_qrCodeGenerationError",
+   "value": "Δεν είναι δυνατή η δημιουργία του κωδικού QR"
+  },
+  {
+   "name": "cc_sharedButton",
+   "value": "Κοινοποίηση"
+  },
+  {
+   "name": "cc_webSite",
+   "value": "Ιστοσελίδα"
+  },
+  {
+   "name": "cc_x",
+   "value": "X"
+  },
+  {
+   "name": "comingSoon",
+   "value": "Έρχεται σύντομα…"
+  },
+  {
+   "name": "commercialFolder",
+   "value": "Προσφορές"
+  },
+  {
+   "name": "composeMailboxCurrentTitle",
+   "value": "Αποστολή μηνύματος με τη διεύθυνση:"
+  },
+  {
+   "name": "composeMailboxSelectionTitle",
+   "value": "Επιλέξτε διεύθυνση αποστολής:"
+  },
+  {
+   "name": "confirmLogoutDescription",
+   "value": "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε από %s;"
+  },
+  {
+   "name": "confirmLogoutTitle",
+   "value": "Αποσύνδεση"
+  },
+  {
+   "name": "confirmationToBlockAnExpeditorText",
+   "value": "Όλα τα μελλοντικά μηνύματα από %s θα μετακινηθούν στον φάκελο Ανεπιθύμητη αλληλογραφία."
+  },
+  {
+   "name": "confirmationToBlockMultipleExpeditorsText",
+   "value": "Όλα τα μελλοντικά μηνύματα από αυτούς τους αποστολείς θα μετακινηθούν στον φάκελο Ανεπιθύμητα."
+  },
+  {
+   "name": "contactActionAddToContacts",
+   "value": "Προσθήκη στις επαφές"
+  },
+  {
+   "name": "contactActionCopyEmailAddress",
+   "value": "Αντιγραφή διεύθυνσης e-mail"
+  },
+  {
+   "name": "contactActionWriteEmail",
+   "value": "Συγγραφή e-mail"
+  },
+  {
+   "name": "contactMe",
+   "value": "Εγώ"
+  },
+  {
+   "name": "contactsSearch",
+   "value": "Επαφές"
+  },
+  {
+   "name": "contentDescriptionButtonBack",
+   "value": "Πίσω"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteDraft",
+   "value": "Διαγραφή προχείρου"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteHistory",
+   "value": "Διαγραφή καταχώρησης ιστορικού"
+  },
+  {
+   "name": "contentDescriptionButtonExpandAccountSelection",
+   "value": "Ανάπτυξη επιλογής λογαριασμού"
+  },
+  {
+   "name": "contentDescriptionButtonExpandCustomFolders",
+   "value": "Ανάπτυξη προσαρμοσμένων φακέλων"
+  },
+  {
+   "name": "contentDescriptionButtonExpandFolder",
+   "value": "Ανάπτυξη φακέλου %s"
+  },
+  {
+   "name": "contentDescriptionButtonExpandHeader",
+   "value": "Ανάπτυξη κεφαλίδας"
+  },
+  {
+   "name": "contentDescriptionButtonExpandRecipients",
+   "value": "Δείτε λεπτομέρειες"
+  },
+  {
+   "name": "contentDescriptionButtonFilterSearch",
+   "value": "Φιλτράρισμα αναζήτησης"
+  },
+  {
+   "name": "contentDescriptionButtonMenu",
+   "value": "Μενού"
+  },
+  {
+   "name": "contentDescriptionButtonNext",
+   "value": "Επόμενο"
+  },
+  {
+   "name": "contentDescriptionButtonSelectSignature",
+   "value": "Επιλογή διαφορετικής υπογραφής"
+  },
+  {
+   "name": "contentDescriptionButtonSettings",
+   "value": "Ρυθμίσεις"
+  },
+  {
+   "name": "contentDescriptionButtonShowPassword",
+   "value": "Εμφάνιση κωδικού πρόσβασης"
+  },
+  {
+   "name": "contentDescriptionButtonWarning",
+   "value": "Προειδοποίηση"
+  },
+  {
+   "name": "contentDescriptionContactAlreadyUsed",
+   "value": "Η επαφή χρησιμοποιείται ήδη ως παραλήπτης"
+  },
+  {
+   "name": "contentDescriptionIconAttachments",
+   "value": "Περιέχει συνημμένα"
+  },
+  {
+   "name": "contentDescriptionIconCalendar",
+   "value": "Περιέχει συμβάν Ημερολογίου"
+  },
+  {
+   "name": "contentDescriptionIconFavorite",
+   "value": "Είναι αγαπημένο"
+  },
+  {
+   "name": "contentDescriptionIconForward",
+   "value": "Προωθήθηκε"
+  },
+  {
+   "name": "contentDescriptionIconMention",
+   "value": "Έχετε αναφερθεί."
+  },
+  {
+   "name": "contentDescriptionIconNewMail",
+   "value": "Νέο"
+  },
+  {
+   "name": "contentDescriptionIconReply",
+   "value": "Απάντηση"
+  },
+  {
+   "name": "contentDescriptionIconStorage",
+   "value": "Κατάσταση αποθήκευσης"
+  },
+  {
+   "name": "contentDescriptionSelectedItem",
+   "value": "Επιλεγμένο"
+  },
+  {
+   "name": "contentDescriptionUnreadPastille",
+   "value": "Αυτός ο φάκελος περιέχει μη αναγνωσμένα μηνύματα"
+  },
+  {
+   "name": "contentDescriptionUserAvatar",
+   "value": "Άβαταρ χρήστη"
+  },
+  {
+   "name": "contentDescriptionWarningIcon",
+   "value": "Προειδοποίηση"
+  },
+  {
+   "name": "core_anErrorHasOccurred",
+   "value": "Παρουσιάστηκε σφάλμα"
+  },
+  {
+   "name": "core_buttonCancel",
+   "value": "Ακύρωση"
+  },
+  {
+   "name": "core_buttonClose",
+   "value": "Κλείσιμο"
+  },
+  {
+   "name": "core_buttonCreateAccount",
+   "value": "Δημιουργία λογαριασμού"
+  },
+  {
+   "name": "core_buttonLater",
+   "value": "Αργότερα"
+  },
+  {
+   "name": "core_buttonLogin",
+   "value": "Σύνδεση"
+  },
+  {
+   "name": "core_buttonMaybe",
+   "value": "Ίσως"
+  },
+  {
+   "name": "core_buttonNext",
+   "value": "Επόμενο"
+  },
+  {
+   "name": "core_buttonNo",
+   "value": "Όχι"
+  },
+  {
+   "name": "core_buttonRetry",
+   "value": "Επανάληψη"
+  },
+  {
+   "name": "core_buttonSave",
+   "value": "Αποθήκευση"
+  },
+  {
+   "name": "core_buttonUploadFromCamera",
+   "value": "Κάμερα"
+  },
+  {
+   "name": "core_buttonUploadFromFiles",
+   "value": "Περιήγηση αρχείων"
+  },
+  {
+   "name": "core_buttonUploadFromGallery",
+   "value": "Συλλογή φωτογραφιών και βίντεο"
+  },
+  {
+   "name": "core_buttonYes",
+   "value": "Ναι"
+  },
+  {
+   "name": "core_errorAppIntegrity",
+   "value": "Η συσκευή σας δεν αναγνωρίζεται ως ασφαλής"
+  },
+  {
+   "name": "core_errorDownload",
+   "value": "Σφάλμα λήψης"
+  },
+  {
+   "name": "core_errorDownloadInsufficientSpace",
+   "value": "Δεν είναι δυνατή η λήψη: Μη επαρκής χώρος"
+  },
+  {
+   "name": "core_errorLoginTitle",
+   "value": "Σφάλμα σύνδεσης"
+  },
+  {
+   "name": "core_joinTheBetaButton",
+   "value": "Συμμετοχή στο πρόγραμμα beta"
+  },
+  {
+   "name": "core_reviewAlertTitle",
+   "value": "Σας αρέσει το %s;"
+  },
+  {
+   "name": "core_themeDark",
+   "value": "Σκοτεινό"
+  },
+  {
+   "name": "core_themeLight",
+   "value": "Φωτεινό"
+  },
+  {
+   "name": "core_themeSystem",
+   "value": "Σύστημα"
+  },
+  {
+   "name": "core_themeTitle",
+   "value": "Θέμα"
+  },
+  {
+   "name": "core_youHaveBeenDisconnectedLabel",
+   "value": "Έχετε αποσυνδεθεί"
+  },
+  {
+   "name": "createFolderName",
+   "value": "Όνομα φακέλου"
+  },
+  {
+   "name": "datePickerTitle",
+   "value": "Επιλέξτε ημερομηνία και ώρα"
+  },
+  {
+   "name": "dateTitle",
+   "value": "Ημερομηνία:"
+  },
+  {
+   "name": "deleteAccountWarning",
+   "value": "Η διαγραφή του λογαριασμού σας θα είναι οριστική. Δεν θα μπορείτε να τον επανενεργοποιήσετε."
+  },
+  {
+   "name": "deleteFolderDialogDescription",
+   "value": "Το περιεχόμενο του φακέλου %s θα διαγραφεί οριστικά χωρίς να μεταφερθεί στον κάδο απορριμμάτων."
+  },
+  {
+   "name": "deleteFolderDialogTitle",
+   "value": "Διαγραφή φακέλου"
+  },
+  {
+   "name": "disabledFeatureFlagDescription",
+   "value": "Σύντομα θα μπορείτε να ξεκλειδώσετε τα όρια της διεύθυνσης email ik.me\n(όριο αποθήκευσης, προσαρμοσμένο πρόγραμμα αποστολής και άλλα…)"
+  },
+  {
+   "name": "disabledFeatureFlagTitle",
+   "value": "Χρειάζεστε περισσότερο χώρο αποθήκευσης και λειτουργίες;"
+  },
+  {
+   "name": "downloadAlertDescription",
+   "value": "Η λήψη μπορεί να διαρκέσει λίγο χρόνο."
+  },
+  {
+   "name": "draftFolder",
+   "value": "Πρόχειρα"
+  },
+  {
+   "name": "draftPrefix",
+   "value": "(Πρόχειρο)"
+  },
+  {
+   "name": "editSendDescription",
+   "value": "Αυτό το μήνυμα θα μετακινηθεί στα πρόχειρα ώστε να σταλεί όποτε θέλετε."
+  },
+  {
+   "name": "editSendTitle",
+   "value": "Επεξεργασία αποστολής"
+  },
+  {
+   "name": "emailWithoutSubjectDescription",
+   "value": "Πρόκειται να στείλετε μήνυμα χωρίς θέμα. Θέλετε να συνεχίσετε;"
+  },
+  {
+   "name": "emailWithoutSubjectTitle",
+   "value": "Κενό θέμα"
+  },
+  {
+   "name": "emojiPickerCategoryActivities",
+   "value": "Δραστηριότητες"
+  },
+  {
+   "name": "emojiPickerCategoryAnimalsAndNature",
+   "value": "Ζώα και φύση"
+  },
+  {
+   "name": "emojiPickerCategoryFlags",
+   "value": "Σημαίες"
+  },
+  {
+   "name": "emojiPickerCategoryFoodAndDrink",
+   "value": "Φαγητό και ποτά"
+  },
+  {
+   "name": "emojiPickerCategoryObjects",
+   "value": "Αντικείμενα"
+  },
+  {
+   "name": "emojiPickerCategoryPeopleAndBody",
+   "value": "Άνθρωποι και σώμα"
+  },
+  {
+   "name": "emojiPickerCategoryRecentlyUsed",
+   "value": "Πρόσφατα χρησιμοποιημένα"
+  },
+  {
+   "name": "emojiPickerCategorySmileysAndEmotion",
+   "value": "Smileys και συναισθήματα"
+  },
+  {
+   "name": "emojiPickerCategorySymbols",
+   "value": "Σύμβολα"
+  },
+  {
+   "name": "emojiPickerCategoryTravelAndPlaces",
+   "value": "Ταξίδια και μέρη"
+  },
+  {
+   "name": "emojiPickerResultsTitle",
+   "value": "Αποτελέσματα"
+  },
+  {
+   "name": "emptyStateFolderDescription",
+   "value": "Δεν υπάρχει τίποτα εδώ."
+  },
+  {
+   "name": "emptyStateFolderTitle",
+   "value": "Αυτός ο φάκελος είναι άδειος"
+  },
+  {
+   "name": "emptyStateHistoryDescription",
+   "value": "Αναζητήστε με επαφή ή λέξεις-κλειδιά"
+  },
+  {
+   "name": "emptyStateInboxDescription",
+   "value": "Συντάξτε νέο email πατώντας «Νέο μήνυμα» κάτω δεξιά."
+  },
+  {
+   "name": "emptyStateInboxTitle",
+   "value": "Δεν έχετε email"
+  },
+  {
+   "name": "emptyStateNetworkDescription",
+   "value": "Ελέγξτε τη σύνδεσή σας ή συνδεθείτε στο διαδίκτυο για να δείτε τα email σας."
+  },
+  {
+   "name": "emptyStateNetworkTitle",
+   "value": "Δεν είστε συνδεδεμένοι στο διαδίκτυο"
+  },
+  {
+   "name": "emptyStateSearchDescription",
+   "value": "Δεν βρέθηκαν email που να ταιριάζουν με την αναζήτησή σας."
+  },
+  {
+   "name": "emptyStateSearchTitle",
+   "value": "Κανένα αποτέλεσμα"
+  },
+  {
+   "name": "emptyStateTrashDescription",
+   "value": "Μετακινήστε τα μηνύματα στον κάδο απορριμμάτων. Θα διαγραφούν οριστικά μετά από 30 ημέρες."
+  },
+  {
+   "name": "emptyStateTrashTitle",
+   "value": "Ο κάδος απορριμμάτων είναι άδειος"
+  },
+  {
+   "name": "enableFilterButton",
+   "value": "Ενεργοποίηση φίλτρου"
+  },
+  {
+   "name": "encryptedButtonSeeConcernedRecipients",
+   "value": "Δείτε τους σχετικούς παραλήπτες"
+  },
+  {
+   "name": "encryptedMessageAddPasswordButton",
+   "value": "Προστασία με κωδικό πρόσβασης"
+  },
+  {
+   "name": "encryptedMessageAddPasswordInformation",
+   "value": "Απαιτείται κωδικός μόνο για παραλήπτες εκτός Infomaniak. Για αυτούς, το μήνυμα θα λήξει 30 ημέρες μετά την αποστολή."
+  },
+  {
+   "name": "encryptedMessageDisableEncryptionButton",
+   "value": "Απενεργοποίηση κρυπτογράφησης"
+  },
+  {
+   "name": "encryptedMessageHeader",
+   "value": "Αυτό το μήνυμα είναι κρυπτογραφημένο."
+  },
+  {
+   "name": "encryptedMessageHeaderPasswordExpiryDate",
+   "value": "Αυτό το μήνυμα έχει κρυπτογραφηθεί και θα λήξει στις %s μόνο για παραλήπτες που δεν υποστηρίζουν αυτόματη κρυπτογράφηση."
+  },
+  {
+   "name": "encryptedMessagePasswordConcernedUserTitle",
+   "value": "Σχετικοί παραλήπτες"
+  },
+  {
+   "name": "encryptedMessagePasswordLabel",
+   "value": "Μοιραστείτε αυτόν τον κωδικό μέσω ιδιωτικού μηνύματος. Δεν θα μπορείτε να τον αντιγράψετε μετά την αποστολή."
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionActivated",
+   "value": "Η κρυπτογράφηση ενεργοποιήθηκε"
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionDisabled",
+   "value": "Η κρυπτογράφηση απενεργοποιήθηκε"
+  },
+  {
+   "name": "encryptedMessageSnackbarProtectAction",
+   "value": "Προστασία"
+  },
+  {
+   "name": "encryptedMessageSnackbarScheduledUnavailable",
+   "value": "Τα προγραμματισμένα email δεν είναι διαθέσιμα για κρυπτογραφημένα μηνύματα"
+  },
+  {
+   "name": "encryptedMessageUpdatePasswordButton",
+   "value": "Αλλαγή κωδικού"
+  },
+  {
+   "name": "encryptedPasswordProtectionTitle",
+   "value": "Προστασία με κωδικό πρόσβασης"
+  },
+  {
+   "name": "encryptedProtectionAdDescription",
+   "value": "Προστατέψτε το μήνυμά σας από μη εξουσιοδοτημένη πρόσβαση με την κρυπτογράφηση Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdDescription1",
+   "value": "Το θέμα του μηνύματος παραμένει ορατό, αλλά το περιεχόμενο είναι πλήρως ασφαλές."
+  },
+  {
+   "name": "encryptedProtectionAdDescription2",
+   "value": "Θα απαιτείται κωδικός για παραλήπτες εκτός Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdTitle",
+   "value": "Κρυπτογραφήστε τα εμπιστευτικά μηνύματά σας"
+  },
+  {
+   "name": "encryptedRecipientRequiringPasswordTitle",
+   "value": "Παραλήπτες με κωδικό (%d)"
+  },
+  {
+   "name": "encryptedStatePanelEnable",
+   "value": "Το μήνυμά σας είναι προστατευμένο."
+  },
+  {
+   "name": "encryptedStatePanelIncomplete",
+   "value": "Απαιτείται κωδικός για την ολοκλήρωση της αποστολής."
+  },
+  {
+   "name": "encryptedStatePanelStatePartialLabel",
+   "value": "Μερικό"
+  },
+  {
+   "name": "encryptedStatePanelTitle",
+   "value": "Κρυπτογράφηση"
+  },
+  {
+   "name": "enterPasswordTitle",
+   "value": "Εισαγωγή κωδικού πρόσβασης"
+  },
+  {
+   "name": "errorAlreadyLinkedMailbox",
+   "value": "Αυτή η διεύθυνση email είναι ήδη συνδεδεμένη με τον λογαριασμό σας"
+  },
+  {
+   "name": "errorAtLeastOneRecipient",
+   "value": "Απαιτείται τουλάχιστον ένας παραλήπτης"
+  },
+  {
+   "name": "errorAttachmentNotFound",
+   "value": "Το συνημμένο δεν βρέθηκε"
+  },
+  {
+   "name": "errorCalendarChoiceCouldNotBeSent",
+   "value": "Παρουσιάστηκε σφάλμα κατά την αποστολή της απάντησής σας"
+  },
+  {
+   "name": "errorCancelAttachmentsUploadInProgress",
+   "value": "Ορισμένα συνημμένα εξακολουθούν να μεταφορτώνονται. Αν κλείσετε την προβολή, τα συνημμένα θα χαθούν."
+  },
+  {
+   "name": "errorDraftNotFound",
+   "value": "Το πρόχειρο δεν βρέθηκε"
+  },
+  {
+   "name": "errorEditScheduledMessage",
+   "value": "Δεν είναι δυνατή η επεξεργασία προγραμματισμένου ή ήδη σταλμένου μηνύματος"
+  },
+  {
+   "name": "errorEmojiReactionAlreadyUsed",
+   "value": "Έχετε ήδη χρησιμοποιήσει αυτήν την αντίδραση"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedDraft",
+   "value": "Δεν μπορείτε να αντιδράσετε σε πρόχειρο"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedScheduledDraft",
+   "value": "Δεν μπορείτε να αντιδράσετε σε προγραμματισμένο email"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedSpam",
+   "value": "Δεν μπορείτε να αντιδράσετε σε email που έχει επισημανθεί ως ανεπιθύμητο"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedTrash",
+   "value": "Δεν μπορείτε να αντιδράσετε σε email στον κάδο απορριμμάτων"
+  },
+  {
+   "name": "errorEmojiReactionMaxReactionReached",
+   "value": "Έχετε φτάσει τον μέγιστο αριθμό αντιδράσεων για αυτό το email"
+  },
+  {
+   "name": "errorEmojiReactionMaxRecipient",
+   "value": "Δεν μπορείτε να αντιδράσετε σε email με περισσότερους από 20 παραλήπτες"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyEncrypted",
+   "value": "Δεν μπορείτε να αντιδράσετε σε κρυπτογραφημένο email"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotAllowed",
+   "value": "Δεν μπορείτε να αντιδράσετε σε αυτόν τον τύπο email"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotValid",
+   "value": "Δεν μπορείτε να αντιδράσετε σε αυτό το email"
+  },
+  {
+   "name": "errorEmojiReactionRecipientNotAllowed",
+   "value": "Μόνο οι παραλήπτες και οι αποστολείς μπορούν να αντιδράσουν σε αυτό το email"
+  },
+  {
+   "name": "errorEventCouldNotBeOpenedInMyCalendar",
+   "value": "Παρουσιάστηκε σφάλμα κατά το άνοιγμα του συμβάντος στο Infomaniak Calendar"
+  },
+  {
+   "name": "errorFolderDoesNotExist",
+   "value": "Ο φάκελος δεν υπάρχει"
+  },
+  {
+   "name": "errorFolderNotFound",
+   "value": "Ο φάκελος δεν βρέθηκε"
+  },
+  {
+   "name": "errorInvalidAttachment",
+   "value": "Μη έγκυρο συνημμένο"
+  },
+  {
+   "name": "errorInvalidCredentials",
+   "value": "Μη έγκυρο email ή κωδικός πρόσβασης"
+  },
+  {
+   "name": "errorInvalidEmailAddress",
+   "value": "Μη έγκυρη διεύθυνση email"
+  },
+  {
+   "name": "errorLoadingMessage",
+   "value": "Δεν ήταν δυνατή η λήψη αυτού του μηνύματος από τον διακομιστή."
+  },
+  {
+   "name": "errorLoginDescription",
+   "value": "Η σύνδεση απέτυχε."
+  },
+  {
+   "name": "errorMailboxLocked",
+   "value": "Αυτό το γραμματοκιβώτιο είναι κλειδωμένο"
+  },
+  {
+   "name": "errorMailboxUnavailable",
+   "value": "Αυτή η διεύθυνση email δεν είναι διαθέσιμη"
+  },
+  {
+   "name": "errorMaxNumberOfScheduledSnoozeReached",
+   "value": "Έχετε φτάσει τον μέγιστο αριθμό προγραμματισμένων υπενθυμίσεων"
+  },
+  {
+   "name": "errorMessageCannotBeSnoozed",
+   "value": "Αυτό το μήνυμα δεν μπορεί να τεθεί σε αναμονή"
+  },
+  {
+   "name": "errorMessageNotFound",
+   "value": "Το μήνυμα δεν βρέθηκε"
+  },
+  {
+   "name": "errorMessageNotSnoozed",
+   "value": "Αυτό το μήνυμα δεν βρίσκεται σε αναμονή"
+  },
+  {
+   "name": "errorMessageSnoozeAlreadyScheduled",
+   "value": "Υπάρχει ήδη προγραμματισμένη αναμονή για αυτό το μήνυμα"
+  },
+  {
+   "name": "errorMoveDestinationNotFound",
+   "value": "Ο φάκελος προορισμού δεν υπάρχει"
+  },
+  {
+   "name": "errorNewFolderAlreadyExists",
+   "value": "Ο φάκελος υπάρχει ήδη"
+  },
+  {
+   "name": "errorNewFolderInvalidCharacter",
+   "value": "Το όνομα φακέλου περιέχει μη έγκυρους χαρακτήρες"
+  },
+  {
+   "name": "errorNewFolderNameTooLong",
+   "value": "Το όνομα φακέλου δεν πρέπει να υπερβαίνει τους 255 χαρακτήρες"
+  },
+  {
+   "name": "errorRefusedRecipients",
+   "value": "Ο διακομιστής απορρίπτει όλους τους παραλήπτες"
+  },
+  {
+   "name": "errorRefusedSender",
+   "value": "Ο διακομιστής απορρίπτει τον αποστολέα"
+  },
+  {
+   "name": "errorScheduleDelayTooShort",
+   "value": "Δεν μπορείτε να προγραμματίσετε email σε λιγότερο από %d λεπτά"
+  },
+  {
+   "name": "errorScheduledSnoozeDelayTooShort",
+   "value": "Ο ελάχιστος χρόνος αναμονής για email είναι %d λεπτά"
+  },
+  {
+   "name": "errorSendLimitExceeded",
+   "value": "Έχει επιτευχθεί το όριο αποστολής"
+  },
+  {
+   "name": "errorTooManyRecipients",
+   "value": "Πάρα πολλοί παραλήπτες"
+  },
+  {
+   "name": "errorUnableToCreateFolder",
+   "value": "Δεν ήταν δυνατή η δημιουργία του φακέλου"
+  },
+  {
+   "name": "errorUnableToFlushFolder",
+   "value": "Δεν είναι δυνατή η εκκαθάριση του φακέλου"
+  },
+  {
+   "name": "errorUnknown",
+   "value": "Άγνωστο σφάλμα"
+  },
+  {
+   "name": "euriaTranslateMessage",
+   "value": "Η Euria μεταφράζει το μήνυμά σας…"
+  },
+  {
+   "name": "expandMessage",
+   "value": "Εμφάνιση μηνύματος"
+  },
+  {
+   "name": "expeditorAuthenticationDescription",
+   "value": "Η προέλευση του αποστολέα έχει επαληθευτεί."
+  },
+  {
+   "name": "externalDialogConfirmButton",
+   "value": "Το κατάλαβα"
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor",
+   "value": "Ο αποστολέας %s δεν ανήκει στον οργανισμό σας ή στις επαφές σας. Προσέξτε αν μοιράζεστε ευαίσθητες πληροφορίες."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural",
+   "value": "Κάποιοι αποστολείς δεν ανήκουν στον οργανισμό σας ή στις επαφές σας. Προσέξτε αν μοιράζεστε ευαίσθητες πληροφορίες."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient",
+   "value": "Ο παραλήπτης %s δεν ανήκει στον οργανισμό σας ούτε στις επαφές σας. Να είστε προσεκτικοί αν μοιράζεστε ευαίσθητες πληροφορίες."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural",
+   "value": "Κάποιοι παραλήπτες δεν ανήκουν στον οργανισμό σας ούτε στις επαφές σας. Να είστε προσεκτικοί αν μοιράζεστε ευαίσθητες πληροφορίες."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogTitleExpeditor",
+   "value": "Εξωτερικός αποστολέας"
+  },
+  {
+   "name": "externalDialogTitleRecipient",
+   "value": "Εξωτερικός παραλήπτης"
+  },
+  {
+   "name": "externalTag",
+   "value": "Εξωτερικό"
+  },
+  {
+   "name": "failToOpenDraft",
+   "value": "Αποτυχία ανοίγματος πρόχειρου"
+  },
+  {
+   "name": "faqUrl",
+   "value": "https://www.infomaniak.com/en/support/faq/admin2/email-service"
+  },
+  {
+   "name": "favoritesFolder",
+   "value": "Αγαπημένα"
+  },
+  {
+   "name": "filterFocusAllowedMailboxesTitle",
+   "value": "Επιτρεπόμενα γραμματοκιβώτια"
+  },
+  {
+   "name": "filterFocusDescription",
+   "value": "Επιτρέψτε ειδοποιήσεις για τα επιλεγμένα γραμματοκιβώτια."
+  },
+  {
+   "name": "filterFocusTitle",
+   "value": "Φιλτράρισμα γραμματοκιβωτίων"
+  },
+  {
+   "name": "fromTitle",
+   "value": "Από:"
+  },
+  {
+   "name": "genericMessageTranslated",
+   "value": "Μήνυμα μεταφρασμένο"
+  },
+  {
+   "name": "groupContactsTitle",
+   "value": "Ομάδα: %s"
+  },
+  {
+   "name": "helpChatbot",
+   "value": "Chatbot"
+  },
+  {
+   "name": "helpFAQ",
+   "value": "FAQ"
+  },
+  {
+   "name": "helpSubtitle",
+   "value": "Για να σας βοηθήσουμε"
+  },
+  {
+   "name": "ial_buttonCreateAccount",
+   "value": "Δημιουργία λογαριασμού"
+  },
+  {
+   "name": "ial_buttonLogin",
+   "value": "Σύνδεση"
+  },
+  {
+   "name": "ial_buttonStart",
+   "value": "Έναρξη"
+  },
+  {
+   "name": "ial_buttonUseOtherAccount",
+   "value": "Χρήση άλλου λογαριασμού"
+  },
+  {
+   "name": "ial_crossAppLoginAccountsLoaderTitle",
+   "value": "Ανάκτηση λογαριασμών σας…"
+  },
+  {
+   "name": "ial_selectAccountPanelTitle",
+   "value": "Επιλέξτε έναν ή πολλούς λογαριασμούς"
+  },
+  {
+   "name": "ial_selectSingleAccountPanelTitle",
+   "value": "Επιλέξτε έναν λογαριασμό"
+  },
+  {
+   "name": "inboxFolder",
+   "value": "Εισερχόμενα"
+  },
+  {
+   "name": "kSuiteProQuotasAlertDescription",
+   "value": "Ο χώρος αποθήκευσης του Mail σας είναι σχεδόν πλήρης. Αναβαθμίστε σε απεριόριστο χώρο και ξεκλειδώστε νέες δυνατότητες."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullDescription",
+   "value": "Ο χώρος αποθήκευσης του Mail σας είναι πλήρης. Αναβαθμίστε σε απεριόριστο χώρο και ξεκλειδώστε νέες δυνατότητες."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullTitle",
+   "value": "Ο χώρος αποθήκευσης του Mail σας είναι πλήρης"
+  },
+  {
+   "name": "ks_kSuiteBusinessKChatLabel",
+   "value": "kChat: κοινά κανάλια, απεριόριστη ενσωμάτωση με άλλες εφαρμογές"
+  },
+  {
+   "name": "ks_kSuiteBusinessKDriveLabel",
+   "value": "kDrive: αναζήτηση περιεχομένου, εκτεταμένο ιστορικό εκδόσεων"
+  },
+  {
+   "name": "ks_kSuiteBusinessMicrosoftLabel",
+   "value": "Ενσωμάτωση Microsoft Office Online"
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferDescription",
+   "value": "Βελτιστοποιήστε τις επικοινωνίες σας και δομήστε τη συνεργασία σε ολόκληρο τον οργανισμό σας."
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferTitle",
+   "value": "Αποκτήστε αντίκτυπο και έλεγχο με την προσφορά για επαγγελματίες"
+  },
+  {
+   "name": "ks_kSuiteBusinessSecurityLabel",
+   "value": "Ασφάλεια: σύνδεση SSO, αντίγραφο ασφαλείας PC κ.λπ."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseFunctionalityLabel",
+   "value": "Προηγμένες λειτουργίες: Premium Υποστήριξη, Εταιρική Εικόνα Μάρκας κ.λπ."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKChatLabel",
+   "value": "kChat: 200 εξωτερικοί χρήστες, έως και 1000 δημόσια/ιδιωτικά κανάλια"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKDriveLabel",
+   "value": "kDrive: διατήρηση εκδόσεων αρχείων για 365 ημέρες"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferDescription",
+   "value": "Ένα ασφαλές περιβάλλον συνεργασίας ακόμα και για τις πιο απαιτητικές ομάδες."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferTitle",
+   "value": "Ασφαλίστε, κεντροποιήστε, ελέγξτε με την προσφορά Enterprise"
+  },
+  {
+   "name": "ks_kSuiteGetProDescription",
+   "value": "Δημιουργήστε και συνεργαστείτε χωρίς όρια"
+  },
+  {
+   "name": "ks_kSuiteGetProTitle",
+   "value": "Αποκτήστε το kSuite"
+  },
+  {
+   "name": "ks_kSuiteMoreLabel",
+   "value": "Και πολλά, πολλά περισσότερα!"
+  },
+  {
+   "name": "ks_kSuiteStandardEuriaLabel",
+   "value": "Euria: μεταγραφή βίντεο, δημιουργία εικόνας κ.λπ."
+  },
+  {
+   "name": "ks_kSuiteStandardKChatLabel",
+   "value": "kChat: απεριόριστο ιστορικό μηνυμάτων, περισσότερα κανάλια κ.λπ."
+  },
+  {
+   "name": "ks_kSuiteStandardMailLabel",
+   "value": "Mail: απεριόριστος αποθηκευτικός χώρος αλληλογραφίας, προγραμματισμένες αποστολές κ.λπ."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferDescription",
+   "value": "Δώστε στην ομάδα σας τα απαραίτητα εργαλεία για αποτελεσματική καθημερινή συνεργασία."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferTitle",
+   "value": "Ανεβάστε επίπεδο με την τυπική προσφορά"
+  },
+  {
+   "name": "ks_kSuiteStorageLabel",
+   "value": "%s υπηρεσία αποθήκευσης cloud ανά χρήστη στο kDrive και kChat"
+  },
+  {
+   "name": "ks_kSuiteUpgradeButton",
+   "value": "ΕΞΕΛΙΧΘΕΙΤΕ"
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetails",
+   "value": "Για να αναβαθμίσετε την προσφορά σας, χρησιμοποιήστε τη διαδικτυακή διεπαφή."
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetailsContactAdmin",
+   "value": "Επικοινωνήστε με τον διαχειριστή σας για να αναβαθμίσετε την προσφορά σας."
+  },
+  {
+   "name": "lastEventOccurrence",
+   "value": "Επαναλαμβανόμενο συμβάν, τελευταία εμφάνιση στις"
+  },
+  {
+   "name": "lastSelectedSchedule",
+   "value": "Τελευταίο επιλεγμένο πρόγραμμα"
+  },
+  {
+   "name": "laterThisMorning",
+   "value": "Αργότερα σήμερα το πρωί"
+  },
+  {
+   "name": "loadingText",
+   "value": "Φόρτωση…"
+  },
+  {
+   "name": "lockAppTitle",
+   "value": "Η εφαρμογή είναι κλειδωμένη"
+  },
+  {
+   "name": "lockedMailboxBottomSheetDescription",
+   "value": "Η πρόσβαση στο γραμματοκιβώτιό σας είναι αυτή τη στιγμή μπλοκαρισμένη.\nΓια περισσότερες πληροφορίες, παρακαλούμε διαβάστε τις Συχνές Ερωτήσεις."
+  },
+  {
+   "name": "lockedMailboxBottomSheetTitle",
+   "value": "Το γραμματοκιβώτιο %s είναι μπλοκαρισμένο"
+  },
+  {
+   "name": "lockedMailboxViewDescription",
+   "value": "Για περισσότερες πληροφορίες:"
+  },
+  {
+   "name": "lockedMailboxViewTitle",
+   "value": "Ορισμένα από τα γραμματοκιβώτιά σας είναι μπλοκαρισμένα"
+  },
+  {
+   "name": "macUsageDisclaimerTitle",
+   "value": "Αυτή η εφαρμογή λειτουργεί σε macOS, αλλά είναι βελτιστοποιημένη για χρήση σε κινητό και tablet."
+  },
+  {
+   "name": "mailPremiumUpgradeDescription",
+   "value": "Αποκτήστε περισσότερο χώρο και νέες δυνατότητες με τη διεύθυνση email σας."
+  },
+  {
+   "name": "mailPremiumUpgradeDetails",
+   "value": "Για να επωφεληθείτε από το Premium, τροποποιήστε την προσφορά σας μέσω της web διεπαφής σας."
+  },
+  {
+   "name": "mailPremiumUpgradeTitle",
+   "value": "Ανεβάστε επίπεδο με το πρόγραμμα Premium"
+  },
+  {
+   "name": "manageSignatures",
+   "value": "Διαχείριση υπογραφών"
+  },
+  {
+   "name": "menuDrawerAdvancedActions",
+   "value": "Προηγμένες ενέργειες"
+  },
+  {
+   "name": "menuDrawerMailboxStorage",
+   "value": "%1$s / %2$s χρησιμοποιημένα"
+  },
+  {
+   "name": "messageComesFromDiscussionList",
+   "value": "Αυτό το μήνυμα προέρχεται από λίστα συζήτησης."
+  },
+  {
+   "name": "messageDetailsDateAt",
+   "value": "%1$s στις %2$s"
+  },
+  {
+   "name": "messageDetailsYesterday",
+   "value": "Χθες"
+  },
+  {
+   "name": "messageForwardHeader",
+   "value": "Προωθημένο μήνυμα"
+  },
+  {
+   "name": "messageHideQuotedText",
+   "value": "Απόκρυψη συνομιλίας"
+  },
+  {
+   "name": "messageIsDraftOption",
+   "value": "Πρόχειρο"
+  },
+  {
+   "name": "messageIsSending",
+   "value": "Αποστολή…"
+  },
+  {
+   "name": "messageIsSpamBecauseSenderIsBlocked",
+   "value": "Αυτό το μήνυμα εμφανίζεται στον φάκελο ανεπιθύμητης αλληλογραφίας επειδή ο %s βρίσκεται στη λίστα αποκλεισμένων αποστολέων."
+  },
+  {
+   "name": "messageIsSpamShouldActivateFilter",
+   "value": "Αυτό το μήνυμα θεωρείται ανεπιθύμητο. Για ασφάλεια, σας συνιστούμε να ενεργοποιήσετε το φίλτρο ανεπιθύμητης αλληλογραφίας σας."
+  },
+  {
+   "name": "messageIsSpamShouldMoveToSpam",
+   "value": "Αυτό το μήνυμα θεωρείται ανεπιθύμητο. Σας συνιστούμε να το μετακινήσετε στο φάκελο \"Spam\"."
+  },
+  {
+   "name": "messageMenuTitle",
+   "value": "Μήνυμα"
+  },
+  {
+   "name": "messageReplyHeader",
+   "value": "Στις %1$s, ο/η %2$s έγραψε:"
+  },
+  {
+   "name": "messageShowQuotedText",
+   "value": "Εμφάνιση συνομιλίας"
+  },
+  {
+   "name": "messageSummary",
+   "value": "Σύνοψη του μηνύματος"
+  },
+  {
+   "name": "messageSummaryErrorRetry",
+   "value": "Η Euria δεν μπόρεσε να συνοψίσει αυτό το μήνυμα. Παρακαλώ δοκιμάστε ξανά."
+  },
+  {
+   "name": "messageSummaryLoading",
+   "value": "Σύνοψη του μηνύματος…"
+  },
+  {
+   "name": "messageTranslateErrorRetry",
+   "value": "Η Euria δεν μπόρεσε να μεταφράσει αυτό το μήνυμα. Παρακαλώ δοκιμάστε ξανά."
+  },
+  {
+   "name": "messageTranslatedTitle",
+   "value": "Μεταφράστηκε σε %s"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionButton",
+   "value": "Διαχείριση συνδρομής"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionLabel",
+   "value": "Για να ακυρώσετε ή να αλλάξετε τη συχνότητα της συνδρομής σας, μεταβείτε στις ρυθμίσεις του Apple Store."
+  },
+  {
+   "name": "mks_myKSuiteDashboardDataUnlimited",
+   "value": "Απεριόριστο"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeMailLabel",
+   "value": "Μια δωρεάν διεύθυνση email για πάντα"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialButton",
+   "value": "Έναρξη της δοκιμής σας"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialDescription",
+   "value": "Αποκτήστε περισσότερες λειτουργίες και αποθηκευτικό χώρο με το my kSuite+"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialTitle",
+   "value": "30 ημέρες δωρεάν"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityCustomReminders",
+   "value": "Προσαρμογή μη διαθέσιμων ωρών για υπενθυμίσεις και προγραμματισμένες αποστολές"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityLimit",
+   "value": "Περιορισμένες ημερήσιες αποστολές"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityMailAndDrive",
+   "value": "Αποθηκευτικός χώρος για Mail και kDrive"
+  },
+  {
+   "name": "mks_myKSuiteDashboardLimitedFunctionalityLabel",
+   "value": "Περιορισμένες λειτουργίες"
+  },
+  {
+   "name": "mks_myKSuiteDashboardPaymentMethod",
+   "value": "Τρόπος πληρωμής"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTitle",
+   "value": "Η συνδρομή μου"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTrialPeriod",
+   "value": "Δοκιμαστική περίοδος"
+  },
+  {
+   "name": "mks_myKSuiteDashboardUntil",
+   "value": "Μέχρι %s"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionButton",
+   "value": "Διαχείριση προσφοράς"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionDescription",
+   "value": "Για να διαχειριστείτε ή να ακυρώσετε τη συνδρομή σας, συνδεθείτε στη διαδικτυακή διεπαφή του kSuite"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeBenefitsTitle",
+   "value": "ΤΑ ΟΦΕΛΗ ΣΑΣ"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDescription",
+   "value": "Περισσότερος χώρος, περισσότερες δυνατότητες και περισσότερη ευελιξία για να κάνετε αυτό που αγαπάτε."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDetails",
+   "value": "Για να επωφεληθείτε από το my kSuite+, τροποποιήστε την προσφορά σας από τη διαδικτυακή σας διεπαφή."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDriveLabel",
+   "value": "1 ή 6 TB για τις φωτογραφίες, τα έγγραφα και τα αρχεία σας"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDropboxLabel",
+   "value": "Dropboxes, επεξεργασία PDF…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeLabel",
+   "value": "Και πολλά περισσότερα!"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeRedirectLabel",
+   "value": "Ανακατευθύνσεις, εξατομικευμένες υπενθυμίσεις…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeTitle",
+   "value": "Δώστε περισσότερο χώρο στις ιδέες σας"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeUnlimitedMailLabel",
+   "value": "Απεριόριστος αποθηκευτικός χώρος email και αποστολές"
+  },
+  {
+   "name": "mondayAfternoon",
+   "value": "Δευτέρα απόγευμα"
+  },
+  {
+   "name": "mondayMorning",
+   "value": "Δευτέρα πρωί"
+  },
+  {
+   "name": "moreInfo",
+   "value": "Περισσότερες πληροφορίες"
+  },
+  {
+   "name": "moveInSpamButton",
+   "value": "Μετακίνηση στα Spam"
+  },
+  {
+   "name": "myKSuiteQuotasAlertDescription",
+   "value": "Μόλις φτάσετε αυτό το όριο, δεν θα μπορείτε πλέον να στέλνετε ή να λαμβάνετε μηνύματα. Απελευθερώστε χώρο ή αναβαθμίστε στο my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullDescription",
+   "value": "Απελευθερώστε χώρο ή αναβαθμίστε στο my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullTitle",
+   "value": "Αποστολή και λήψη μηνυμάτων μπλοκαρισμένη"
+  },
+  {
+   "name": "myKSuiteQuotasAlertTitle",
+   "value": "Το όριο αποθήκευσης πλησιάζει"
+  },
+  {
+   "name": "myKSuiteSpaceFullAlert",
+   "value": "Δεν υπάρχει αρκετός χώρος αποθήκευσης για να εκτελεστεί αυτή η ενέργεια."
+  },
+  {
+   "name": "myKSuiteSubscriptionTitle",
+   "value": "Η συνδρομή μου"
+  },
+  {
+   "name": "newAccountDescription",
+   "value": "Επικοινωνήστε και αποθηκεύστε τα έγγραφα και τις φωτογραφίες σας σε ένα οικοσύστημα χωρίς διαφημίσεις που σέβεται το απόρρητό σας"
+  },
+  {
+   "name": "newAccountStorageDrive",
+   "value": "15 GB αποθηκευτικού χώρου kDrive"
+  },
+  {
+   "name": "newAccountStorageMail",
+   "value": "20 GB δωρεάν αποθηκευτικού χώρου Mail"
+  },
+  {
+   "name": "newAccountTitle",
+   "value": "Δημιουργήστε τη δωρεάν διεύθυνση email σας για πάντα"
+  },
+  {
+   "name": "newFolderDialogHint",
+   "value": "Όνομα φακέλου"
+  },
+  {
+   "name": "newFolderDialogMovePositiveButton",
+   "value": "Δημιουργία και μετακίνηση"
+  },
+  {
+   "name": "newFolderDialogTitle",
+   "value": "Νέος φάκελος"
+  },
+  {
+   "name": "newMessagePlaceholderTitle",
+   "value": "Πληκτρολογήστε το μήνυμά σας"
+  },
+  {
+   "name": "nextEventOccurrence",
+   "value": "Επαναλαμβανόμενο συμβάν, επόμενη εμφάνιση στις"
+  },
+  {
+   "name": "nextMonday",
+   "value": "Επόμενη Δευτέρα"
+  },
+  {
+   "name": "noBodyDescription",
+   "value": "Αυτό το μήνυμα είναι κενό."
+  },
+  {
+   "name": "noConnection",
+   "value": "Χωρίς σύνδεση"
+  },
+  {
+   "name": "noConversationSelected",
+   "value": "Δεν έχει επιλεγεί συνομιλία στο %s"
+  },
+  {
+   "name": "noFolderTitle",
+   "value": "Δεν έχετε ακόμη κανέναν φάκελο…"
+  },
+  {
+   "name": "noMailboxDescription",
+   "value": "Δεν έχετε διεύθυνση email συνδεδεμένη με τον λογαριασμό σας Infomaniak."
+  },
+  {
+   "name": "noMailboxTitle",
+   "value": "Καμία διεύθυνση email συνδεδεμένη με αυτόν τον λογαριασμό"
+  },
+  {
+   "name": "noNetwork",
+   "value": "Καμία σύνδεση στο διαδίκτυο"
+  },
+  {
+   "name": "noSubjectTitle",
+   "value": "(χωρίς θέμα)"
+  },
+  {
+   "name": "noUpdatedAt",
+   "value": "Ποτέ δεν ενημερώθηκε"
+  },
+  {
+   "name": "notification2faApproval",
+   "value": "Επιβεβαίωση σύνδεσης"
+  },
+  {
+   "name": "notificationGeneralChannelName",
+   "value": "Γενικές ειδοποιήσεις"
+  },
+  {
+   "name": "notificationNewEmail",
+   "value": "Ίσως έχετε λάβει νέα μηνύματα"
+  },
+  {
+   "name": "notificationTitle2faApproval",
+   "value": "Infomaniak Mail"
+  },
+  {
+   "name": "notificationTitleArchive",
+   "value": "Αρχειοθετημένο"
+  },
+  {
+   "name": "notificationTitleCouldNotSaveDraft",
+   "value": "Το προσχέδιο δεν μπόρεσε να αποθηκευτεί"
+  },
+  {
+   "name": "notificationTitleCouldNotSendDraft",
+   "value": "Το email δεν μπόρεσε να σταλεί"
+  },
+  {
+   "name": "notificationTitleDelete",
+   "value": "Διαγράφηκε"
+  },
+  {
+   "name": "onBoardingContactsDescription",
+   "value": "Αυτή η πρόσβαση θα σας επιτρέψει να γράφετε εύκολα στους επαφές σας από το Infomaniak Mail.\nΣεβόμαστε το απόρρητό σας και οι επαφές σας δεν θα χρησιμοποιηθούν για άλλους σκοπούς."
+  },
+  {
+   "name": "onBoardingContactsTitle",
+   "value": "Επιτρέψτε στην εφαρμογή να έχει πρόσβαση στις επαφές σας"
+  },
+  {
+   "name": "onBoardingDescription2",
+   "value": "Προσαρμόστε ελεύθερα τις συντομεύσεις σας στις ρυθμίσεις της εφαρμογής."
+  },
+  {
+   "name": "onBoardingDescription3",
+   "value": "Αρχειοθετήστε, διαγράψτε, μετακινήστε ή προσθέστε σε αγαπημένα πολλαπλά μηνύματα ταυτόχρονα."
+  },
+  {
+   "name": "onBoardingDescription4",
+   "value": "Δημιουργήστε μια δωρεάν διεύθυνση ή συνδεθείτε σε έναν υπάρχοντα λογαριασμό Infomaniak."
+  },
+  {
+   "name": "onBoardingNotificationsDescription",
+   "value": "Don’t miss any important e-mails and be able to respond quickly by activating ειδοποίησηs."
+  },
+  {
+   "name": "onBoardingNotificationsTitle",
+   "value": "Ενεργοποίηση ειδοποιήσεων"
+  },
+  {
+   "name": "onBoardingTitle1",
+   "value": "Επιλέξτε το θέμα σας"
+  },
+  {
+   "name": "onBoardingTitle2",
+   "value": "Εξοικονομήστε χρόνο με ενέργειες σάρωσης"
+  },
+  {
+   "name": "onBoardingTitle3",
+   "value": "Πατήστε ένα μήνυμα για λίγα δευτερόλεπτα για να επιλέξετε πολλά μηνύματα"
+  },
+  {
+   "name": "onBoardingTitle4",
+   "value": "Ξεκινήστε!"
+  },
+  {
+   "name": "organizationName",
+   "value": "Οργάνωση: %s"
+  },
+  {
+   "name": "otherOrganisation",
+   "value": "Άλλο"
+  },
+  {
+   "name": "pickerNoSelection",
+   "value": "Καμία επιλογή"
+  },
+  {
+   "name": "pleaseLogInFirst",
+   "value": "Παρακαλούμε συνδεθείτε πρώτα στην εφαρμογή Infomaniak Mail."
+  },
+  {
+   "name": "previewMultiReaction",
+   "value": "%1$s %2$s και %3$s άτομο αντέδρασαν"
+  },
+  {
+   "name": "previewMultiReaction_plural",
+   "value": "%1$s %2$s και %3$s άτομα αντέδρασαν"
+  },
+  {
+   "name": "previewMultiReaction_plural_2",
+   "value": ""
+  },
+  {
+   "name": "previewMultiReaction_plural_3",
+   "value": ""
+  },
+  {
+   "name": "previewReaction",
+   "value": "%2$s αντέδρασε στο %1$s"
+  },
+  {
+   "name": "reactionsAll",
+   "value": "Όλες"
+  },
+  {
+   "name": "reactionsTitle",
+   "value": "Αντιδράσεις"
+  },
+  {
+   "name": "readFAQ",
+   "value": "Διαβάστε τις Συχνές Ερωτήσεις"
+  },
+  {
+   "name": "recentSearchesTitle",
+   "value": "Πρόσφατες αναζητήσεις"
+  },
+  {
+   "name": "renameFolder",
+   "value": "Μετονομασία φακέλου"
+  },
+  {
+   "name": "reportDisplayProblemDescription",
+   "value": "Συμφωνείτε να μοιραστείτε τα δεδομένα σας με τους προγραμματιστές μας ώστε να σας βοηθήσουν με το πρόβλημά σας;"
+  },
+  {
+   "name": "reportDisplayProblemTitle",
+   "value": "Αναφορά προβλήματος εμφάνισης"
+  },
+  {
+   "name": "reportPhishingTitle",
+   "value": "Αναφορά προσπάθειας phishing"
+  },
+  {
+   "name": "restoreEmailsBackupDate",
+   "value": "Ημερομηνία αντιγράφου ασφαλείας"
+  },
+  {
+   "name": "restoreEmailsNoBackup",
+   "value": "Δεν βρέθηκε αντίγραφο ασφαλείας"
+  },
+  {
+   "name": "restoreEmailsText",
+   "value": "Όλα τα email θα επιστρέψουν στα εισερχόμενά σας."
+  },
+  {
+   "name": "restoreEmailsTitle",
+   "value": "Επαναφορά email"
+  },
+  {
+   "name": "reviewAlertTitle",
+   "value": "Σας αρέσει το Infomaniak Mail;"
+  },
+  {
+   "name": "saveMailInkDrive",
+   "value": "Αποθήκευση στο kDrive"
+  },
+  {
+   "name": "scheduleSendingTitle",
+   "value": "Προγραμματισμός αποστολής"
+  },
+  {
+   "name": "scheduledEmailHeader",
+   "value": "Αυτό το email θα σταλεί στις: %s"
+  },
+  {
+   "name": "scheduledMessagesFolder",
+   "value": "Προγραμματισμένα μηνύματα"
+  },
+  {
+   "name": "searchAction",
+   "value": "Αναζήτηση"
+  },
+  {
+   "name": "searchAllMessages",
+   "value": "Όλα τα μηνύματα"
+  },
+  {
+   "name": "searchFieldPlaceholder",
+   "value": "Αναζήτηση email"
+  },
+  {
+   "name": "searchFilterAttachment",
+   "value": "Συνημμένα"
+  },
+  {
+   "name": "searchFilterFolder",
+   "value": "Όλοι οι φάκελοι"
+  },
+  {
+   "name": "searchFilterRead",
+   "value": "Αναγνωσμένα"
+  },
+  {
+   "name": "searchFilterUnread",
+   "value": "Μη αναγνωσμένα"
+  },
+  {
+   "name": "searchFolderName",
+   "value": "Αναζήτηση"
+  },
+  {
+   "name": "selectSignatureNone",
+   "value": "Χωρίς υπογραφή"
+  },
+  {
+   "name": "send",
+   "value": "Αποστολή"
+  },
+  {
+   "name": "sendConfirmationAction",
+   "value": "Αποστολή επιβεβαίωσης"
+  },
+  {
+   "name": "sentFolder",
+   "value": "Απεσταλμένα μηνύματα"
+  },
+  {
+   "name": "serverUnavailable",
+   "value": "Οι διακομιστές δεν είναι διαθέσιμοι"
+  },
+  {
+   "name": "setAsDefaultAppDescription",
+   "value": "Επιλέξτε από προεπιλογή μια ασφαλή υπηρεσία email που σέβεται την ιδιωτικότητά σας και το περιβάλλον."
+  },
+  {
+   "name": "setAsDefaultAppTitle",
+   "value": "Κάντε το Infomaniak την προεπιλεγμένη εφαρμογή Mail"
+  },
+  {
+   "name": "settingsAccentColor",
+   "value": "Χρώμα έμφασης"
+  },
+  {
+   "name": "settingsAccentColorDescription",
+   "value": "Επιλέξτε το χρώμα έμφασης για την εφαρμογή"
+  },
+  {
+   "name": "settingsAccountManagementTitle",
+   "value": "Διαχείριση λογαριασμού"
+  },
+  {
+   "name": "settingsAppLock",
+   "value": "Κλείδωμα εφαρμογής"
+  },
+  {
+   "name": "settingsAutoAdvanceDescription",
+   "value": "Επιλέξτε τι θα εμφανίζεται όταν ένα μήνυμα αρχειοθετείται ή διαγράφεται"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadDescription",
+   "value": "Εμφάνιση επόμενης συνομιλίας κατά την αρχειοθέτηση ή διαγραφή"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadTitle",
+   "value": "Επόμενη συνομιλία"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsDescription",
+   "value": "Εμφάνιση λίστας συνομιλιών κατά την αρχειοθέτηση ή διαγραφή"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsTitle",
+   "value": "Λίστα συνομιλιών"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadDescription",
+   "value": "Επαναλαμβάνει την τελευταία ενέργεια που εκτελέσατε"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadHint",
+   "value": "Επιλέγει αυτόματα την επόμενη ή προηγούμενη συνομιλία ανάλογα με την τελευταία σας αλληλεπίδραση."
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadTitle",
+   "value": "Επανάληψη τελευταίας ενέργειας"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadDescription",
+   "value": "Εμφάνιση προηγούμενης συνομιλίας κατά την αρχειοθέτηση ή διαγραφή"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadTitle",
+   "value": "Προηγούμενη συνομιλία"
+  },
+  {
+   "name": "settingsAutoAdvanceTitle",
+   "value": "Αυτόματη προώθηση"
+  },
+  {
+   "name": "settingsCancellationPeriodDescription",
+   "value": "Έχετε τη δυνατότητα να ακυρώσετε την αποστολή του email σας έως και 30 δευτερόλεπτα"
+  },
+  {
+   "name": "settingsCancellationPeriodTitle",
+   "value": "Διάρκεια ακύρωσης αποστολής"
+  },
+  {
+   "name": "settingsDataManagementTitle",
+   "value": "Διαχείριση δεδομένων"
+  },
+  {
+   "name": "settingsDefault",
+   "value": "Προεπιλογή"
+  },
+  {
+   "name": "settingsDelaySeconds",
+   "value": "%d δευτερόλεπτα"
+  },
+  {
+   "name": "settingsDensityOptionCompact",
+   "value": "Συμπαγής"
+  },
+  {
+   "name": "settingsDensityOptionLarge",
+   "value": "Μεγάλη"
+  },
+  {
+   "name": "settingsDensityOptionNormal",
+   "value": "Κανονική"
+  },
+  {
+   "name": "settingsDisabled",
+   "value": "Απενεργοποιημένο"
+  },
+  {
+   "name": "settingsEnableMailDarkMode",
+   "value": "Εμφάνιση μηνυμάτων ηλεκτρονικού ταχυδρομείου σε σκοτεινή λειτουργία"
+  },
+  {
+   "name": "settingsEnableNotifications",
+   "value": "Ενεργοποίηση ειδοποιήσεων"
+  },
+  {
+   "name": "settingsEnabled",
+   "value": "Ενεργοποιημένο"
+  },
+  {
+   "name": "settingsExternalContentDescription",
+   "value": "Εμφάνιση εξωτερικού περιεχομένου"
+  },
+  {
+   "name": "settingsExternalContentTitle",
+   "value": "Εξωτερικό περιεχόμενο"
+  },
+  {
+   "name": "settingsInboxAlias",
+   "value": "Ψευδώνυμο"
+  },
+  {
+   "name": "settingsInboxRedirect",
+   "value": "Προωθήσεις"
+  },
+  {
+   "name": "settingsInboxRules",
+   "value": "Κανόνες"
+  },
+  {
+   "name": "settingsInboxType",
+   "value": "Τύπος εισερχομένων"
+  },
+  {
+   "name": "settingsMailboxGeneralAutoreply",
+   "value": "Αυτόματη απάντηση"
+  },
+  {
+   "name": "settingsMailboxGeneralFolders",
+   "value": "Ρυθμίσεις φακέλων"
+  },
+  {
+   "name": "settingsMailboxGeneralNotifications",
+   "value": "Ειδοποιήσεις"
+  },
+  {
+   "name": "settingsMailboxGeneralSignature",
+   "value": "Ρυθμίσεις υπογραφής"
+  },
+  {
+   "name": "settingsOptionAlways",
+   "value": "Πάντα"
+  },
+  {
+   "name": "settingsOptionAskMe",
+   "value": "Ρώτησέ με"
+  },
+  {
+   "name": "settingsOptionThreadModeConversation",
+   "value": "Συζητήσεις"
+  },
+  {
+   "name": "settingsOptionThreadModeMessage",
+   "value": "Μηνύματα"
+  },
+  {
+   "name": "settingsPrivacyDeleteSearchHistory",
+   "value": "Διαγραφή ιστορικού αναζητήσεων"
+  },
+  {
+   "name": "settingsPrivacyViewLogs",
+   "value": "Προβολή καταγραφών"
+  },
+  {
+   "name": "settingsSectionAppearance",
+   "value": "Εμφάνιση"
+  },
+  {
+   "name": "settingsSectionDataPrivacy",
+   "value": "Δεδομένα & Απόρρητο"
+  },
+  {
+   "name": "settingsSectionEmailAddresses",
+   "value": "Διευθύνσεις email"
+  },
+  {
+   "name": "settingsSectionGeneral",
+   "value": "Γενικά"
+  },
+  {
+   "name": "settingsSectionPrivacy",
+   "value": "Απόρρητο"
+  },
+  {
+   "name": "settingsSectionSecurity",
+   "value": "Ασφάλεια"
+  },
+  {
+   "name": "settingsSecurityAdsFilter",
+   "value": "Φίλτρο διαφημίσεων και κοινωνικών δικτύων"
+  },
+  {
+   "name": "settingsSecurityBlockedRecipients",
+   "value": "Αποκλεισμένοι / εξουσιοδοτημένοι παραλήπτες"
+  },
+  {
+   "name": "settingsSecuritySpamFilter",
+   "value": "Φίλτρο ανεπιθύμητων"
+  },
+  {
+   "name": "settingsSelectDisplayModeDescription",
+   "value": "Επιλέξτε τρόπο εμφάνισης"
+  },
+  {
+   "name": "settingsSendAcknowledgementSubtitle",
+   "value": "Ζητήστε επιβεβαίωση ανάγνωσης για κάθε μήνυμα που στέλνετε"
+  },
+  {
+   "name": "settingsSendAcknowledgementTitle",
+   "value": "Αποδείξεις ανάγνωσης"
+  },
+  {
+   "name": "settingsSendIncludeOriginalMessage",
+   "value": "Συμπεριλάβετε το αρχικό μήνυμα στην απάντηση"
+  },
+  {
+   "name": "settingsSendTitle",
+   "value": "Αποστολή"
+  },
+  {
+   "name": "settingsSignatureDescription",
+   "value": "Επιλέξτε προεπιλεγμένη υπογραφή"
+  },
+  {
+   "name": "settingsSignatureTitle",
+   "value": "Υπογραφές"
+  },
+  {
+   "name": "settingsSwipeActionNone",
+   "value": "Κανένα"
+  },
+  {
+   "name": "settingsSwipeActionQuickActionsMenu",
+   "value": "Μενού γρήγορων ενεργειών"
+  },
+  {
+   "name": "settingsSwipeActionReadUnread",
+   "value": "Διαβασμένο / μη διαβασμένο"
+  },
+  {
+   "name": "settingsSwipeActionToDefine",
+   "value": "Να καθοριστεί"
+  },
+  {
+   "name": "settingsSwipeActionsTitle",
+   "value": "Ενέργειες σάρωσης"
+  },
+  {
+   "name": "settingsSwipeDescription",
+   "value": "Σαρώνετε αντικείμενα στα εισερχόμενά σας για γρήγορη πρόσβαση στις πιο συχνές ενέργειες"
+  },
+  {
+   "name": "settingsSwipeLongLeft",
+   "value": "Μεγάλη σάρωση προς τα αριστερά"
+  },
+  {
+   "name": "settingsSwipeLongRight",
+   "value": "Μεγάλη σάρωση προς τα δεξιά"
+  },
+  {
+   "name": "settingsSwipeShortLeft",
+   "value": "Σύντομη σάρωση προς τα αριστερά"
+  },
+  {
+   "name": "settingsSwipeShortRight",
+   "value": "Σύντομη σάρωση προς τα δεξιά"
+  },
+  {
+   "name": "settingsThemeDescription",
+   "value": "Επιλογή θέματος"
+  },
+  {
+   "name": "settingsThreadListDensityTitle",
+   "value": "Πυκνότητα λίστας συνομιλιών"
+  },
+  {
+   "name": "settingsThreadModeTitle",
+   "value": "Τρόπος εμφάνισης μηνυμάτων"
+  },
+  {
+   "name": "settingsThreadModeWarningDescription",
+   "value": "Σημείωση: η αλλαγή αυτής της επιλογής θα ξανακατεβάσει όλα τα μηνύματά σας"
+  },
+  {
+   "name": "settingsThreadModeWarningTitle",
+   "value": "Να αλλάξει σε λειτουργία %s;"
+  },
+  {
+   "name": "settingsTitle",
+   "value": "Ρυθμίσεις"
+  },
+  {
+   "name": "settingsTransferAsAttachment",
+   "value": "Ως συνημμένο"
+  },
+  {
+   "name": "settingsTransferEmailsDescription",
+   "value": "Κατά την προώθηση email, επιλέξτε την κατάλληλη προβολή για εσάς"
+  },
+  {
+   "name": "settingsTransferEmailsTitle",
+   "value": "Προώθηση email"
+  },
+  {
+   "name": "settingsTransferInBody",
+   "value": "Στο σώμα του μηνύματος"
+  },
+  {
+   "name": "shareEmail",
+   "value": "Κοινοποίηση email"
+  },
+  {
+   "name": "shortcutContactCardTitle",
+   "value": "Η κάρτα επαφής μου"
+  },
+  {
+   "name": "shortcutNewMessageTitle",
+   "value": "Νέο μήνυμα"
+  },
+  {
+   "name": "shortcutRefreshAction",
+   "value": "Ανανέωση"
+  },
+  {
+   "name": "shortcutSupportTitle",
+   "value": "Βοήθεια & Υποστήριξη"
+  },
+  {
+   "name": "snackBarAccountDeleted",
+   "value": "Ο λογαριασμός διαγράφηκε"
+  },
+  {
+   "name": "snackbarAcknowledgementFailure",
+   "value": "Αποτυχία αποστολής"
+  },
+  {
+   "name": "snackbarAcknowledgementSuccess",
+   "value": "Η απόδειξη ανάγνωσης εστάλη"
+  },
+  {
+   "name": "snackbarAdminDisabledEmailSendingFromAddress",
+   "value": "Ένας διαχειριστής έχει απενεργοποιήσει την αποστολή email από αυτήν τη διεύθυνση"
+  },
+  {
+   "name": "snackbarAdminDisabledMessageSending",
+   "value": "Ένας διαχειριστής έχει απενεργοποιήσει την αποστολή μηνυμάτων"
+  },
+  {
+   "name": "snackbarBlockUserConfirmation",
+   "value": "Ο αποστολέας έχει αποκλειστεί"
+  },
+  {
+   "name": "snackbarCalendarChoiceSent",
+   "value": "Η απάντηση καταχωρήθηκε"
+  },
+  {
+   "name": "snackbarContactSaved",
+   "value": "Η επαφή καταχωρήθηκε με επιτυχία"
+  },
+  {
+   "name": "snackbarDeletedConversation",
+   "value": "Η συνομιλία δεν υπάρχει πλέον"
+  },
+  {
+   "name": "snackbarDisplayProblemReported",
+   "value": "Το πρόβλημα εμφάνισης αναφέρθηκε"
+  },
+  {
+   "name": "snackbarDraftDeleted",
+   "value": "Το πρόχειρο διαγράφηκε"
+  },
+  {
+   "name": "snackbarDraftSaved",
+   "value": "Το πρόχειρο αποθηκεύτηκε"
+  },
+  {
+   "name": "snackbarDraftSaving",
+   "value": "Αποθήκευση προχείρου"
+  },
+  {
+   "name": "snackbarEmailCopiedToClipboard",
+   "value": "Η διεύθυνση email αντιγράφηκε στο πρόχειρο"
+  },
+  {
+   "name": "snackbarEmailSending",
+   "value": "Αποστολή email σε εξέλιξη"
+  },
+  {
+   "name": "snackbarEmailSent",
+   "value": "Το email εστάλη"
+  },
+  {
+   "name": "snackbarInvalidUrl",
+   "value": "Μη έγκυρο URL"
+  },
+  {
+   "name": "snackbarMessageDeletedPermanently",
+   "value": "Το μήνυμα διαγράφηκε"
+  },
+  {
+   "name": "snackbarMessageMoved",
+   "value": "Το μήνυμα μετακινήθηκε στο %s"
+  },
+  {
+   "name": "snackbarMessageMovedToSpam",
+   "value": "Το μήνυμα μεταφέρθηκε στα spam και ο χρήστης εμποδίστηκε"
+  },
+  {
+   "name": "snackbarMoveCancelled",
+   "value": "Η μετακίνηση ακυρώθηκε"
+  },
+  {
+   "name": "snackbarPasswordCopied",
+   "value": "Ο κωδικός αντιγράφηκε"
+  },
+  {
+   "name": "snackbarReactionSent",
+   "value": "Η αντίδραση %s στάλθηκε"
+  },
+  {
+   "name": "snackbarReportPhishingConfirmation",
+   "value": "Η αναφορά ολοκληρώθηκε με επιτυχία"
+  },
+  {
+   "name": "snackbarReportPhishingError",
+   "value": "Παρουσιάστηκε σφάλμα κατά την αναφορά, δοκιμάστε ξανά."
+  },
+  {
+   "name": "snackbarRestorationLaunched",
+   "value": "Εκκίνηση επαναφοράς"
+  },
+  {
+   "name": "snackbarSaveInDraft",
+   "value": "Το μήνυμα αποθηκεύτηκε στα πρόχειρα."
+  },
+  {
+   "name": "snackbarScheduleSaved",
+   "value": "Το μήνυμα θα σταλεί στις %s"
+  },
+  {
+   "name": "snackbarScheduling",
+   "value": "Το μήνυμα προγραμματίζεται"
+  },
+  {
+   "name": "snackbarSendCancelled",
+   "value": "Αποστολή ακυρώθηκε"
+  },
+  {
+   "name": "snackbarSnoozeSuccess",
+   "value": "Θα λάβετε υπενθύμιση για αυτό το μήνυμα %s"
+  },
+  {
+   "name": "snackbarSubjectCopiedToClipboard",
+   "value": "Το θέμα αντιγράφηκε στο πρόχειρο"
+  },
+  {
+   "name": "snackbarThreadMoved",
+   "value": "Η συνομιλία μετακινήθηκε στο %s"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam",
+   "value": "Η συνομιλία μετακινήθηκε στα Ανεπιθύμητα και ο χρήστης αποκλείστηκε"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural",
+   "value": "Οι συνομιλίες μετακινήθηκαν στα Ανεπιθύμητα και οι χρήστες αποκλείστηκαν"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural",
+   "value": "Οι συνομιλίες μετακινήθηκαν στο %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarUnsubscribeFailure",
+   "value": "Δεν ήταν δυνατή η διαγραφή από τη λίστα"
+  },
+  {
+   "name": "snackbarUnsubscribeSuccess",
+   "value": "Η διαγραφή από τη λίστα ολοκληρώθηκε"
+  },
+  {
+   "name": "snoozeAlertTitle",
+   "value": "Αναβλήθηκε μέχρι: %s"
+  },
+  {
+   "name": "snoozedFolder",
+   "value": "Σε αναμονή"
+  },
+  {
+   "name": "socialNetworksFolder",
+   "value": "Κοινωνικά δίκτυα"
+  },
+  {
+   "name": "spamFolder",
+   "value": "Spam"
+  },
+  {
+   "name": "subjectTitle",
+   "value": "Θέμα:"
+  },
+  {
+   "name": "superCollapsedBlock",
+   "value": "Δείτε όλα (%d)"
+  },
+  {
+   "name": "syncCalendarsAndContactsDescription",
+   "value": "Δείτε τις επαφές και το ημερολόγιό σας απευθείας από τη συσκευή σας."
+  },
+  {
+   "name": "syncCalendarsAndContactsTitle",
+   "value": "Συγχρονισμός ημερολογίων και επαφών"
+  },
+  {
+   "name": "syncTutorialCopyPasswordDescription",
+   "value": "Αντιγράψτε τον κωδικό πρόσβασης· θα τον χρειαστείτε για να επιβεβαιώσετε το επόμενο βήμα."
+  },
+  {
+   "name": "syncTutorialCopyPasswordTitle",
+   "value": "Αντιγραφή κωδικού επιβεβαίωσης"
+  },
+  {
+   "name": "syncTutorialDownloadProfileDescription",
+   "value": "Για να κατεβάσετε το προφίλ, πατήστε \"Λήψη\" και στη συνέχεια επιτρέψτε τη λήψη."
+  },
+  {
+   "name": "syncTutorialDownloadProfileTitle",
+   "value": "Λήψη προφίλ διαμόρφωσης"
+  },
+  {
+   "name": "syncTutorialInstallProfileStep1",
+   "value": "Στις ρυθμίσεις σας, ανοίξτε την καρτέλα \"Ληφθέν προφίλ\" και πατήστε εγκατάσταση."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep2",
+   "value": "Εισαγάγετε τον κωδικό: πληκτρολογήστε τον **κωδικό PIN** του τηλεφώνου σας."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep3",
+   "value": "Πατήστε **Εγκατάσταση**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep4",
+   "value": "Εισαγάγετε τον κωδικό επιβεβαίωσης **δύο φορές**: μία για τα ημερολόγια και μία για τα βιβλία διευθύνσεων."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep5",
+   "value": "Επιστρέψτε στην εφαρμογή Mail."
+  },
+  {
+   "name": "syncTutorialInstallProfileTip",
+   "value": "Πληκτρολογήστε \"Ληφθέν προφίλ\" στην αναζήτηση ρυθμίσεων για να βρείτε εύκολα την καρτέλα!"
+  },
+  {
+   "name": "syncTutorialInstallProfileTitle",
+   "value": "Εγκατάσταση προφίλ"
+  },
+  {
+   "name": "syncTutorialStepCount",
+   "value": "%1$d από %2$d"
+  },
+  {
+   "name": "tfa_buttonApprove",
+   "value": "Έγκριση"
+  },
+  {
+   "name": "tfa_buttonDeny",
+   "value": "Απόρριψη"
+  },
+  {
+   "name": "tfa_buttonEditPassword",
+   "value": "Επεξεργασία κωδικού πρόσβασης"
+  },
+  {
+   "name": "tfa_twoFactorAuthAlreadyProcessedErrorTitle",
+   "value": "Αυτό το αίτημα έχει ήδη επεξεργαστεί"
+  },
+  {
+   "name": "tfa_twoFactorAuthCheckOriginDescription",
+   "value": "Δεν ξεκινήσατε εσείς αυτήν την ενέργεια;\nΕλέγξτε τις ενεργές συσκευές σας και αποσυνδέστε αυτές που δεν αναγνωρίζετε."
+  },
+  {
+   "name": "tfa_twoFactorAuthConfirmationDescription",
+   "value": "Επιβεβαιώνοντας αυτήν την προσπάθεια σύνδεσης, θα επιτρέψετε σε αυτήν τη συσκευή να έχει πρόσβαση στον λογαριασμό σας Infomaniak"
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedDescription",
+   "value": "Απορρίψατε μια προσπάθεια σύνδεσης. Για να ασφαλίσετε τον λογαριασμό σας, αλλάξτε τον κωδικό πρόσβασής σας.\n\nΑν είστε εσείς η πηγή αυτής της προσπάθειας, προσπαθήστε να συνδεθείτε ξανά."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedTitle",
+   "value": "Σύνδεση απορρίφθηκε"
+  },
+  {
+   "name": "tfa_twoFactorAuthDeviceLabel",
+   "value": "Συσκευή"
+  },
+  {
+   "name": "tfa_twoFactorAuthExpiredErrorTitle",
+   "value": "Αυτό το αίτημα σύνδεσης έληξε"
+  },
+  {
+   "name": "tfa_twoFactorAuthGenericErrorDescription",
+   "value": "Αδυναμία ολοκλήρωσης της λειτουργίας.\nΠαρακαλώ προσπαθήστε ξανά."
+  },
+  {
+   "name": "tfa_twoFactorAuthJustNowLabel",
+   "value": "Μόλις τώρα"
+  },
+  {
+   "name": "tfa_twoFactorAuthLocationLabel",
+   "value": "Τοποθεσία"
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorDescription",
+   "value": "Αδυναμία ολοκλήρωσης της λειτουργίας.\nΕλέγξτε τη σύνδεσή σας και προσπαθήστε ξανά."
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorTitle",
+   "value": "Καμία σύνδεση δικτύου"
+  },
+  {
+   "name": "tfa_twoFactorAuthTryingToLogInTitle",
+   "value": "Προσπαθείτε να συνδεθείτε;"
+  },
+  {
+   "name": "tfa_twoFactorAuthWhenLabel",
+   "value": "Πότε"
+  },
+  {
+   "name": "thisAfternoon",
+   "value": "Απόγευμα"
+  },
+  {
+   "name": "thisEvening",
+   "value": "Απόψε"
+  },
+  {
+   "name": "threadListEmptyFolderAlertDescription",
+   "value": "Είστε σίγουροι ότι θέλετε να διαγράψετε οριστικά όλα τα μηνύματα σε αυτόν τον φάκελο;"
+  },
+  {
+   "name": "threadListEmptySpamButton",
+   "value": "Άδειασμα spam"
+  },
+  {
+   "name": "threadListEmptyTrashButton",
+   "value": "Άδειασμα κάδου απορριμμάτων"
+  },
+  {
+   "name": "threadListHeaderLastUpdate",
+   "value": "Ενημερώθηκε %s"
+  },
+  {
+   "name": "threadListHeaderUnreadCount",
+   "value": "%s μη αναγνωσμένο"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural",
+   "value": "%s μη αναγνωσμένα"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_2",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_3",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUpdating",
+   "value": "Ανάκτηση σε εξέλιξη"
+  },
+  {
+   "name": "threadListSectionLastWeek",
+   "value": "Την προηγούμενη εβδομάδα"
+  },
+  {
+   "name": "threadListSectionThisMonth",
+   "value": "Αυτόν τον μήνα"
+  },
+  {
+   "name": "threadListSectionThisWeek",
+   "value": "Αυτή την εβδομάδα"
+  },
+  {
+   "name": "threadListSectionToday",
+   "value": "Σήμερα"
+  },
+  {
+   "name": "threadListSpamHint",
+   "value": "Τα μηνύματα που βρίσκονται στο φάκελο spam περισσότερες από 30 ημέρες θα διαγραφούν αυτόματα."
+  },
+  {
+   "name": "threadListTrashHint",
+   "value": "Τα μηνύματα που βρίσκονται στον κάδο απορριμμάτων περισσότερες από 30 ημέρες θα διαγραφούν αυτόματα."
+  },
+  {
+   "name": "toTitle",
+   "value": "Προς:"
+  },
+  {
+   "name": "tomorrowMorning",
+   "value": "Αύριο το πρωί"
+  },
+  {
+   "name": "tooManyRecipients",
+   "value": "Δεν μπορείτε να προσθέσετε αυτή τη διεύθυνση γιατί έχετε φτάσει το όριο παραληπτών"
+  },
+  {
+   "name": "translationTargetSameAsSource",
+   "value": "Αυτό το μήνυμα είναι ήδη στη γλώσσα σας"
+  },
+  {
+   "name": "trashFolder",
+   "value": "Κάδος απορριμμάτων"
+  },
+  {
+   "name": "unblockButton",
+   "value": "Ξεμπλοκάρισμα"
+  },
+  {
+   "name": "unknownDialogTitleExpeditor",
+   "value": "Άγνωστος αποστολέας"
+  },
+  {
+   "name": "unknownDialogTitleRecipient",
+   "value": "Άγνωστος παραλήπτης"
+  },
+  {
+   "name": "unknownRecipientTitle",
+   "value": "(άγνωστο)"
+  },
+  {
+   "name": "unknownTag",
+   "value": "Άγνωστο"
+  },
+  {
+   "name": "unsubscribeButtonTitle",
+   "value": "Κατάργηση εγγραφής"
+  },
+  {
+   "name": "updateAvailableDescription",
+   "value": "Για την καλύτερη εμπειρία με το Infomaniak Mail, σας προτείνουμε να ενημερώσετε την εφαρμογή σας."
+  },
+  {
+   "name": "updateAvailableTitle",
+   "value": "Διαθέσιμη ενημέρωση!"
+  },
+  {
+   "name": "updateVersionDescription",
+   "value": "Για την ασφάλειά σας και για να βελτιωθεί η εμπειρία σας, ενημερώστε τη συσκευή σας."
+  },
+  {
+   "name": "updateVersionTitle",
+   "value": "Η εμπειρία σας μπορεί να υποβαθμιστεί επειδή η συσκευή σας δεν είναι ενημερωμένη"
+  },
+  {
+   "name": "urlEntryTitle",
+   "value": "Δημιουργία υπερσύνδεσμου"
+  },
+  {
+   "name": "urlPlaceholder",
+   "value": "URL"
+  },
+  {
+   "name": "urlUserReportiOS",
+   "value": "https://feedback.userreport.com/d6b0e711-0c77-459c-9d06-79f92264f221/"
+  },
+  {
+   "name": "usernameTitle",
+   "value": "Όνομα χρήστη"
+  },
+  {
+   "name": "warningEventHasPassed",
+   "value": "Αυτό το συμβάν έχει ήδη περάσει"
+  },
+  {
+   "name": "warningEventIsCancelled",
+   "value": "Αυτό το συμβάν ακυρώθηκε"
+  },
+  {
+   "name": "warningNotificationsDisabledButton",
+   "value": "Ενεργοποιήστε τες στις ρυθμίσεις"
+  },
+  {
+   "name": "warningNotificationsDisabledDescription",
+   "value": "ΠΡΟΕΙΔΟΠΟΙΗΣΗ: Οι ειδοποιήσεις push είναι απενεργοποιημένες."
+  },
+  {
+   "name": "workInProgressTitle",
+   "value": "Διαθέσιμο σύντομα"
+  },
+  {
+   "name": "buttonSave",
+   "value": "Αποθήκευση"
+  }
+ ]
+}

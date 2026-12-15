@@ -1,0 +1,6 @@
+{
+  "startWindowIllustration": "$media:start_window_mail",
+  "startWindowBrandingImage": "$media:start_window_branding",
+  "startWindowBackgroundColor": "$color:backgroundBlueNavBarColor",
+  "startWindowColorModeType": "FOLLOW_APPLICATION"
+}

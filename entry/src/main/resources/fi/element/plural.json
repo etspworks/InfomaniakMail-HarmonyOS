@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d liite"
+    },
+    {
+     "quantity": "other",
+     "value": "%d liitettä"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Tilini"
+    },
+    {
+     "quantity": "other",
+     "value": "Tilini"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Salausta ei tueta %d vastaanottajalla."
+    },
+    {
+     "quantity": "other",
+     "value": "Salausta ei tueta %d vastaanottajalla."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d tiedosto lähetetty SwissTransferin kautta"
+    },
+    {
+     "quantity": "other",
+     "value": "%d tiedostoa lähetetty SwissTransferin kautta"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Jatka tällä tilillä"
+    },
+    {
+     "quantity": "other",
+     "value": "Jatka näillä tileillä"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d tili valittu"
+    },
+    {
+     "quantity": "other",
+     "value": "%d tiliä valittu"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Estetty sähköpostilaatikko"
+    },
+    {
+     "quantity": "other",
+     "value": "Estetyt sähköpostilaatikot"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Poista %d viesti"
+    },
+    {
+     "quantity": "other",
+     "value": "Poista %d viestiä"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d valittu"
+    },
+    {
+     "quantity": "other",
+     "value": "%d valittu"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Jos tämä viesti yrittää varastaa arkaluonteisia tietoja (salasana, pankkitiedot jne.) ja/tai esiintyy tunnistetun identiteetin nimissä, kyseessä on kalastelu.\n\nIlmoittamalla siitä meille nopeutat vaarallisten viestien havaitsemista kaikille käyttäjillemme.\n\nIlmoitus lähetetään turvallisuustiimillemme analysoitavaksi ja toimenpiteitä varten. Sähköposti siirretään myös automaattisesti roskapostikansioosi."
+    },
+    {
+     "quantity": "other",
+     "value": "Jos nämä viestit yrittävät varastaa arkaluonteisia tietoja (salasanat, pankkitiedot jne.) ja/tai esiintyvät tunnistettujen identiteettien nimissä, kyseessä on kalastelu.\n\nIlmoittamalla niistä meille nopeutat vaarallisten viestien havaitsemista kaikille käyttäjillemme.\n\nIlmoitukset lähetetään turvallisuustiimillemme analysoitavaksi ja toimenpiteitä varten. Sähköpostit siirretään myös automaattisesti roskapostikansioosi."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Tämä keskustelu poistetaan ja kaikki aikataulutetut toimitukset perutaan."
+    },
+    {
+     "quantity": "other",
+     "value": "Nämä keskustelut poistetaan ja kaikki aikataulutetut toimitukset perutaan."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Lähettäjä lisätty mustalle listalle onnistuneesti"
+    },
+    {
+     "quantity": "other",
+     "value": "Lähettäjät lisätty mustalle listalle onnistuneesti"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Keskustelu poistettu"
+    },
+    {
+     "quantity": "other",
+     "value": "Keskustelut poistettu"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Muistutus peruutettu. Viestisi on palannut saapuneisiin"
+    },
+    {
+     "quantity": "other",
+     "value": "Muistutukset peruutettu. Viestisi ovat palanneet saapuneisiin"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Tämä keskustelu ei ole enää torkussa ja arkistoidaan"
+    },
+    {
+     "quantity": "other",
+     "value": "Nämä keskustelut eivät ole enää torkussa ja arkistoidaan"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Tämä keskustelu ei ole enää torkussa ja poistetaan"
+    },
+    {
+     "quantity": "other",
+     "value": "Nämä keskustelut eivät ole enää torkussa ja poistetaan"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Tämä keskustelu ei ole enää torkussa ja siirretään"
+    },
+    {
+     "quantity": "other",
+     "value": "Nämä keskustelut eivät ole enää torkussa ja siirretään"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Minuutti sitten"
+    },
+    {
+     "quantity": "other",
+     "value": "%d minuuttia sitten"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Haluatko varmasti poistaa tämän keskustelun pysyvästi?"
+    },
+    {
+     "quantity": "other",
+     "value": "Haluatko varmasti poistaa nämä keskustelut pysyvästi?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Poista %d keskustelu"
+    },
+    {
+     "quantity": "other",
+     "value": "Poista %d keskustelua"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Tilini"
+    },
+    {
+     "quantity": "other",
+     "value": "Tilini"
+    }
+   ]
+  }
+ ]
+}

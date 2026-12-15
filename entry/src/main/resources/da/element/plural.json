@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d vedhæftning"
+    },
+    {
+     "quantity": "other",
+     "value": "%d vedhæftninger"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Min konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Mine konti"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Kryptering understøttes ikke af %d modtager."
+    },
+    {
+     "quantity": "other",
+     "value": "Kryptering understøttes ikke af %d modtagere."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d fil sendt via SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d filer sendt via SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Fortsæt med denne konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Fortsæt med disse konti"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d konto valgt"
+    },
+    {
+     "quantity": "other",
+     "value": "%d konti valgt"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Blokeret postkasse"
+    },
+    {
+     "quantity": "other",
+     "value": "Blokerede postkasser"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Slet %d besked"
+    },
+    {
+     "quantity": "other",
+     "value": "Slet %d beskeder"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d valgt"
+    },
+    {
+     "quantity": "other",
+     "value": "%d valgt"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Hvis denne besked forsøger at stjæle følsomme oplysninger (adgangskode, bankoplysninger osv.) og/eller udgiver sig for at være en anerkendt identitet, er det phishing.\n\nVed at rapportere det til os fremskynder du opdagelsen af farlige beskeder for alle vores brugere.\n\nRapporten vil blive sendt til vores sikkerhedshold til analyse og handling. E-mailen vil også automatisk blive flyttet til din spam-mappe."
+    },
+    {
+     "quantity": "other",
+     "value": "Hvis disse beskeder forsøger at stjæle følsomme oplysninger (adgangskoder, bankoplysninger osv.) og/eller udgiver sig for at være anerkendte identiteter, er det phishing.\n\nVed at rapportere dem til os fremskynder du opdagelsen af farlige beskeder for alle vores brugere.\n\nRapporterne vil blive sendt til vores sikkerhedshold til analyse og handling. E-mailene vil også automatisk blive flyttet til din spam-mappe."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtale vil blive slettet, og alle planlagte leveringer vil blive annulleret."
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtaler vil blive slettet, og alle planlagte leveringer vil blive annulleret."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Afsender succesfuldt sortlistet"
+    },
+    {
+     "quantity": "other",
+     "value": "Afsendere succesfuldt sortlistet"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Samtale slettet"
+    },
+    {
+     "quantity": "other",
+     "value": "Samtaler slettet"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Påmindelse annulleret. Din besked er tilbage i din indbakke"
+    },
+    {
+     "quantity": "other",
+     "value": "Påmindelser annulleret. Dine beskeder er tilbage i din indbakke"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtale vil ikke længere være udsat og vil blive arkiveret"
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtaler vil ikke længere være udsat og vil blive arkiveret"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtale vil ikke længere være udsat og vil blive slettet"
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtaler vil ikke længere være udsat og vil blive slettet"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Denne samtale vil ikke længere være udsat og vil blive flyttet"
+    },
+    {
+     "quantity": "other",
+     "value": "Disse samtaler vil ikke længere være udsat og vil blive flyttet"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Et minut siden"
+    },
+    {
+     "quantity": "other",
+     "value": "%d minutter siden"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Er du sikker på, at du vil slette denne samtale permanent?"
+    },
+    {
+     "quantity": "other",
+     "value": "Er du sikker på, at du vil slette disse samtaler permanent?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Slet %d samtale"
+    },
+    {
+     "quantity": "other",
+     "value": "Slet %d samtaler"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Min konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Mine konti"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "color": [
+  {
+   "name": "aiColor",
+   "value": "#FF0098FF"
+  },
+  {
+   "name": "appBlueActionColor",
+   "value": "#FFAFC2CF"
+  },
+  {
+   "name": "backgroundBlueNavBarColor",
+   "value": "#FF212121"
+  },
+  {
+   "name": "backgroundCardSelectedColor",
+   "value": "#FF333333"
+  },
+  {
+   "name": "backgroundColor",
+   "value": "#FF101010"
+  },
+  {
+   "name": "backgroundPinkNavBarColor",
+   "value": "#FF212121"
+  },
+  {
+   "name": "backgroundSecondaryColor",
+   "value": "#FF1A1A1A"
+  },
+  {
+   "name": "backgroundSovereignBlueColor",
+   "value": "#FF343F7B"
+  },
+  {
+   "name": "backgroundTabBarColor",
+   "value": "#FF1A1A1A"
+  },
+  {
+   "name": "backgroundTertiaryColor",
+   "value": "#FF333333"
+  },
+  {
+   "name": "buttonSovereignBlueColor",
+   "value": "#FFACC6F5"
+  },
+  {
+   "name": "cobaltColor",
+   "value": "#FF0AB2F5"
+  },
+  {
+   "name": "coralColor",
+   "value": "#FFFD9459"
+  },
+  {
+   "name": "elementsColor",
+   "value": "#FF333333"
+  },
+  {
+   "name": "fougereColor",
+   "value": "#FF00C7B3"
+  },
+  {
+   "name": "grassColor",
+   "value": "#FF90D093"
+  },
+  {
+   "name": "greenColor",
+   "value": "#FF78D383"
+  },
+  {
+   "name": "hoverMenuBackground",
+   "value": "#FF333333"
+  },
+  {
+   "name": "iconSovereignBlueColor",
+   "value": "#FF8AA7EF"
+  },
+  {
+   "name": "jeanColor",
+   "value": "#FF81C4F8"
+  },
+  {
+   "name": "mauveColor",
+   "value": "#FFCC8FD6"
+  },
+  {
+   "name": "menuDrawerShadowColor",
+   "value": "#26616161"
+  },
+  {
+   "name": "myKSuiteBackgroundColor",
+   "value": "#FF333333"
+  },
+  {
+   "name": "onAccentBlueColor",
+   "value": "#FF061C35"
+  },
+  {
+   "name": "onAccentPinkColor",
+   "value": "#FF3F0018"
+  },
+  {
+   "name": "orangeColor",
+   "value": "#FFFFAA4C"
+  },
+  {
+   "name": "primaryBlueColor",
+   "value": "#FF4CB7FF"
+  },
+  {
+   "name": "primaryPinkColor",
+   "value": "#FFEF8BA4"
+  },
+  {
+   "name": "princeColor",
+   "value": "#FF956DDD"
+  },
+  {
+   "name": "redColor",
+   "value": "#FFFC8878"
+  },
+  {
+   "name": "secondaryBlueColor",
+   "value": "#FF0F3256"
+  },
+  {
+   "name": "secondaryPinkColor",
+   "value": "#FF5D0F2B"
+  },
+  {
+   "name": "snackbarActionBlueColor",
+   "value": "#FF0098FF"
+  },
+  {
+   "name": "snackbarActionPinkColor",
+   "value": "#FFBC0055"
+  },
+  {
+   "name": "sovereignBlueColor",
+   "value": "#FF8AA7EF"
+  },
+  {
+   "name": "splashscreen_background",
+   "value": "#FF212121"
+  },
+  {
+   "name": "textFieldBorder",
+   "value": "#FF9F9F9F"
+  },
+  {
+   "name": "textFieldColor",
+   "value": "#FF333333"
+  },
+  {
+   "name": "textHeaderSovereignBlueColor",
+   "value": "#FFCBDEFA"
+  },
+  {
+   "name": "textPrimaryColor",
+   "value": "#FFF1F1F1"
+  },
+  {
+   "name": "textSecondaryColor",
+   "value": "#FF9F9F9F"
+  },
+  {
+   "name": "textSovereignBlueColor",
+   "value": "#FFCBDEFA"
+  },
+  {
+   "name": "textTertiaryColor",
+   "value": "#FF666666"
+  },
+  {
+   "name": "tropicalColor",
+   "value": "#FF86DEEA"
+  },
+  {
+   "name": "yellowColor",
+   "value": "#FFFFDF9E"
+  },
+  {
+   "name": "groupedBackgroundColor",
+   "value": "#000000"
+  },
+  {
+   "name": "groupedCellColor",
+   "value": "#1C1C1E"
+  },
+  {
+   "name": "shimmerColor",
+   "value": "#2EFFFFFF"
+  }
+ ]
+}

@@ -1,0 +1,3224 @@
+{
+ "string": [
+  {
+   "name": "settingsLanguageTitle",
+   "value": "Kieli"
+  },
+  {
+   "name": "NSCameraUsageDescription",
+   "value": "Kameraa käytetään kuvan liittämiseen sähköpostiisi."
+  },
+  {
+   "name": "NSContactsUsageDescription",
+   "value": "Paikallisia yhteystietoja käytetään vastaanottajien tietojen näyttämiseen. Emme lähetä niitä palvelimelle."
+  },
+  {
+   "name": "NSFaceIDUsageDescription",
+   "value": "Face ID:tä käytetään sovelluksen avaamiseen."
+  },
+  {
+   "name": "NSPhotoLibraryAddUsageDescription",
+   "value": "Kuvien käyttöoikeutta käytetään kuvien tallentamiseen kuvakirjastoosi."
+  },
+  {
+   "name": "NSPhotoLibraryUsageDescription",
+   "value": "Kuvien käyttöoikeutta käytetään kuvien tallentamiseen kuvakirjastoosi."
+  },
+  {
+   "name": "accentColorBlueTitle",
+   "value": "Sininen"
+  },
+  {
+   "name": "accentColorPinkTitle",
+   "value": "Pinkki"
+  },
+  {
+   "name": "accentColorSystemTitle",
+   "value": "Järjestelmän väri"
+  },
+  {
+   "name": "acknowledgementMessage",
+   "value": "Lähettäjä pyysi vastaanottokuittausta."
+  },
+  {
+   "name": "acknowledgementMessageSent",
+   "value": "Vastaanottokuittaus on lähetetty lähettäjälle."
+  },
+  {
+   "name": "actionArchive",
+   "value": "Arkistoi"
+  },
+  {
+   "name": "actionBlockSender",
+   "value": "Estä lähettäjä"
+  },
+  {
+   "name": "actionCancelSnooze",
+   "value": "Peruuta torkku"
+  },
+  {
+   "name": "actionCloseSummaryWindow",
+   "value": "Sulje yhteenvetoikkuna"
+  },
+  {
+   "name": "actionDelete",
+   "value": "Poista"
+  },
+  {
+   "name": "actionEditMenu",
+   "value": "Muokkaa valikkoa"
+  },
+  {
+   "name": "actionForward",
+   "value": "Välitä"
+  },
+  {
+   "name": "actionMarkAsRead",
+   "value": "Merkitse luetuksi"
+  },
+  {
+   "name": "actionMarkAsUnread",
+   "value": "Merkitse lukemattomaksi"
+  },
+  {
+   "name": "actionModifySnooze",
+   "value": "Muokkaa torkkua"
+  },
+  {
+   "name": "actionMove",
+   "value": "Siirrä"
+  },
+  {
+   "name": "actionMoveToInbox",
+   "value": "Siirrä saapuneisiin"
+  },
+  {
+   "name": "actionNonSpam",
+   "value": "Ilmoita ei-roskapostiksi"
+  },
+  {
+   "name": "actionPhishing",
+   "value": "Ilmoita kalasteluyrityksestä"
+  },
+  {
+   "name": "actionPrint",
+   "value": "Tulosta"
+  },
+  {
+   "name": "actionRename",
+   "value": "Nimeä uudelleen"
+  },
+  {
+   "name": "actionReply",
+   "value": "Vastaa"
+  },
+  {
+   "name": "actionReplyAll",
+   "value": "Vastaa kaikille"
+  },
+  {
+   "name": "actionReportDisplayProblem",
+   "value": "Ilmoita näyttöongelmasta"
+  },
+  {
+   "name": "actionShortMarkAsRead",
+   "value": "Luettu"
+  },
+  {
+   "name": "actionShortMarkAsUnread",
+   "value": "Lukematon"
+  },
+  {
+   "name": "actionShortSpam",
+   "value": "Roskaposti"
+  },
+  {
+   "name": "actionShortStar",
+   "value": "Suosikit"
+  },
+  {
+   "name": "actionSnooze",
+   "value": "Torkku"
+  },
+  {
+   "name": "actionSpam",
+   "value": "Ilmoita roskapostiksi"
+  },
+  {
+   "name": "actionStar",
+   "value": "Lisää suosikkeihin"
+  },
+  {
+   "name": "actionSummarize",
+   "value": "Tee yhteenveto"
+  },
+  {
+   "name": "actionUnstar",
+   "value": "Poista suosikeista"
+  },
+  {
+   "name": "actionViewInDark",
+   "value": "Näytä tummassa teemassa"
+  },
+  {
+   "name": "actionViewInLight",
+   "value": "Näytä vaaleassa teemassa"
+  },
+  {
+   "name": "activeFocusFilterTitle",
+   "value": "Postilaatikoiden suodatus"
+  },
+  {
+   "name": "addLinkTextPlaceholder",
+   "value": "Näytettävä teksti"
+  },
+  {
+   "name": "addUnknownRecipientAlreadyUsed",
+   "value": "Sähköpostiosoite on jo käytössä"
+  },
+  {
+   "name": "addUnknownRecipientInvalidEmail",
+   "value": "Sähköpostiosoite on virheellinen"
+  },
+  {
+   "name": "addUnknownRecipientTitle",
+   "value": "Lisää vastaanottaja"
+  },
+  {
+   "name": "addressBookTitle",
+   "value": "Osoitekirja: %s"
+  },
+  {
+   "name": "aiButtonInsert",
+   "value": "Lisää"
+  },
+  {
+   "name": "aiButtonRefine",
+   "value": "Tarkenna"
+  },
+  {
+   "name": "aiButtonRetry",
+   "value": "Yritä uudelleen"
+  },
+  {
+   "name": "aiDiscoveryDescription",
+   "value": "Yksinkertaista viestien kirjoittamista tekoälyn avulla."
+  },
+  {
+   "name": "aiDiscoveryTitle",
+   "value": "Kirjoita sähköpostisi Eurialla"
+  },
+  {
+   "name": "aiErrorContextMaxTokenReached",
+   "value": "Viesti, johon vastaat, on liian pitkä, jotta tekoäly voisi tällä hetkellä tuottaa vastausta.\n\nTiivistä, mitä haluat sanoa, saadaksesi apua."
+  },
+  {
+   "name": "aiErrorMaxTokenReached",
+   "value": "Pyyntösi on liian pitkä, lyhennä sitä."
+  },
+  {
+   "name": "aiErrorTooManyRequests",
+   "value": "Liian monta pyyntöä lyhyessä ajassa. Odota hetki."
+  },
+  {
+   "name": "aiErrorUnknown",
+   "value": "Tapahtui virhe. Jos tämä virhe jatkuu, ota yhteyttä asiakastukeemme.\nKiitos kärsivällisyydestäsi."
+  },
+  {
+   "name": "aiMenuEditRequest",
+   "value": "Muokkaa pyyntöäni"
+  },
+  {
+   "name": "aiMenuExpand",
+   "value": "Laajenna"
+  },
+  {
+   "name": "aiMenuFriendlyWriting",
+   "value": "Ystävällinen kirjoittaminen"
+  },
+  {
+   "name": "aiMenuRegenerate",
+   "value": "Luo vastaus uudelleen"
+  },
+  {
+   "name": "aiMenuSeriousWriting",
+   "value": "Vakava kirjoittaminen"
+  },
+  {
+   "name": "aiMenuShorten",
+   "value": "Lyhennä"
+  },
+  {
+   "name": "aiPromptAnswer",
+   "value": "Selitä Euralle, miten voit saada apua tämän sähköpostin vastaamiseen."
+  },
+  {
+   "name": "aiPromptExample1",
+   "value": "kiitosviesti tervetuliaislahjasta"
+  },
+  {
+   "name": "aiPromptExample2",
+   "value": "sähköposti hotellivarauksen vahvistamiseksi"
+  },
+  {
+   "name": "aiPromptExample3",
+   "value": "kiitosviesti tapahtumakutsusta"
+  },
+  {
+   "name": "aiPromptExample4",
+   "value": "kutsu yritystapahtumaan"
+  },
+  {
+   "name": "aiPromptExample5",
+   "value": "sähköposti tärkeän asiakkaan tapaamisen pyytämiseksi"
+  },
+  {
+   "name": "aiPromptGenerationLoader",
+   "value": "Euria kirjoittaa…"
+  },
+  {
+   "name": "aiPromptPlaceholder",
+   "value": "Kerro Euralle, mitä haluat kirjoittaa. Esimerkiksi \"%s\"."
+  },
+  {
+   "name": "aiPromptTitle",
+   "value": "Euria"
+  },
+  {
+   "name": "aiPromptValidateButton",
+   "value": "Luo"
+  },
+  {
+   "name": "aiReplaceSubjectDescription",
+   "value": "Otsikosta tulee:\n\n%s"
+  },
+  {
+   "name": "aiReplaceSubjectTitle",
+   "value": "Korvataanko nykyinen otsikko Eurian ehdotuksella?"
+  },
+  {
+   "name": "aiReplacementDialogDescription",
+   "value": "Napsauttamalla \"Korvaa\" aiempi sisältö menetetään."
+  },
+  {
+   "name": "aiReplacementDialogPositiveButton",
+   "value": "Korvaa"
+  },
+  {
+   "name": "aiReplacementDialogTitle",
+   "value": "Korvataanko olemassa oleva sisältö?"
+  },
+  {
+   "name": "alertBlockedImagesDescription",
+   "value": "Turvallisuutesi vuoksi osa viestin sisällöstä on estetty."
+  },
+  {
+   "name": "alertBlockedImagesDisplayContent",
+   "value": "Näytä sisältö"
+  },
+  {
+   "name": "alertNotificationsDisabledButton",
+   "value": "Näytä asetukset"
+  },
+  {
+   "name": "alertNotificationsDisabledDescription",
+   "value": "Salli ilmoitukset Infomaniak Mailille **järjestelmäasetuksissa**, jotta saat ilmoituksen uusista viesteistä"
+  },
+  {
+   "name": "alertNotificationsDisabledTitle",
+   "value": "Ilmoitukset poistettu käytöstä"
+  },
+  {
+   "name": "alertSenderNoReply",
+   "value": "Huomio, tämän sähköpostin lähettäjä ei ilmeisesti halua vastausta."
+  },
+  {
+   "name": "appSecurityDescription",
+   "value": "Suojaa pääsy sovellukseesi ottamalla käyttöön puhelimesi lukitus."
+  },
+  {
+   "name": "applock_buttonUnlock",
+   "value": "Avaa lukitus"
+  },
+  {
+   "name": "applock_lockAppTitle",
+   "value": "Sovellus lukittu"
+  },
+  {
+   "name": "archiveFolder",
+   "value": "Arkisto"
+  },
+  {
+   "name": "askEuriaTitle",
+   "value": "Kysy Eurialta"
+  },
+  {
+   "name": "attachMailboxDescription1",
+   "value": "Jos sinulla on jo Infomaniak-sähköpostiosoite, kirjaudu nyt sisään"
+  },
+  {
+   "name": "attachMailboxDescription2",
+   "value": "Vain Infomaniak-sähköpostiosoitteet tuetaan"
+  },
+  {
+   "name": "attachMailboxInputHint",
+   "value": "Sähköpostiosoite"
+  },
+  {
+   "name": "attachMailboxPasswordInputHint",
+   "value": "Salasana"
+  },
+  {
+   "name": "attachMailboxTitle",
+   "value": "Lisää sähköpostiosoite"
+  },
+  {
+   "name": "attachmentActionFile",
+   "value": "Liitä tiedosto"
+  },
+  {
+   "name": "attachmentActionPhotoLibrary",
+   "value": "Lähetä valokuva kuvakirjastosta"
+  },
+  {
+   "name": "attachmentActionTitle",
+   "value": "Lisää liite"
+  },
+  {
+   "name": "attachmentFileLimitReached",
+   "value": "Tiedostot, jotka yrität lähettää, ylittävät 25 Mt:n liiterajan"
+  },
+  {
+   "name": "attachmentsReminderDescription",
+   "value": "Mainitsit liitteen, mutta tiedostoa ei ole lisätty. Lähetetäänkö silti?"
+  },
+  {
+   "name": "attachmentsReminderTitle",
+   "value": "Liite puuttuu"
+  },
+  {
+   "name": "attendeesListTitle",
+   "value": "Osallistujien luettelo (%d)"
+  },
+  {
+   "name": "bccTitle",
+   "value": "Piilokopio:"
+  },
+  {
+   "name": "blockAnExpeditorTitle",
+   "value": "Estä lähettäjä"
+  },
+  {
+   "name": "blockExpeditorTitle",
+   "value": "Estä %s"
+  },
+  {
+   "name": "blockMultipleExpeditorsTitle",
+   "value": "Estä %d lähettäjää"
+  },
+  {
+   "name": "buttonAccept",
+   "value": "Hyväksy"
+  },
+  {
+   "name": "buttonAccountDelete",
+   "value": "Poista tili"
+  },
+  {
+   "name": "buttonAccountLogOut",
+   "value": "Kirjaudu ulos"
+  },
+  {
+   "name": "buttonAccountSwitch",
+   "value": "Vaihda tiliä"
+  },
+  {
+   "name": "buttonActivate",
+   "value": "Ota käyttöön"
+  },
+  {
+   "name": "buttonAddAccount",
+   "value": "Lisää tili"
+  },
+  {
+   "name": "buttonAddEmailAddress",
+   "value": "Lisää sähköpostiosoite"
+  },
+  {
+   "name": "buttonAddReaction",
+   "value": "Lisää reaktio"
+  },
+  {
+   "name": "buttonAllReactions",
+   "value": "Kaikki"
+  },
+  {
+   "name": "buttonAttachMailbox",
+   "value": "Lisää tämä sähköpostiosoite"
+  },
+  {
+   "name": "buttonAttachment",
+   "value": "Lisää liite"
+  },
+  {
+   "name": "buttonAttendees",
+   "value": "Osallistujat"
+  },
+  {
+   "name": "buttonBackToApp",
+   "value": "Takaisin Mail-sovellukseen"
+  },
+  {
+   "name": "buttonBlockAnExpeditor",
+   "value": "Estä"
+  },
+  {
+   "name": "buttonBold",
+   "value": "Lihavoitu"
+  },
+  {
+   "name": "buttonCamera",
+   "value": "Ota valokuva"
+  },
+  {
+   "name": "buttonCancel",
+   "value": "Peruuta"
+  },
+  {
+   "name": "buttonCancelFormatting",
+   "value": "Peru muotoilu"
+  },
+  {
+   "name": "buttonCancelReminder",
+   "value": "Peruuta muistutus"
+  },
+  {
+   "name": "buttonClose",
+   "value": "Sulje"
+  },
+  {
+   "name": "buttonConfirm",
+   "value": "Vahvista"
+  },
+  {
+   "name": "buttonConfirmRestoreEmails",
+   "value": "Palauta"
+  },
+  {
+   "name": "buttonContinue",
+   "value": "Jatka"
+  },
+  {
+   "name": "buttonCopy",
+   "value": "Kopioi"
+  },
+  {
+   "name": "buttonCopyPassword",
+   "value": "Kopioi salasana"
+  },
+  {
+   "name": "buttonCreate",
+   "value": "Luo"
+  },
+  {
+   "name": "buttonCreateFolder",
+   "value": "Lisää kansio"
+  },
+  {
+   "name": "buttonCustomSchedule",
+   "value": "Mukautettu aikataulu"
+  },
+  {
+   "name": "buttonDownload",
+   "value": "Lataa"
+  },
+  {
+   "name": "buttonDownloadAll",
+   "value": "Lataa kaikki"
+  },
+  {
+   "name": "buttonEditText",
+   "value": "Muokkaa tekstiä"
+  },
+  {
+   "name": "buttonFeedback",
+   "value": "Palaute"
+  },
+  {
+   "name": "buttonFolders",
+   "value": "Kansiot"
+  },
+  {
+   "name": "buttonGoToSettings",
+   "value": "Siirry asetuksiin"
+  },
+  {
+   "name": "buttonHelp",
+   "value": "Ohje"
+  },
+  {
+   "name": "buttonHyperlink",
+   "value": "Lisää hyperlinkki"
+  },
+  {
+   "name": "buttonImDone",
+   "value": "Valmis"
+  },
+  {
+   "name": "buttonImportEmails",
+   "value": "Tuo sähköpostit"
+  },
+  {
+   "name": "buttonItalic",
+   "value": "Kursiivi"
+  },
+  {
+   "name": "buttonLater",
+   "value": "Myöhemmin"
+  },
+  {
+   "name": "buttonLoadMore",
+   "value": "Lataa lisää keskusteluja"
+  },
+  {
+   "name": "buttonLogInDifferentAccount",
+   "value": "Kirjaudu sisään toisella tilillä"
+  },
+  {
+   "name": "buttonLogin",
+   "value": "Kirjaudu sisään"
+  },
+  {
+   "name": "buttonMaybe",
+   "value": "Ehkä"
+  },
+  {
+   "name": "buttonModify",
+   "value": "Muokkaa"
+  },
+  {
+   "name": "buttonMore",
+   "value": "Lisää"
+  },
+  {
+   "name": "buttonMultiselect",
+   "value": "Valitse"
+  },
+  {
+   "name": "buttonNewMessage",
+   "value": "Uusi viesti"
+  },
+  {
+   "name": "buttonNewWindow",
+   "value": "Uusi ikkuna"
+  },
+  {
+   "name": "buttonNo",
+   "value": "Ei"
+  },
+  {
+   "name": "buttonOpenKdrive",
+   "value": "Avaa kDrivessa"
+  },
+  {
+   "name": "buttonOpenMyCalendar",
+   "value": "Avaa kalenterissani"
+  },
+  {
+   "name": "buttonRefuse",
+   "value": "Hylkää"
+  },
+  {
+   "name": "buttonReschedule",
+   "value": "Aikatauluta uudelleen"
+  },
+  {
+   "name": "buttonRestoreEmails",
+   "value": "Palauta sähköpostit"
+  },
+  {
+   "name": "buttonSee",
+   "value": "Katso"
+  },
+  {
+   "name": "buttonSelectAll",
+   "value": "Kaikki"
+  },
+  {
+   "name": "buttonSendWithDifferentAddress",
+   "value": "Lähetä toisella osoitteella"
+  },
+  {
+   "name": "buttonSetNow",
+   "value": "Aseta nyt"
+  },
+  {
+   "name": "buttonShare",
+   "value": "Jaa"
+  },
+  {
+   "name": "buttonShowOriginal",
+   "value": "Näytä alkuperäinen viesti"
+  },
+  {
+   "name": "buttonStart",
+   "value": "Aloita"
+  },
+  {
+   "name": "buttonStrikeThrough",
+   "value": "Yliviivaus"
+  },
+  {
+   "name": "buttonTextOptionsClose",
+   "value": "Sulje tekstin muotoilu"
+  },
+  {
+   "name": "buttonTextOptionsOpen",
+   "value": "Avaa tekstin muotoilu"
+  },
+  {
+   "name": "buttonTranslate",
+   "value": "Käännä"
+  },
+  {
+   "name": "buttonTry",
+   "value": "Kokeile"
+  },
+  {
+   "name": "buttonUnderline",
+   "value": "Alleviivaus"
+  },
+  {
+   "name": "buttonUnlock",
+   "value": "Avaa lukitus"
+  },
+  {
+   "name": "buttonUnorderedList",
+   "value": "Luettelomerkit"
+  },
+  {
+   "name": "buttonUnselectAll",
+   "value": "Ei mitään"
+  },
+  {
+   "name": "buttonUpdate",
+   "value": "Päivitä"
+  },
+  {
+   "name": "buttonUpgrade",
+   "value": "Päivitä"
+  },
+  {
+   "name": "buttonValid",
+   "value": "Vahvista"
+  },
+  {
+   "name": "buttonYes",
+   "value": "Kyllä"
+  },
+  {
+   "name": "calendarAllDayLong",
+   "value": "Koko päivä"
+  },
+  {
+   "name": "calendarNotInvited",
+   "value": "Et ole kutsuttu"
+  },
+  {
+   "name": "calendarOrganizerName",
+   "value": "%s (Järjestäjä)"
+  },
+  {
+   "name": "ccTitle",
+   "value": "Kopio:"
+  },
+  {
+   "name": "cc_addUrl",
+   "value": "Lisää URL-osoite"
+  },
+  {
+   "name": "cc_alertDescription",
+   "value": "Täytä kaikki pakolliset kentät (etunimi, sukunimi, sähköpostiosoite, puhelinnumero)."
+  },
+  {
+   "name": "cc_alertTitle",
+   "value": "Pakolliset kentät"
+  },
+  {
+   "name": "cc_buttonCreate",
+   "value": "Luo"
+  },
+  {
+   "name": "cc_buttonMore",
+   "value": "Lisää"
+  },
+  {
+   "name": "cc_company",
+   "value": "Yritys"
+  },
+  {
+   "name": "cc_contactCardOnBoardingDescription",
+   "value": "QR-koodisi skannataan yhdellä eleellä. Ystäväsi voivat lisätä sinut yhteystietoihinsa silmänräpäyksessä, riippumatta siitä, onko internetyhteyttä vai ei."
+  },
+  {
+   "name": "cc_contactCardOnBoardingFirstItem",
+   "value": "Kaikki tietosi QR-koodissa"
+  },
+  {
+   "name": "cc_contactCardOnBoardingSecondItem",
+   "value": "Vastaanottajalta ei vaadita käyttäjätiliä"
+  },
+  {
+   "name": "cc_contactCardOnBoardingStart",
+   "value": "Aloita"
+  },
+  {
+   "name": "cc_contactCardOnBoardingThirdItem",
+   "value": "Aina käytettävissä, myös offline-tilassa"
+  },
+  {
+   "name": "cc_contactCardOnBoardingTitle",
+   "value": "Luo oma käyntikorttisi"
+  },
+  {
+   "name": "cc_contactCardTitle",
+   "value": "Yhteystietokortti"
+  },
+  {
+   "name": "cc_continueButton",
+   "value": "Jatka"
+  },
+  {
+   "name": "cc_deleteAlertDescription",
+   "value": "Haluatko varmasti poistaa tähän tiliin liitetyn yhteystietokortin?"
+  },
+  {
+   "name": "cc_deleteAlertTitle",
+   "value": "Poista yhteystietokortti"
+  },
+  {
+   "name": "cc_deleteButton",
+   "value": "Poista"
+  },
+  {
+   "name": "cc_email",
+   "value": "Sähköposti"
+  },
+  {
+   "name": "cc_facebook",
+   "value": "Facebook"
+  },
+  {
+   "name": "cc_firstName",
+   "value": "Etunimi"
+  },
+  {
+   "name": "cc_generalInformation",
+   "value": "Yleistä tietoa"
+  },
+  {
+   "name": "cc_instagram",
+   "value": "Instagram"
+  },
+  {
+   "name": "cc_lastName",
+   "value": "Sukunimi"
+  },
+  {
+   "name": "cc_linkedIn",
+   "value": "LinkedIn"
+  },
+  {
+   "name": "cc_linksAndSocialNetwork",
+   "value": "Linkit ja sosiaalinen media"
+  },
+  {
+   "name": "cc_menuEdit",
+   "value": "Muokkaa"
+  },
+  {
+   "name": "cc_otherUrl",
+   "value": "Muu URL-osoite"
+  },
+  {
+   "name": "cc_phone",
+   "value": "Puhelin"
+  },
+  {
+   "name": "cc_qrCodeGenerationError",
+   "value": "QR-koodia ei voitu luoda"
+  },
+  {
+   "name": "cc_sharedButton",
+   "value": "Jaa"
+  },
+  {
+   "name": "cc_webSite",
+   "value": "Verkkosivusto"
+  },
+  {
+   "name": "cc_x",
+   "value": "X"
+  },
+  {
+   "name": "comingSoon",
+   "value": "Tulossa pian…"
+  },
+  {
+   "name": "commercialFolder",
+   "value": "Tarjoukset"
+  },
+  {
+   "name": "composeMailboxCurrentTitle",
+   "value": "Lähetä viesti osoitteella:"
+  },
+  {
+   "name": "composeMailboxSelectionTitle",
+   "value": "Valitse lähetysosoite:"
+  },
+  {
+   "name": "confirmLogoutDescription",
+   "value": "Haluatko varmasti kirjautua ulos tililtä %s?"
+  },
+  {
+   "name": "confirmLogoutTitle",
+   "value": "Kirjaudu ulos"
+  },
+  {
+   "name": "confirmationToBlockAnExpeditorText",
+   "value": "Kaikki tulevat viestit lähettäjältä %s siirretään roskapostikansioon."
+  },
+  {
+   "name": "confirmationToBlockMultipleExpeditorsText",
+   "value": "Kaikki tulevat viestit näiltä lähettäjiltä siirretään Roskaposti-kansioon."
+  },
+  {
+   "name": "contactActionAddToContacts",
+   "value": "Lisää yhteystietoihin"
+  },
+  {
+   "name": "contactActionCopyEmailAddress",
+   "value": "Kopioi sähköpostiosoite"
+  },
+  {
+   "name": "contactActionWriteEmail",
+   "value": "Kirjoita sähköposti"
+  },
+  {
+   "name": "contactMe",
+   "value": "Minä"
+  },
+  {
+   "name": "contactsSearch",
+   "value": "Yhteystiedot"
+  },
+  {
+   "name": "contentDescriptionButtonBack",
+   "value": "Takaisin"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteDraft",
+   "value": "Poista luonnos"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteHistory",
+   "value": "Poista historiatietue"
+  },
+  {
+   "name": "contentDescriptionButtonExpandAccountSelection",
+   "value": "Laajenna tilin valinta"
+  },
+  {
+   "name": "contentDescriptionButtonExpandCustomFolders",
+   "value": "Laajenna mukautetut kansiot"
+  },
+  {
+   "name": "contentDescriptionButtonExpandFolder",
+   "value": "Laajenna kansio %s"
+  },
+  {
+   "name": "contentDescriptionButtonExpandHeader",
+   "value": "Laajenna otsikko"
+  },
+  {
+   "name": "contentDescriptionButtonExpandRecipients",
+   "value": "Katso tiedot"
+  },
+  {
+   "name": "contentDescriptionButtonFilterSearch",
+   "value": "Suodata haku"
+  },
+  {
+   "name": "contentDescriptionButtonMenu",
+   "value": "Valikko"
+  },
+  {
+   "name": "contentDescriptionButtonNext",
+   "value": "Seuraava"
+  },
+  {
+   "name": "contentDescriptionButtonSelectSignature",
+   "value": "Valitse toinen allekirjoitus"
+  },
+  {
+   "name": "contentDescriptionButtonSettings",
+   "value": "Asetukset"
+  },
+  {
+   "name": "contentDescriptionButtonShowPassword",
+   "value": "Näytä salasana"
+  },
+  {
+   "name": "contentDescriptionButtonWarning",
+   "value": "Varoitus"
+  },
+  {
+   "name": "contentDescriptionContactAlreadyUsed",
+   "value": "Yhteystieto on jo käytetty vastaanottajana"
+  },
+  {
+   "name": "contentDescriptionIconAttachments",
+   "value": "Sisältää liitteitä"
+  },
+  {
+   "name": "contentDescriptionIconCalendar",
+   "value": "Sisältää kalenteritapahtuman"
+  },
+  {
+   "name": "contentDescriptionIconFavorite",
+   "value": "On suosikki"
+  },
+  {
+   "name": "contentDescriptionIconForward",
+   "value": "Välitetty"
+  },
+  {
+   "name": "contentDescriptionIconMention",
+   "value": "Sinut on mainittu."
+  },
+  {
+   "name": "contentDescriptionIconNewMail",
+   "value": "Uusi"
+  },
+  {
+   "name": "contentDescriptionIconReply",
+   "value": "Vastaus"
+  },
+  {
+   "name": "contentDescriptionIconStorage",
+   "value": "Tallennustilan tila"
+  },
+  {
+   "name": "contentDescriptionSelectedItem",
+   "value": "Valittu"
+  },
+  {
+   "name": "contentDescriptionUnreadPastille",
+   "value": "Tässä kansiossa on lukemattomia viestejä"
+  },
+  {
+   "name": "contentDescriptionUserAvatar",
+   "value": "Käyttäjän avatar"
+  },
+  {
+   "name": "contentDescriptionWarningIcon",
+   "value": "Varoitus"
+  },
+  {
+   "name": "core_anErrorHasOccurred",
+   "value": "Tapahtui virhe"
+  },
+  {
+   "name": "core_buttonCancel",
+   "value": "Peruuta"
+  },
+  {
+   "name": "core_buttonClose",
+   "value": "Sulje"
+  },
+  {
+   "name": "core_buttonCreateAccount",
+   "value": "Luo tili"
+  },
+  {
+   "name": "core_buttonLater",
+   "value": "Myöhemmin"
+  },
+  {
+   "name": "core_buttonLogin",
+   "value": "Kirjaudu"
+  },
+  {
+   "name": "core_buttonMaybe",
+   "value": "Ehkä"
+  },
+  {
+   "name": "core_buttonNext",
+   "value": "Seuraava"
+  },
+  {
+   "name": "core_buttonNo",
+   "value": "Ei"
+  },
+  {
+   "name": "core_buttonRetry",
+   "value": "Yritä uudelleen"
+  },
+  {
+   "name": "core_buttonSave",
+   "value": "Tallenna"
+  },
+  {
+   "name": "core_buttonUploadFromCamera",
+   "value": "Kamera"
+  },
+  {
+   "name": "core_buttonUploadFromFiles",
+   "value": "Selaa tiedostoja"
+  },
+  {
+   "name": "core_buttonUploadFromGallery",
+   "value": "Valokuva- ja videogalleria"
+  },
+  {
+   "name": "core_buttonYes",
+   "value": "Kyllä"
+  },
+  {
+   "name": "core_errorAppIntegrity",
+   "value": "Laitettasi ei tunnisteta turvalliseksi"
+  },
+  {
+   "name": "core_errorDownload",
+   "value": "Latausvirhe"
+  },
+  {
+   "name": "core_errorDownloadInsufficientSpace",
+   "value": "Ei voida ladata: Tilaa ei ole riittävästi"
+  },
+  {
+   "name": "core_errorLoginTitle",
+   "value": "Kirjautumisvirhe"
+  },
+  {
+   "name": "core_joinTheBetaButton",
+   "value": "Liity beta-ohjelmaan"
+  },
+  {
+   "name": "core_reviewAlertTitle",
+   "value": "Pidätkö %s:stä?"
+  },
+  {
+   "name": "core_themeDark",
+   "value": "Tumma"
+  },
+  {
+   "name": "core_themeLight",
+   "value": "Vaalea"
+  },
+  {
+   "name": "core_themeSystem",
+   "value": "Järjestelmä"
+  },
+  {
+   "name": "core_themeTitle",
+   "value": "Teema"
+  },
+  {
+   "name": "core_youHaveBeenDisconnectedLabel",
+   "value": "Sinut on kirjattu ulos"
+  },
+  {
+   "name": "createFolderName",
+   "value": "Kansion nimi"
+  },
+  {
+   "name": "datePickerTitle",
+   "value": "Valitse päivämäärä ja aika"
+  },
+  {
+   "name": "dateTitle",
+   "value": "Päivämäärä:"
+  },
+  {
+   "name": "deleteAccountWarning",
+   "value": "Tilisi poistaminen on lopullista. Et voi enää aktivoida tiliäsi uudelleen."
+  },
+  {
+   "name": "deleteFolderDialogDescription",
+   "value": "Kansion %s sisältö poistetaan pysyvästi ilman siirtämistä roskakoriin."
+  },
+  {
+   "name": "deleteFolderDialogTitle",
+   "value": "Poista kansio"
+  },
+  {
+   "name": "disabledFeatureFlagDescription",
+   "value": "Voit pian poistaa ik.me-sähköpostiosoitteesi rajoitukset\n(tallennustilaraja, mukautettu aikataulu, lähetys ja muut…)"
+  },
+  {
+   "name": "disabledFeatureFlagTitle",
+   "value": "Tarvitsetko lisää tallennustilaa ja ominaisuuksia?"
+  },
+  {
+   "name": "downloadAlertDescription",
+   "value": "Lataus voi kestää jonkin aikaa."
+  },
+  {
+   "name": "draftFolder",
+   "value": "Luonnokset"
+  },
+  {
+   "name": "draftPrefix",
+   "value": "(Luonnos)"
+  },
+  {
+   "name": "editSendDescription",
+   "value": "Tämä viesti siirretään luonnoksiisi lähetettäväksi milloin haluat."
+  },
+  {
+   "name": "editSendTitle",
+   "value": "Muokkaa lähetystä"
+  },
+  {
+   "name": "emailWithoutSubjectDescription",
+   "value": "Olet lähettämässä viestiä ilman aihetta. Haluatko jatkaa?"
+  },
+  {
+   "name": "emailWithoutSubjectTitle",
+   "value": "Tyhjä aihe"
+  },
+  {
+   "name": "emojiPickerCategoryActivities",
+   "value": "Aktiviteetit"
+  },
+  {
+   "name": "emojiPickerCategoryAnimalsAndNature",
+   "value": "Eläimet ja luonto"
+  },
+  {
+   "name": "emojiPickerCategoryFlags",
+   "value": "Liput"
+  },
+  {
+   "name": "emojiPickerCategoryFoodAndDrink",
+   "value": "Ruoka ja juomat"
+  },
+  {
+   "name": "emojiPickerCategoryObjects",
+   "value": "Esineet"
+  },
+  {
+   "name": "emojiPickerCategoryPeopleAndBody",
+   "value": "Ihmiset ja keho"
+  },
+  {
+   "name": "emojiPickerCategoryRecentlyUsed",
+   "value": "Äskettäin käytetyt"
+  },
+  {
+   "name": "emojiPickerCategorySmileysAndEmotion",
+   "value": "Hymiöt ja tunteet"
+  },
+  {
+   "name": "emojiPickerCategorySymbols",
+   "value": "Symbolit"
+  },
+  {
+   "name": "emojiPickerCategoryTravelAndPlaces",
+   "value": "Matkailu ja paikat"
+  },
+  {
+   "name": "emojiPickerResultsTitle",
+   "value": "Tulokset"
+  },
+  {
+   "name": "emptyStateFolderDescription",
+   "value": "Täällä ei ole mitään nähtävää."
+  },
+  {
+   "name": "emptyStateFolderTitle",
+   "value": "Tämä kansio on tyhjä"
+  },
+  {
+   "name": "emptyStateHistoryDescription",
+   "value": "Hae yhteystiedon tai avainsanojen perusteella"
+  },
+  {
+   "name": "emptyStateInboxDescription",
+   "value": "Kirjoita uusi sähköposti napsauttamalla \"Uusi viesti\" oikeassa alakulmassa."
+  },
+  {
+   "name": "emptyStateInboxTitle",
+   "value": "Sinulla ei ole sähköposteja"
+  },
+  {
+   "name": "emptyStateNetworkDescription",
+   "value": "Tarkista yhteytesi tai muodosta Internet-yhteys tarkistaaksesi sähköpostisi."
+  },
+  {
+   "name": "emptyStateNetworkTitle",
+   "value": "Et ole yhteydessä Internetiin"
+  },
+  {
+   "name": "emptyStateSearchDescription",
+   "value": "Emme löytäneet hakusi vastaavia sähköposteja."
+  },
+  {
+   "name": "emptyStateSearchTitle",
+   "value": "Ei tuloksia"
+  },
+  {
+   "name": "emptyStateTrashDescription",
+   "value": "Siirrä viestit roskakoriin. Ne poistetaan pysyvästi 30 päivän kuluttua."
+  },
+  {
+   "name": "emptyStateTrashTitle",
+   "value": "Roskakori on tyhjä"
+  },
+  {
+   "name": "enableFilterButton",
+   "value": "Ota suodatin käyttöön"
+  },
+  {
+   "name": "encryptedButtonSeeConcernedRecipients",
+   "value": "Katso asianomaiset vastaanottajat"
+  },
+  {
+   "name": "encryptedMessageAddPasswordButton",
+   "value": "Suojaa salasanalla"
+  },
+  {
+   "name": "encryptedMessageAddPasswordInformation",
+   "value": "Salasana vaaditaan vain Infomaniaxin ulkopuolisille vastaanottajille. Heille viesti vanhenee 30 päivän kuluttua lähetyksestä."
+  },
+  {
+   "name": "encryptedMessageDisableEncryptionButton",
+   "value": "Poista salaus käytöstä"
+  },
+  {
+   "name": "encryptedMessageHeader",
+   "value": "Tämä viesti on salattu."
+  },
+  {
+   "name": "encryptedMessageHeaderPasswordExpiryDate",
+   "value": "Tämä viesti on salattu ja vanhenee %s vain vastaanottajille, jotka eivät voi hyötyä automaattisesta salauksesta."
+  },
+  {
+   "name": "encryptedMessagePasswordConcernedUserTitle",
+   "value": "Asianomaiset vastaanottajat"
+  },
+  {
+   "name": "encryptedMessagePasswordLabel",
+   "value": "Jaa tämä salasana yksityisviestillä. Et voi kopioida sitä enää lähetyksen jälkeen."
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionActivated",
+   "value": "Salaus on aktivoitu"
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionDisabled",
+   "value": "Salaus on poistettu käytöstä"
+  },
+  {
+   "name": "encryptedMessageSnackbarProtectAction",
+   "value": "Suojaa"
+  },
+  {
+   "name": "encryptedMessageSnackbarScheduledUnavailable",
+   "value": "Ajastettu lähetys ei ole käytettävissä salatuille viesteille"
+  },
+  {
+   "name": "encryptedMessageUpdatePasswordButton",
+   "value": "Muuta salasanaa"
+  },
+  {
+   "name": "encryptedPasswordProtectionTitle",
+   "value": "Salasanasuojaus"
+  },
+  {
+   "name": "encryptedProtectionAdDescription",
+   "value": "Suojaa viestisi luvattomalta käytöltä Infomaniaxin salauksella."
+  },
+  {
+   "name": "encryptedProtectionAdDescription1",
+   "value": "Viestin aihe pysyy näkyvissä, mutta sisältö on täysin suojattu."
+  },
+  {
+   "name": "encryptedProtectionAdDescription2",
+   "value": "Salasana vaaditaan Infomaniaxin ulkopuolisille vastaanottajille."
+  },
+  {
+   "name": "encryptedProtectionAdTitle",
+   "value": "Salaa luottamukselliset viestisi"
+  },
+  {
+   "name": "encryptedRecipientRequiringPasswordTitle",
+   "value": "Vastaanottajat salasanalla (%d)"
+  },
+  {
+   "name": "encryptedStatePanelEnable",
+   "value": "Viestisi on suojattu."
+  },
+  {
+   "name": "encryptedStatePanelIncomplete",
+   "value": "Salasana vaaditaan lähetyksen viimeistelemiseksi."
+  },
+  {
+   "name": "encryptedStatePanelStatePartialLabel",
+   "value": "Osittainen"
+  },
+  {
+   "name": "encryptedStatePanelTitle",
+   "value": "Salaus"
+  },
+  {
+   "name": "enterPasswordTitle",
+   "value": "Anna salasana"
+  },
+  {
+   "name": "errorAlreadyLinkedMailbox",
+   "value": "Tämä sähköpostiosoite on jo liitetty tiliisi"
+  },
+  {
+   "name": "errorAtLeastOneRecipient",
+   "value": "Vähintään yksi vastaanottaja vaaditaan"
+  },
+  {
+   "name": "errorAttachmentNotFound",
+   "value": "Liitettä ei löydy"
+  },
+  {
+   "name": "errorCalendarChoiceCouldNotBeSent",
+   "value": "Vastauksesi lähettämisessä tapahtui virhe"
+  },
+  {
+   "name": "errorCancelAttachmentsUploadInProgress",
+   "value": "Joitakin liitteitä tuodaan vielä. Jos suljet näkymän, liitteet menetetään."
+  },
+  {
+   "name": "errorDraftNotFound",
+   "value": "Luonnosta ei löydy"
+  },
+  {
+   "name": "errorEditScheduledMessage",
+   "value": "Ajastettua tai lähetettyä viestiä ei voi muokata"
+  },
+  {
+   "name": "errorEmojiReactionAlreadyUsed",
+   "value": "Olet jo reagoinut tällä reaktiolla"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedDraft",
+   "value": "Et voi reagoida luonnokseen"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedScheduledDraft",
+   "value": "Et voi reagoida ajastettuun sähköpostiin"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedSpam",
+   "value": "Et voi reagoida roskapostiksi merkittyyn sähköpostiin"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedTrash",
+   "value": "Et voi reagoida roskakorissa olevaan sähköpostiin"
+  },
+  {
+   "name": "errorEmojiReactionMaxReactionReached",
+   "value": "Olet saavuttanut reaktioiden enimmäismäärän tälle sähköpostille"
+  },
+  {
+   "name": "errorEmojiReactionMaxRecipient",
+   "value": "Et voi reagoida sähköpostiin, jossa on yli 20 vastaanottajaa"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyEncrypted",
+   "value": "Et voi reagoida salattuun sähköpostiin"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotAllowed",
+   "value": "Et voi reagoida tähän viestityyppiin"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotValid",
+   "value": "Et voi reagoida tähän sähköpostiin"
+  },
+  {
+   "name": "errorEmojiReactionRecipientNotAllowed",
+   "value": "Vain vastaanottajat ja lähettäjät voivat reagoida tähän sähköpostiin"
+  },
+  {
+   "name": "errorEventCouldNotBeOpenedInMyCalendar",
+   "value": "Tapahtumaa avattaessa Infomaniak Calendarissa tapahtui virhe"
+  },
+  {
+   "name": "errorFolderDoesNotExist",
+   "value": "Kansiota ei ole olemassa"
+  },
+  {
+   "name": "errorFolderNotFound",
+   "value": "Kansiota ei löytynyt"
+  },
+  {
+   "name": "errorInvalidAttachment",
+   "value": "Virheellinen liite"
+  },
+  {
+   "name": "errorInvalidCredentials",
+   "value": "Virheellinen sähköposti tai salasana"
+  },
+  {
+   "name": "errorInvalidEmailAddress",
+   "value": "Virheellinen sähköpostiosoite"
+  },
+  {
+   "name": "errorLoadingMessage",
+   "value": "Tätä viestiä ei voitu ladata palvelimelta."
+  },
+  {
+   "name": "errorLoginDescription",
+   "value": "Yhteyden muodostaminen epäonnistui."
+  },
+  {
+   "name": "errorMailboxLocked",
+   "value": "Tämä sähköpostilaatikko on lukittu"
+  },
+  {
+   "name": "errorMailboxUnavailable",
+   "value": "Tämä sähköpostiosoite ei ole käytettävissä"
+  },
+  {
+   "name": "errorMaxNumberOfScheduledSnoozeReached",
+   "value": "Olet saavuttanut ajastettujen torkkujen enimmäismäärän"
+  },
+  {
+   "name": "errorMessageCannotBeSnoozed",
+   "value": "Tätä viestiä ei voi laittaa torkkuun"
+  },
+  {
+   "name": "errorMessageNotFound",
+   "value": "Viestiä ei löytynyt"
+  },
+  {
+   "name": "errorMessageNotSnoozed",
+   "value": "Tämä viesti ei ole torkussa"
+  },
+  {
+   "name": "errorMessageSnoozeAlreadyScheduled",
+   "value": "Tälle viestille on jo ajastettu torkku"
+  },
+  {
+   "name": "errorMoveDestinationNotFound",
+   "value": "Kohdekansiota ei ole olemassa"
+  },
+  {
+   "name": "errorNewFolderAlreadyExists",
+   "value": "Kansio on jo olemassa"
+  },
+  {
+   "name": "errorNewFolderInvalidCharacter",
+   "value": "Kansion nimi sisältää virheellisiä merkkejä"
+  },
+  {
+   "name": "errorNewFolderNameTooLong",
+   "value": "Kansion nimi ei saa ylittää 255 merkkiä"
+  },
+  {
+   "name": "errorRefusedRecipients",
+   "value": "Palvelin hylkää kaikki vastaanottajat"
+  },
+  {
+   "name": "errorRefusedSender",
+   "value": "Palvelin hylkää lähettäjän"
+  },
+  {
+   "name": "errorScheduleDelayTooShort",
+   "value": "Et voi ajastaa sähköpostia vähemmän kuin %d minuutin päähän"
+  },
+  {
+   "name": "errorScheduledSnoozeDelayTooShort",
+   "value": "Sähköpostin torkkuajan vähimmäisaika on %d minuuttia"
+  },
+  {
+   "name": "errorSendLimitExceeded",
+   "value": "Lähetysraja saavutettu"
+  },
+  {
+   "name": "errorTooManyRecipients",
+   "value": "Liian monta vastaanottajaa"
+  },
+  {
+   "name": "errorUnableToCreateFolder",
+   "value": "Kansiota ei voitu luoda"
+  },
+  {
+   "name": "errorUnableToFlushFolder",
+   "value": "Kansiota ei voi tyhjentää"
+  },
+  {
+   "name": "errorUnknown",
+   "value": "Tuntematon virhe"
+  },
+  {
+   "name": "euriaTranslateMessage",
+   "value": "Euria kääntää viestisi…"
+  },
+  {
+   "name": "expandMessage",
+   "value": "Näytä viesti"
+  },
+  {
+   "name": "expeditorAuthenticationDescription",
+   "value": "Lähettäjän alkuperä on vahvistettu."
+  },
+  {
+   "name": "externalDialogConfirmButton",
+   "value": "Ymmärrän"
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor",
+   "value": "Lähettäjä %s ei ole organisaatiosi tai yhteystietojesi jäsen. Ole varovainen, jos jaat arkaluonteista tietoa."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural",
+   "value": "Jotkut lähettäjät eivät ole organisaatiosi tai yhteystietojesi jäseniä. Ole varovainen, jos jaat arkaluonteista tietoa."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient",
+   "value": "Vastaanottaja %s ei ole organisaatiosi tai yhteystietojesi jäsen. Ole varovainen, jos jaat arkaluonteista tietoa."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural",
+   "value": "Jotkut vastaanottajat eivät ole organisaatiosi tai yhteystietojesi jäseniä. Ole varovainen, jos jaat arkaluonteista tietoa."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogTitleExpeditor",
+   "value": "Ulkoinen lähettäjä"
+  },
+  {
+   "name": "externalDialogTitleRecipient",
+   "value": "Ulkoinen vastaanottaja"
+  },
+  {
+   "name": "externalTag",
+   "value": "Ulkoinen"
+  },
+  {
+   "name": "failToOpenDraft",
+   "value": "Luonnoksen avaaminen epäonnistui"
+  },
+  {
+   "name": "faqUrl",
+   "value": "https://www.infomaniak.com/en/support/faq/admin2/email-service"
+  },
+  {
+   "name": "favoritesFolder",
+   "value": "Suosikit"
+  },
+  {
+   "name": "filterFocusAllowedMailboxesTitle",
+   "value": "Sallitut postilaatikot"
+  },
+  {
+   "name": "filterFocusDescription",
+   "value": "Salli ilmoitukset valituille postilaatikoille."
+  },
+  {
+   "name": "filterFocusTitle",
+   "value": "Suodata postilaatikoita"
+  },
+  {
+   "name": "fromTitle",
+   "value": "Lähettäjä:"
+  },
+  {
+   "name": "genericMessageTranslated",
+   "value": "Viesti käännetty"
+  },
+  {
+   "name": "groupContactsTitle",
+   "value": "Ryhmä: %s"
+  },
+  {
+   "name": "helpChatbot",
+   "value": "Chatbot"
+  },
+  {
+   "name": "helpFAQ",
+   "value": "UKK"
+  },
+  {
+   "name": "helpSubtitle",
+   "value": "Avuksesi"
+  },
+  {
+   "name": "ial_buttonCreateAccount",
+   "value": "Luo tili"
+  },
+  {
+   "name": "ial_buttonLogin",
+   "value": "Kirjaudu"
+  },
+  {
+   "name": "ial_buttonStart",
+   "value": "Aloita"
+  },
+  {
+   "name": "ial_buttonUseOtherAccount",
+   "value": "Käytä toista tiliä"
+  },
+  {
+   "name": "ial_crossAppLoginAccountsLoaderTitle",
+   "value": "Noudetaan tilejäsi…"
+  },
+  {
+   "name": "ial_selectAccountPanelTitle",
+   "value": "Valitse yksi tai useampi tili"
+  },
+  {
+   "name": "ial_selectSingleAccountPanelTitle",
+   "value": "Valitse yksi tili"
+  },
+  {
+   "name": "inboxFolder",
+   "value": "Saapuneet"
+  },
+  {
+   "name": "kSuiteProQuotasAlertDescription",
+   "value": "Mail-tallennustilasi on melkein täynnä. Päivitä rajattomaan tallennustilaan ja avaa uusia ominaisuuksia."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullDescription",
+   "value": "Mail-tallennustilasi on täynnä. Päivitä rajattomaan tallennustilaan ja avaa uusia ominaisuuksia."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullTitle",
+   "value": "Mail-tallennustilasi on täynnä"
+  },
+  {
+   "name": "ks_kSuiteBusinessKChatLabel",
+   "value": "kChat: jaetut kanavat, rajoittamaton integraatio muiden sovellusten kanssa"
+  },
+  {
+   "name": "ks_kSuiteBusinessKDriveLabel",
+   "value": "kDrive: sisällön haku, laajennettu versiohistoria"
+  },
+  {
+   "name": "ks_kSuiteBusinessMicrosoftLabel",
+   "value": "Microsoft Office Online -integraatio"
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferDescription",
+   "value": "Optimoi vaihtosi ja rakenna yhteistyötä koko organisaatiosi läpi."
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferTitle",
+   "value": "Hanki vaikutus ja hallinta yritystarjouksella"
+  },
+  {
+   "name": "ks_kSuiteBusinessSecurityLabel",
+   "value": "Turvallisuus: SSO-kirjautuminen, PC-varmuuskopio jne."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseFunctionalityLabel",
+   "value": "Edistyneet ominaisuudet: Premium-tuki, Mukautettu brändäys jne."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKChatLabel",
+   "value": "kChat: 200 ulkoista käyttäjää, jopa 1000 julkista/yksityistä kanavaa"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKDriveLabel",
+   "value": "kDrive: 365 päivän tiedostoversioiden säilytys"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferDescription",
+   "value": "Turvallinen yhteistyöympäristö jopa vaativimmille tiimeille."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferTitle",
+   "value": "Turvaa, keskitä, hallitse yritystarjouksella"
+  },
+  {
+   "name": "ks_kSuiteGetProDescription",
+   "value": "Luo ja tee yhteistyötä ilman rajoituksia"
+  },
+  {
+   "name": "ks_kSuiteGetProTitle",
+   "value": "Hanki kSuite"
+  },
+  {
+   "name": "ks_kSuiteMoreLabel",
+   "value": "Ja paljon, paljon muuta!"
+  },
+  {
+   "name": "ks_kSuiteStandardEuriaLabel",
+   "value": "Euria: videolähetysten litterointi, kuvien luominen jne."
+  },
+  {
+   "name": "ks_kSuiteStandardKChatLabel",
+   "value": "kChat: rajoittamaton viestihistoria, enemmän kanavia jne."
+  },
+  {
+   "name": "ks_kSuiteStandardMailLabel",
+   "value": "Mail: rajoittamaton sähköpostitallennus, ajastetut lähetykset jne."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferDescription",
+   "value": "Anna tiimillesi olennaiset työkalut tehokkaaseen päivittäiseen yhteistyöhön."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferTitle",
+   "value": "Siirry vaiheeseen standarditarjouksella"
+  },
+  {
+   "name": "ks_kSuiteStorageLabel",
+   "value": "%s kDrive- ja kChat-pilvitallennustilaa käyttäjää kohti"
+  },
+  {
+   "name": "ks_kSuiteUpgradeButton",
+   "value": "KEHITY"
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetails",
+   "value": "Tarjouksen päivittämiseksi käytä verkkokäyttöliittymää."
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetailsContactAdmin",
+   "value": "Ota yhteyttä järjestelmänvalvojaasi tarjouksen päivittämiseksi."
+  },
+  {
+   "name": "lastEventOccurrence",
+   "value": "Toistuva tapahtuma, viimeinen esiintyminen"
+  },
+  {
+   "name": "lastSelectedSchedule",
+   "value": "Viimeksi valittu aikataulu"
+  },
+  {
+   "name": "laterThisMorning",
+   "value": "Myöhemmin tänä aamuna"
+  },
+  {
+   "name": "loadingText",
+   "value": "Ladataan…"
+  },
+  {
+   "name": "lockAppTitle",
+   "value": "Sovellus lukittu"
+  },
+  {
+   "name": "lockedMailboxBottomSheetDescription",
+   "value": "Pääsy sähköpostilaatikkoosi on tällä hetkellä estetty.\nLisätietoja saat UKK:sta."
+  },
+  {
+   "name": "lockedMailboxBottomSheetTitle",
+   "value": "Sähköpostilaatikko %s on estetty"
+  },
+  {
+   "name": "lockedMailboxViewDescription",
+   "value": "Lisätietoja:"
+  },
+  {
+   "name": "lockedMailboxViewTitle",
+   "value": "Jotkin sähköpostilaatikot ovat estettyjä"
+  },
+  {
+   "name": "macUsageDisclaimerTitle",
+   "value": "Tämä sovellus toimii macOS:ssä, mutta se on optimoitu mobiili- ja tablettikäyttöön."
+  },
+  {
+   "name": "mailPremiumUpgradeDescription",
+   "value": "Hanki lisää tallennustilaa ja uusia ominaisuuksia sähköpostiosoitteellasi."
+  },
+  {
+   "name": "mailPremiumUpgradeDetails",
+   "value": "Saadaksesi Premium-edut, muokkaa tarjousta web-käyttöliittymästäsi."
+  },
+  {
+   "name": "mailPremiumUpgradeTitle",
+   "value": "Siirry seuraavalle tasolle Premium-suunnitelmalla"
+  },
+  {
+   "name": "manageSignatures",
+   "value": "Hallinnoi allekirjoituksiani"
+  },
+  {
+   "name": "menuDrawerAdvancedActions",
+   "value": "Edistyneet toiminnot"
+  },
+  {
+   "name": "menuDrawerMailboxStorage",
+   "value": "%1$s / %2$s käytetty"
+  },
+  {
+   "name": "messageComesFromDiscussionList",
+   "value": "Tämä viesti tulee keskustelulistalta."
+  },
+  {
+   "name": "messageDetailsDateAt",
+   "value": "%1$s klo %2$s"
+  },
+  {
+   "name": "messageDetailsYesterday",
+   "value": "Eilen"
+  },
+  {
+   "name": "messageForwardHeader",
+   "value": "Välitetty viesti"
+  },
+  {
+   "name": "messageHideQuotedText",
+   "value": "Piilota keskustelu"
+  },
+  {
+   "name": "messageIsDraftOption",
+   "value": "Luonnos"
+  },
+  {
+   "name": "messageIsSending",
+   "value": "Lähetetään…"
+  },
+  {
+   "name": "messageIsSpamBecauseSenderIsBlocked",
+   "value": "Tämä viesti näkyy roskapostikansiossa, koska %s on estettyjen lähettäjien listalla."
+  },
+  {
+   "name": "messageIsSpamShouldActivateFilter",
+   "value": "Tämä viesti katsotaan roskapostiksi. Turvallisuutesi vuoksi suosittelemme roskapostisuodattimen aktivointia."
+  },
+  {
+   "name": "messageIsSpamShouldMoveToSpam",
+   "value": "Tämä viesti katsotaan roskapostiksi. Suosittelemme siirtämään sen \"Roskaposti\"-kansioon."
+  },
+  {
+   "name": "messageMenuTitle",
+   "value": "Viesti"
+  },
+  {
+   "name": "messageReplyHeader",
+   "value": "%1$s, %2$s kirjoitti:"
+  },
+  {
+   "name": "messageShowQuotedText",
+   "value": "Näytä keskustelu"
+  },
+  {
+   "name": "messageSummary",
+   "value": "Viestin yhteenveto"
+  },
+  {
+   "name": "messageSummaryErrorRetry",
+   "value": "Euria ei voinut tehdä yhteenvetoa tästä viestistä. Yritä uudelleen."
+  },
+  {
+   "name": "messageSummaryLoading",
+   "value": "Viestin yhteenveto…"
+  },
+  {
+   "name": "messageTranslateErrorRetry",
+   "value": "Euria ei voinut kääntää tätä viestiä. Yritä uudelleen."
+  },
+  {
+   "name": "messageTranslatedTitle",
+   "value": "Käännetty %s"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionButton",
+   "value": "Hallitse tilaustani"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionLabel",
+   "value": "Tilauksen peruuttamiseksi tai tiheyden muuttamiseksi siirry Apple Store -asetuksiisi."
+  },
+  {
+   "name": "mks_myKSuiteDashboardDataUnlimited",
+   "value": "Rajoittamaton"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeMailLabel",
+   "value": "Ilmainen sähköpostiosoite eliniäksi"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialButton",
+   "value": "Aloita ilmainen kokeilu"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialDescription",
+   "value": "Saa lisää toimintoja ja tallennustilaa my kSuite+:lla"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialTitle",
+   "value": "30 päivää ilmaiseksi"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityCustomReminders",
+   "value": "Mukauta saatavilla olevia aikoja muistutuksille ja ajastetuille lähetyksille"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityLimit",
+   "value": "Rajoitetut päivittäiset lähetykset"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityMailAndDrive",
+   "value": "Tallennustila Mailille ja kDrivelle"
+  },
+  {
+   "name": "mks_myKSuiteDashboardLimitedFunctionalityLabel",
+   "value": "Rajoitetut toiminnot"
+  },
+  {
+   "name": "mks_myKSuiteDashboardPaymentMethod",
+   "value": "Maksutapa"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTitle",
+   "value": "Tilaukseni"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTrialPeriod",
+   "value": "Kokeilujakso"
+  },
+  {
+   "name": "mks_myKSuiteDashboardUntil",
+   "value": "%s asti"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionButton",
+   "value": "Hallitse tilaustani"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionDescription",
+   "value": "Voit hallita tai perua tilauksesi kirjautumalla kSuite-verkkokäyttöliittymään"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeBenefitsTitle",
+   "value": "ETUSI"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDescription",
+   "value": "Enemmän tilaa, enemmän mahdollisuuksia ja enemmän joustavuutta siihen, mitä rakastat."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDetails",
+   "value": "Mukauta tarjousta saadaksesi my kSuite+:n verkkokäyttöliittymästäsi."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDriveLabel",
+   "value": "1 tai 6 TB valokuvillesi, asiakirjoillesi ja tiedostoillesi"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDropboxLabel",
+   "value": "Pudotuslaatikot, PDF-muokkaus…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeLabel",
+   "value": "Ja vielä enemmän!"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeRedirectLabel",
+   "value": "Uudelleenohjaukset, mukautetut muistutukset…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeTitle",
+   "value": "Anna ideoillesi enemmän tilaa"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeUnlimitedMailLabel",
+   "value": "Rajoittamaton sähköpostitallennus ja lähetys"
+  },
+  {
+   "name": "mondayAfternoon",
+   "value": "Maanantai-iltapäivä"
+  },
+  {
+   "name": "mondayMorning",
+   "value": "Maanantaiaamu"
+  },
+  {
+   "name": "moreInfo",
+   "value": "Lisätietoja"
+  },
+  {
+   "name": "moveInSpamButton",
+   "value": "Siirrä roskapostiin"
+  },
+  {
+   "name": "myKSuiteQuotasAlertDescription",
+   "value": "Kun olet saavuttanut tämän rajan, et voi enää lähettää tai vastaanottaa viestejä. Vapauta tilaa tai päivitä my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullDescription",
+   "value": "Vapauta tilaa tai päivitä my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullTitle",
+   "value": "Viestien vastaanotto ja lähetys estetty"
+  },
+  {
+   "name": "myKSuiteQuotasAlertTitle",
+   "value": "Tallennustilaraja lähestyy"
+  },
+  {
+   "name": "myKSuiteSpaceFullAlert",
+   "value": "Tallennustila ei riitä tämän toiminnon suorittamiseen."
+  },
+  {
+   "name": "myKSuiteSubscriptionTitle",
+   "value": "Tilaukseni"
+  },
+  {
+   "name": "newAccountDescription",
+   "value": "Kommunikoi ja tallenna asiakirjasi ja valokuvasi mainoksettoman ja yksityisyyttäsi kunnioittavan ekosysteemin sisällä"
+  },
+  {
+   "name": "newAccountStorageDrive",
+   "value": "15 Gt kDrive-tallennustilaa"
+  },
+  {
+   "name": "newAccountStorageMail",
+   "value": "20 Gt ilmaista sähköpostitilaa"
+  },
+  {
+   "name": "newAccountTitle",
+   "value": "Luo ilmainen sähköpostiosoitteesi eliniäksi"
+  },
+  {
+   "name": "newFolderDialogHint",
+   "value": "Kansion nimi"
+  },
+  {
+   "name": "newFolderDialogMovePositiveButton",
+   "value": "Luo ja siirrä"
+  },
+  {
+   "name": "newFolderDialogTitle",
+   "value": "Uusi kansio"
+  },
+  {
+   "name": "newMessagePlaceholderTitle",
+   "value": "Kirjoita viestisi"
+  },
+  {
+   "name": "nextEventOccurrence",
+   "value": "Toistuva tapahtuma, seuraava esiintyminen"
+  },
+  {
+   "name": "nextMonday",
+   "value": "Ensi maanantai"
+  },
+  {
+   "name": "noBodyDescription",
+   "value": "Tämä viesti on tyhjä."
+  },
+  {
+   "name": "noConnection",
+   "value": "Ei yhteyttä"
+  },
+  {
+   "name": "noConversationSelected",
+   "value": "Ei keskustelua valittuna kohteessa %s"
+  },
+  {
+   "name": "noFolderTitle",
+   "value": "Sinulla ei ole vielä kansiota…"
+  },
+  {
+   "name": "noMailboxDescription",
+   "value": "Sinulla ei ole sähköpostiosoitetta liitettynä Infomaniak-tiliisi."
+  },
+  {
+   "name": "noMailboxTitle",
+   "value": "Ei sähköpostiosoitetta liitettynä tähän tiliin"
+  },
+  {
+   "name": "noNetwork",
+   "value": "Ei Internet-yhteyttä"
+  },
+  {
+   "name": "noSubjectTitle",
+   "value": "(ei aihetta)"
+  },
+  {
+   "name": "noUpdatedAt",
+   "value": "Ei päivitetty"
+  },
+  {
+   "name": "notification2faApproval",
+   "value": "Vahvista kirjautuminen"
+  },
+  {
+   "name": "notificationGeneralChannelName",
+   "value": "Yleiset ilmoitukset"
+  },
+  {
+   "name": "notificationNewEmail",
+   "value": "Saatat olla saanut uusia viestejä"
+  },
+  {
+   "name": "notificationTitle2faApproval",
+   "value": "Infomaniak Mail"
+  },
+  {
+   "name": "notificationTitleArchive",
+   "value": "Arkistoitu"
+  },
+  {
+   "name": "notificationTitleCouldNotSaveDraft",
+   "value": "Luonnosta ei voitu tallentaa"
+  },
+  {
+   "name": "notificationTitleCouldNotSendDraft",
+   "value": "Sähköpostia ei voitu lähettää"
+  },
+  {
+   "name": "notificationTitleDelete",
+   "value": "Poistettu"
+  },
+  {
+   "name": "onBoardingContactsDescription",
+   "value": "Tämä käyttöoikeus mahdollistaa helpon yhteydenoton yhteystietoihisi Infomaniak Mailista.\nKunnioitamme yksityisyyttäsi, eikä yhteystietojasi käytetä muihin tarkoituksiin."
+  },
+  {
+   "name": "onBoardingContactsTitle",
+   "value": "Kirjoita helposti yhteystietoihisi"
+  },
+  {
+   "name": "onBoardingDescription2",
+   "value": "Hallitse sähköpostiasi ilman mainoksia ja yksityisyyttäsi kunnioittaen."
+  },
+  {
+   "name": "onBoardingDescription3",
+   "value": "Arkistoi, poista tai merkitse viestejä lukemattomiksi yhdellä pyyhkäisyllä."
+  },
+  {
+   "name": "onBoardingDescription4",
+   "value": "Käytä kaikkia Infomaniak Mailin ominaisuuksia heti."
+  },
+  {
+   "name": "onBoardingNotificationsDescription",
+   "value": "Aktivoi ilmoitukset vastaanottaaksesi hälytyksiä uusista viesteistä reaaliaikaisesti."
+  },
+  {
+   "name": "onBoardingNotificationsTitle",
+   "value": "Pysy ajan tasalla ilmoitusten avulla"
+  },
+  {
+   "name": "onBoardingTitle1",
+   "value": "Tervetuloa Infomaniak Mailiin"
+  },
+  {
+   "name": "onBoardingTitle2",
+   "value": "Hallitse sähköpostiasi helposti"
+  },
+  {
+   "name": "onBoardingTitle3",
+   "value": "Paina viestiä muutaman sekunnin ajan valitaksesi useita viestejä"
+  },
+  {
+   "name": "onBoardingTitle4",
+   "value": "Aloita!"
+  },
+  {
+   "name": "organizationName",
+   "value": "Organisaatio: %s"
+  },
+  {
+   "name": "otherOrganisation",
+   "value": "Muu"
+  },
+  {
+   "name": "pickerNoSelection",
+   "value": "Ei valintaa"
+  },
+  {
+   "name": "pleaseLogInFirst",
+   "value": "Kirjaudu ensin Infomaniak Mail -sovellukseen."
+  },
+  {
+   "name": "previewMultiReaction",
+   "value": "%1$s %2$s ja %3$s henkilö on reagoinut"
+  },
+  {
+   "name": "previewMultiReaction_plural",
+   "value": "%1$s %2$s ja %3$s henkilöä on reagoinut"
+  },
+  {
+   "name": "previewMultiReaction_plural_2",
+   "value": ""
+  },
+  {
+   "name": "previewMultiReaction_plural_3",
+   "value": ""
+  },
+  {
+   "name": "previewReaction",
+   "value": "%2$s %1$s reagoi"
+  },
+  {
+   "name": "reactionsAll",
+   "value": "Kaikki"
+  },
+  {
+   "name": "reactionsTitle",
+   "value": "Reaktiot"
+  },
+  {
+   "name": "readFAQ",
+   "value": "Lue UKK"
+  },
+  {
+   "name": "recentSearchesTitle",
+   "value": "Viimeisimmät haut"
+  },
+  {
+   "name": "renameFolder",
+   "value": "Nimeä kansio uudelleen"
+  },
+  {
+   "name": "reportDisplayProblemDescription",
+   "value": "Suostutko jakamaan tietojasi kehittäjiemme kanssa, jotta he voivat auttaa sinua ongelmassasi?"
+  },
+  {
+   "name": "reportDisplayProblemTitle",
+   "value": "Ilmoita näyttöongelmasta"
+  },
+  {
+   "name": "reportPhishingTitle",
+   "value": "Ilmoita kalasteluyrityksestä"
+  },
+  {
+   "name": "restoreEmailsBackupDate",
+   "value": "Varmuuskopion päivämäärä"
+  },
+  {
+   "name": "restoreEmailsNoBackup",
+   "value": "Varmuuskopiota ei löytynyt"
+  },
+  {
+   "name": "restoreEmailsText",
+   "value": "Kaikki sähköpostit palaavat saapuneisiin."
+  },
+  {
+   "name": "restoreEmailsTitle",
+   "value": "Palauta sähköpostisi"
+  },
+  {
+   "name": "reviewAlertTitle",
+   "value": "Pidätkö Infomaniak Mailista?"
+  },
+  {
+   "name": "saveMailInkDrive",
+   "value": "Tallenna kDriveen"
+  },
+  {
+   "name": "scheduleSendingTitle",
+   "value": "Ajasta lähetys"
+  },
+  {
+   "name": "scheduledEmailHeader",
+   "value": "Tämä sähköposti lähetetään tänä päivämääränä: %s"
+  },
+  {
+   "name": "scheduledMessagesFolder",
+   "value": "Ajastetut viestit"
+  },
+  {
+   "name": "searchAction",
+   "value": "Hae"
+  },
+  {
+   "name": "searchAllMessages",
+   "value": "Kaikki viestit"
+  },
+  {
+   "name": "searchFieldPlaceholder",
+   "value": "Hae sähköpostia"
+  },
+  {
+   "name": "searchFilterAttachment",
+   "value": "Liitteet"
+  },
+  {
+   "name": "searchFilterFolder",
+   "value": "Kaikki kansiot"
+  },
+  {
+   "name": "searchFilterRead",
+   "value": "Luetut"
+  },
+  {
+   "name": "searchFilterUnread",
+   "value": "Lukemattomat"
+  },
+  {
+   "name": "searchFolderName",
+   "value": "Haku"
+  },
+  {
+   "name": "selectSignatureNone",
+   "value": "Ei allekirjoitusta"
+  },
+  {
+   "name": "send",
+   "value": "Lähetä"
+  },
+  {
+   "name": "sendConfirmationAction",
+   "value": "Lähetä vahvistus"
+  },
+  {
+   "name": "sentFolder",
+   "value": "Lähetetyt viestit"
+  },
+  {
+   "name": "serverUnavailable",
+   "value": "Palvelimet eivät ole käytettävissä"
+  },
+  {
+   "name": "setAsDefaultAppDescription",
+   "value": "Valitse oletuksena turvallinen sähköpostipalvelu, joka kunnioittaa yksityisyyttäsi ja ympäristöä."
+  },
+  {
+   "name": "setAsDefaultAppTitle",
+   "value": "Tee Infomaniakista oletus Mail-sovelluksesi"
+  },
+  {
+   "name": "settingsAccentColor",
+   "value": "Korostusväri"
+  },
+  {
+   "name": "settingsAccentColorDescription",
+   "value": "Valitse sovelluksen korostusväri"
+  },
+  {
+   "name": "settingsAccountManagementTitle",
+   "value": "Tilin hallinta"
+  },
+  {
+   "name": "settingsAppLock",
+   "value": "Sovelluksen lukitus"
+  },
+  {
+   "name": "settingsAutoAdvanceDescription",
+   "value": "Valitse, mitä näytetään, kun viesti arkistoidaan tai poistetaan"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadDescription",
+   "value": "Näytä seuraava keskustelu arkistoinnin tai poistamisen jälkeen"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadTitle",
+   "value": "Seuraava keskustelu"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsDescription",
+   "value": "Näytä keskustelulista arkistoinnin tai poistamisen jälkeen"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsTitle",
+   "value": "Keskustelulista"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadDescription",
+   "value": "Toistaa viimeisen suorittamasi toiminnon"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadHint",
+   "value": "Valitsee automaattisesti seuraavan tai edellisen keskustelun viimeisen vuorovaikutuksesi perusteella."
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadTitle",
+   "value": "Toista viimeinen toiminto"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadDescription",
+   "value": "Näytä edellinen keskustelu arkistoinnin tai poistamisen jälkeen"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadTitle",
+   "value": "Edellinen keskustelu"
+  },
+  {
+   "name": "settingsAutoAdvanceTitle",
+   "value": "Automaattinen eteneminen"
+  },
+  {
+   "name": "settingsCancellationPeriodDescription",
+   "value": "Voit peruuttaa sähköpostisi lähetyksen 30 sekunnin kuluessa"
+  },
+  {
+   "name": "settingsCancellationPeriodTitle",
+   "value": "Lähetyksen peruutusaika"
+  },
+  {
+   "name": "settingsDataManagementTitle",
+   "value": "Tietojen hallinta"
+  },
+  {
+   "name": "settingsDefault",
+   "value": "Oletus"
+  },
+  {
+   "name": "settingsDelaySeconds",
+   "value": "%d sekuntia"
+  },
+  {
+   "name": "settingsDensityOptionCompact",
+   "value": "Tiivis"
+  },
+  {
+   "name": "settingsDensityOptionLarge",
+   "value": "Suuri"
+  },
+  {
+   "name": "settingsDensityOptionNormal",
+   "value": "Normaali"
+  },
+  {
+   "name": "settingsDisabled",
+   "value": "Pois käytöstä"
+  },
+  {
+   "name": "settingsEnableMailDarkMode",
+   "value": "Sähköpostien näyttäminen tummassa tilassa"
+  },
+  {
+   "name": "settingsEnableNotifications",
+   "value": "Ota ilmoitukset käyttöön"
+  },
+  {
+   "name": "settingsEnabled",
+   "value": "Käytössä"
+  },
+  {
+   "name": "settingsExternalContentDescription",
+   "value": "Näytä ulkoinen sisältö"
+  },
+  {
+   "name": "settingsExternalContentTitle",
+   "value": "Ulkoinen sisältö"
+  },
+  {
+   "name": "settingsInboxAlias",
+   "value": "Alias"
+  },
+  {
+   "name": "settingsInboxRedirect",
+   "value": "Uudelleenohjaukset"
+  },
+  {
+   "name": "settingsInboxRules",
+   "value": "Säännöt"
+  },
+  {
+   "name": "settingsInboxType",
+   "value": "Saapuneiden tyyppi"
+  },
+  {
+   "name": "settingsMailboxGeneralAutoreply",
+   "value": "Automaattivastaus"
+  },
+  {
+   "name": "settingsMailboxGeneralFolders",
+   "value": "Kansioiden asetukset"
+  },
+  {
+   "name": "settingsMailboxGeneralNotifications",
+   "value": "Ilmoitukset"
+  },
+  {
+   "name": "settingsMailboxGeneralSignature",
+   "value": "Allekirjoituksen asetukset"
+  },
+  {
+   "name": "settingsOptionAlways",
+   "value": "Aina"
+  },
+  {
+   "name": "settingsOptionAskMe",
+   "value": "Kysy minulta"
+  },
+  {
+   "name": "settingsOptionThreadModeConversation",
+   "value": "Keskustelut"
+  },
+  {
+   "name": "settingsOptionThreadModeMessage",
+   "value": "Viestit"
+  },
+  {
+   "name": "settingsPrivacyDeleteSearchHistory",
+   "value": "Poista hakuhistoria"
+  },
+  {
+   "name": "settingsPrivacyViewLogs",
+   "value": "Näytä lokit"
+  },
+  {
+   "name": "settingsSectionAppearance",
+   "value": "Ulkoasu"
+  },
+  {
+   "name": "settingsSectionDataPrivacy",
+   "value": "Tiedot ja yksityisyys"
+  },
+  {
+   "name": "settingsSectionEmailAddresses",
+   "value": "Sähköpostiosoitteet"
+  },
+  {
+   "name": "settingsSectionGeneral",
+   "value": "Yleiset"
+  },
+  {
+   "name": "settingsSectionPrivacy",
+   "value": "Yksityisyys"
+  },
+  {
+   "name": "settingsSectionSecurity",
+   "value": "Turvallisuus"
+  },
+  {
+   "name": "settingsSecurityAdsFilter",
+   "value": "Mainokset ja sosiaaliset verkostot -suodatin"
+  },
+  {
+   "name": "settingsSecurityBlockedRecipients",
+   "value": "Estetyt / sallitut vastaanottajat"
+  },
+  {
+   "name": "settingsSecuritySpamFilter",
+   "value": "Roskapostisuodatin"
+  },
+  {
+   "name": "settingsSelectDisplayModeDescription",
+   "value": "Valitse näyttötila"
+  },
+  {
+   "name": "settingsSendAcknowledgementSubtitle",
+   "value": "Pyydä vastaanottokuittaus jokaiselle lähetetylle viestille"
+  },
+  {
+   "name": "settingsSendAcknowledgementTitle",
+   "value": "Vastaanottokuittaukset"
+  },
+  {
+   "name": "settingsSendIncludeOriginalMessage",
+   "value": "Sisällytä alkuperäinen viesti vastaukseen"
+  },
+  {
+   "name": "settingsSendTitle",
+   "value": "Lähetä"
+  },
+  {
+   "name": "settingsSignatureDescription",
+   "value": "Valitse oletusallekirjoitus"
+  },
+  {
+   "name": "settingsSignatureTitle",
+   "value": "Allekirjoitukset"
+  },
+  {
+   "name": "settingsSwipeActionNone",
+   "value": "Ei mitään"
+  },
+  {
+   "name": "settingsSwipeActionQuickActionsMenu",
+   "value": "Pikatoimintojen valikko"
+  },
+  {
+   "name": "settingsSwipeActionReadUnread",
+   "value": "Luettu / lukematon"
+  },
+  {
+   "name": "settingsSwipeActionToDefine",
+   "value": "Määritettävä"
+  },
+  {
+   "name": "settingsSwipeActionsTitle",
+   "value": "Pyyhkäisyn toiminnot"
+  },
+  {
+   "name": "settingsSwipeDescription",
+   "value": "Pyyhkäise kohteita saapuneissasi ja käytä nopeasti yleisimpiä toimintoja"
+  },
+  {
+   "name": "settingsSwipeLongLeft",
+   "value": "Pitkä pyyhkäisy vasemmalle"
+  },
+  {
+   "name": "settingsSwipeLongRight",
+   "value": "Pitkä pyyhkäisy oikealle"
+  },
+  {
+   "name": "settingsSwipeShortLeft",
+   "value": "Lyhyt pyyhkäisy vasemmalle"
+  },
+  {
+   "name": "settingsSwipeShortRight",
+   "value": "Lyhyt pyyhkäisy oikealle"
+  },
+  {
+   "name": "settingsThemeDescription",
+   "value": "Teeman valinta"
+  },
+  {
+   "name": "settingsThreadListDensityTitle",
+   "value": "Keskustelulistan tiiviy"
+  },
+  {
+   "name": "settingsThreadModeTitle",
+   "value": "Viestien näyttötila"
+  },
+  {
+   "name": "settingsThreadModeWarningDescription",
+   "value": "Huomaa, että tämän asetuksen muuttaminen lataa kaikki viestisi uudelleen"
+  },
+  {
+   "name": "settingsThreadModeWarningTitle",
+   "value": "Vaihda tilaan %s?"
+  },
+  {
+   "name": "settingsTitle",
+   "value": "Asetukset"
+  },
+  {
+   "name": "settingsTransferAsAttachment",
+   "value": "Liitteenä"
+  },
+  {
+   "name": "settingsTransferEmailsDescription",
+   "value": "Kun välität sähköpostin, valitse sinulle parhaiten sopiva näyttötila"
+  },
+  {
+   "name": "settingsTransferEmailsTitle",
+   "value": "Välitä sähköpostit"
+  },
+  {
+   "name": "settingsTransferInBody",
+   "value": "Viestin rungossa"
+  },
+  {
+   "name": "shareEmail",
+   "value": "Jaa sähköposti"
+  },
+  {
+   "name": "shortcutContactCardTitle",
+   "value": "Oma yhteystietokortti"
+  },
+  {
+   "name": "shortcutNewMessageTitle",
+   "value": "Uusi viesti"
+  },
+  {
+   "name": "shortcutRefreshAction",
+   "value": "Päivitä"
+  },
+  {
+   "name": "shortcutSupportTitle",
+   "value": "Ohje & Tuki"
+  },
+  {
+   "name": "snackBarAccountDeleted",
+   "value": "Tili poistettu"
+  },
+  {
+   "name": "snackbarAcknowledgementFailure",
+   "value": "Lähetys epäonnistui"
+  },
+  {
+   "name": "snackbarAcknowledgementSuccess",
+   "value": "Vastaanottokuittaus lähetetty"
+  },
+  {
+   "name": "snackbarAdminDisabledEmailSendingFromAddress",
+   "value": "Ylläpitäjä on poistanut sähköpostin lähettämisen käytöstä tästä osoitteesta"
+  },
+  {
+   "name": "snackbarAdminDisabledMessageSending",
+   "value": "Järjestelmänvalvoja on poistanut viestinlähetyksen käytöstä"
+  },
+  {
+   "name": "snackbarBlockUserConfirmation",
+   "value": "Lähettäjä on nyt estetty"
+  },
+  {
+   "name": "snackbarCalendarChoiceSent",
+   "value": "Vastaus otettu huomioon"
+  },
+  {
+   "name": "snackbarContactSaved",
+   "value": "Uusi yhteystieto rekisteröity onnistuneesti"
+  },
+  {
+   "name": "snackbarDeletedConversation",
+   "value": "Keskustelua ei ole enää olemassa"
+  },
+  {
+   "name": "snackbarDisplayProblemReported",
+   "value": "Näyttöongelma ilmoitettu"
+  },
+  {
+   "name": "snackbarDraftDeleted",
+   "value": "Luonnos poistettu"
+  },
+  {
+   "name": "snackbarDraftSaved",
+   "value": "Luonnos tallennettu"
+  },
+  {
+   "name": "snackbarDraftSaving",
+   "value": "Tallennetaan luonnosta"
+  },
+  {
+   "name": "snackbarEmailCopiedToClipboard",
+   "value": "Sähköpostiosoite kopioitu leikepöydälle"
+  },
+  {
+   "name": "snackbarEmailSending",
+   "value": "Sähköpostin lähetys käynnissä"
+  },
+  {
+   "name": "snackbarEmailSent",
+   "value": "Sähköposti lähetetty"
+  },
+  {
+   "name": "snackbarInvalidUrl",
+   "value": "Virheellinen URL"
+  },
+  {
+   "name": "snackbarMessageDeletedPermanently",
+   "value": "Viesti poistettu"
+  },
+  {
+   "name": "snackbarMessageMoved",
+   "value": "Viesti siirretty kohteeseen %s"
+  },
+  {
+   "name": "snackbarMessageMovedToSpam",
+   "value": "Viesti siirretty roskapostiksi ja käyttäjä estetty"
+  },
+  {
+   "name": "snackbarMoveCancelled",
+   "value": "Siirto peruutettu"
+  },
+  {
+   "name": "snackbarPasswordCopied",
+   "value": "Salasana kopioitu"
+  },
+  {
+   "name": "snackbarReactionSent",
+   "value": "Reaktio %s lähetetty"
+  },
+  {
+   "name": "snackbarReportPhishingConfirmation",
+   "value": "Ilmoitus tehty onnistuneesti"
+  },
+  {
+   "name": "snackbarReportPhishingError",
+   "value": "Ilmoittamisen aikana tapahtui virhe, yritä uudelleen."
+  },
+  {
+   "name": "snackbarRestorationLaunched",
+   "value": "Restaurointi käynnistetty"
+  },
+  {
+   "name": "snackbarSaveInDraft",
+   "value": "Viestisi on tallennettu luonnoksiin."
+  },
+  {
+   "name": "snackbarScheduleSaved",
+   "value": "Viesti lähetetään %s"
+  },
+  {
+   "name": "snackbarScheduling",
+   "value": "Viestiä ajastetaan"
+  },
+  {
+   "name": "snackbarSendCancelled",
+   "value": "Lähetys peruttu"
+  },
+  {
+   "name": "snackbarSnoozeSuccess",
+   "value": "Saat muistutuksen tästä viestistä %s"
+  },
+  {
+   "name": "snackbarSubjectCopiedToClipboard",
+   "value": "Aihe kopioitu leikepöydälle"
+  },
+  {
+   "name": "snackbarThreadMoved",
+   "value": "Keskustelu siirretty kohteeseen %s"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam",
+   "value": "Keskustelu siirretty roskapostiin ja käyttäjä estetty"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural",
+   "value": "Keskustelut siirretty roskapostiin ja käyttäjät estetty"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural",
+   "value": "Keskustelut siirretty kohteeseen %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarUnsubscribeFailure",
+   "value": "Peruuttaminen ei onnistunut"
+  },
+  {
+   "name": "snackbarUnsubscribeSuccess",
+   "value": "Peruutus suoritettu"
+  },
+  {
+   "name": "snoozeAlertTitle",
+   "value": "Torkku kunnes: %s"
+  },
+  {
+   "name": "snoozedFolder",
+   "value": "Torkussa"
+  },
+  {
+   "name": "socialNetworksFolder",
+   "value": "Sosiaaliset verkostot"
+  },
+  {
+   "name": "spamFolder",
+   "value": "Roskaposti"
+  },
+  {
+   "name": "subjectTitle",
+   "value": "Aihe:"
+  },
+  {
+   "name": "superCollapsedBlock",
+   "value": "Näytä kaikki (%d)"
+  },
+  {
+   "name": "syncCalendarsAndContactsDescription",
+   "value": "Katso yhteystietojasi ja kalenteriasi suoraan laitteeltasi."
+  },
+  {
+   "name": "syncCalendarsAndContactsTitle",
+   "value": "Kalenterin ja yhteystietojen synkronointi"
+  },
+  {
+   "name": "syncTutorialCopyPasswordDescription",
+   "value": "Kopioi salasana, tarvitset sitä seuraavan vaiheen vahvistamiseen."
+  },
+  {
+   "name": "syncTutorialCopyPasswordTitle",
+   "value": "Kopioi vahvistussalasana"
+  },
+  {
+   "name": "syncTutorialDownloadProfileDescription",
+   "value": "Lataa profiili napsauttamalla \"Lataa\" ja salli sitten lataus."
+  },
+  {
+   "name": "syncTutorialDownloadProfileTitle",
+   "value": "Lataa määritysprofiili"
+  },
+  {
+   "name": "syncTutorialInstallProfileStep1",
+   "value": "Avaa asetuksista \"Ladattu profiili\" -välilehti ja napsauta Asenna."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep2",
+   "value": "Syötä koodi: anna puhelimesi **PIN-koodi**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep3",
+   "value": "Napsauta **Asenna**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep4",
+   "value": "Anna vahvistussalasana **kahdesti**: kerran kalentereille ja kerran osoitekirjoille."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep5",
+   "value": "Palaa Mail-sovellukseesi."
+  },
+  {
+   "name": "syncTutorialInstallProfileTip",
+   "value": "Kirjoita asetusten hakuun \"Ladattu profiili\" löytääksesi välilehden helposti!"
+  },
+  {
+   "name": "syncTutorialInstallProfileTitle",
+   "value": "Asenna profiili"
+  },
+  {
+   "name": "syncTutorialStepCount",
+   "value": "%1$d / %2$d"
+  },
+  {
+   "name": "tfa_buttonApprove",
+   "value": "Hyväksy"
+  },
+  {
+   "name": "tfa_buttonDeny",
+   "value": "Hylkää"
+  },
+  {
+   "name": "tfa_buttonEditPassword",
+   "value": "Muokkaa salasanaa"
+  },
+  {
+   "name": "tfa_twoFactorAuthAlreadyProcessedErrorTitle",
+   "value": "Tämä pyyntö on jo käsitelty"
+  },
+  {
+   "name": "tfa_twoFactorAuthCheckOriginDescription",
+   "value": "Et aloittanut tätä toimintoa?\nTarkista aktiiviset laitteesi ja katkaise yhteydet tunnistamattomiin laitteisiin."
+  },
+  {
+   "name": "tfa_twoFactorAuthConfirmationDescription",
+   "value": "Tämän kirjautumisyrityksen vahvistaminen sallii kyseisen laitteen käyttää Infomaniak-tiliäsi"
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedDescription",
+   "value": "Olet kieltäytynyt kirjautumisyrityksestä. Turvataksesi tilisi, vaihda salasanasi.\n\nJos olet tämän yrityksen lähde, yritä kirjautua uudelleen."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedTitle",
+   "value": "Yhteys hylätty"
+  },
+  {
+   "name": "tfa_twoFactorAuthDeviceLabel",
+   "value": "Laite"
+  },
+  {
+   "name": "tfa_twoFactorAuthExpiredErrorTitle",
+   "value": "Tämä kirjautumispyyntö on vanhentunut"
+  },
+  {
+   "name": "tfa_twoFactorAuthGenericErrorDescription",
+   "value": "Toimintoa ei voitu suorittaa loppuun.\nYritä uudelleen."
+  },
+  {
+   "name": "tfa_twoFactorAuthJustNowLabel",
+   "value": "Juuri nyt"
+  },
+  {
+   "name": "tfa_twoFactorAuthLocationLabel",
+   "value": "Sijainti"
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorDescription",
+   "value": "Toimintoa ei voitu suorittaa loppuun.\nTarkista yhteytesi ja yritä uudelleen."
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorTitle",
+   "value": "Ei verkkoyhteyttä"
+  },
+  {
+   "name": "tfa_twoFactorAuthTryingToLogInTitle",
+   "value": "Yritätkö kirjautua sisään?"
+  },
+  {
+   "name": "tfa_twoFactorAuthWhenLabel",
+   "value": "Milloin"
+  },
+  {
+   "name": "thisAfternoon",
+   "value": "Tänä iltapäivänä"
+  },
+  {
+   "name": "thisEvening",
+   "value": "Tänä iltana"
+  },
+  {
+   "name": "threadListEmptyFolderAlertDescription",
+   "value": "Haluatko varmasti poistaa kaikki tämän kansion viestit pysyvästi?"
+  },
+  {
+   "name": "threadListEmptySpamButton",
+   "value": "Tyhjennä roskaposti"
+  },
+  {
+   "name": "threadListEmptyTrashButton",
+   "value": "Tyhjennä roskakori"
+  },
+  {
+   "name": "threadListHeaderLastUpdate",
+   "value": "Päivitetty %s"
+  },
+  {
+   "name": "threadListHeaderUnreadCount",
+   "value": "%s lukematon"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural",
+   "value": "%s lukematonta"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_2",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_3",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUpdating",
+   "value": "Noudetaan"
+  },
+  {
+   "name": "threadListSectionLastWeek",
+   "value": "Viime viikolla"
+  },
+  {
+   "name": "threadListSectionThisMonth",
+   "value": "Tässä kuussa"
+  },
+  {
+   "name": "threadListSectionThisWeek",
+   "value": "Tällä viikolla"
+  },
+  {
+   "name": "threadListSectionToday",
+   "value": "Tänään"
+  },
+  {
+   "name": "threadListSpamHint",
+   "value": "Roskapostikansiossa yli 30 päivää olleet viestit poistetaan automaattisesti."
+  },
+  {
+   "name": "threadListTrashHint",
+   "value": "Roskakorissa yli 30 päivää olleet viestit poistetaan automaattisesti."
+  },
+  {
+   "name": "toTitle",
+   "value": "Vastaanottaja:"
+  },
+  {
+   "name": "tomorrowMorning",
+   "value": "Huomenna aamulla"
+  },
+  {
+   "name": "tooManyRecipients",
+   "value": "Et voi lisätä tätä osoitetta, koska olet saavuttanut vastaanottajien rajan"
+  },
+  {
+   "name": "translationTargetSameAsSource",
+   "value": "Tämä viesti on jo omalla kielelläsi"
+  },
+  {
+   "name": "trashFolder",
+   "value": "Roskakori"
+  },
+  {
+   "name": "unblockButton",
+   "value": "Poista esto"
+  },
+  {
+   "name": "unknownDialogTitleExpeditor",
+   "value": "Tuntematon lähettäjä"
+  },
+  {
+   "name": "unknownDialogTitleRecipient",
+   "value": "Tuntematon vastaanottaja"
+  },
+  {
+   "name": "unknownRecipientTitle",
+   "value": "(tuntematon)"
+  },
+  {
+   "name": "unknownTag",
+   "value": "Tuntematon"
+  },
+  {
+   "name": "unsubscribeButtonTitle",
+   "value": "Peruuta tilaus"
+  },
+  {
+   "name": "updateAvailableDescription",
+   "value": "Saadaksesi parhaan kokemuksen Infomaniak Mailista suosittelemme päivittämään sovelluksesi."
+  },
+  {
+   "name": "updateAvailableTitle",
+   "value": "Päivitys saatavilla!"
+  },
+  {
+   "name": "updateVersionDescription",
+   "value": "Turvallisuutesi ja paremman käyttökokemuksen vuoksi päivitä laitteesi."
+  },
+  {
+   "name": "updateVersionTitle",
+   "value": "Kokemuksesi voi heikentyä, koska laitteesi ei ole ajan tasalla"
+  },
+  {
+   "name": "urlEntryTitle",
+   "value": "Luo hyperlinkki"
+  },
+  {
+   "name": "urlPlaceholder",
+   "value": "URL"
+  },
+  {
+   "name": "urlUserReportiOS",
+   "value": "https://feedback.userreport.com/d6b0e711-0c77-459c-9d06-79f92264f221/"
+  },
+  {
+   "name": "usernameTitle",
+   "value": "Käyttäjänimi"
+  },
+  {
+   "name": "warningEventHasPassed",
+   "value": "Tämä tapahtuma on jo ohitettu"
+  },
+  {
+   "name": "warningEventIsCancelled",
+   "value": "Tämä tapahtuma on peruttu"
+  },
+  {
+   "name": "warningNotificationsDisabledButton",
+   "value": "Ota ne käyttöön asetuksissa"
+  },
+  {
+   "name": "warningNotificationsDisabledDescription",
+   "value": "VAROITUS: Push-ilmoitukset on poistettu käytöstä."
+  },
+  {
+   "name": "workInProgressTitle",
+   "value": "Saatavilla pian"
+  },
+  {
+   "name": "buttonSave",
+   "value": "Tallenna"
+  }
+ ]
+}

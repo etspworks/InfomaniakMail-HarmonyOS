@@ -1,0 +1,47 @@
+Infomaniak Mail for HarmonyOS
+Unofficial HarmonyOS port of Infomaniak Mail for iOS by Infomaniak Network SA
+(https://github.com/Infomaniak/ios-kMail), based on upstream tag Release-1.24.0-b174
+(commit 1d8640f1b7). Licensed under the GNU General Public License version 3 or (at your option)
+any later version, the same as upstream; LICENSE is the upstream file, unchanged.
+
+  Infomaniak Mail - iOS App
+  Copyright (C) 2022 Infomaniak Network SA
+
+This is a modified version of that program: it was rewritten in ArkTS against ArkUI for HarmonyOS
+in 2026. Every file under entry/, AppScope/ and hvigor/ belongs to this modified version.
+
+This port is not affiliated with, endorsed by, or supported by Infomaniak Network SA. Infomaniak,
+Infomaniak Mail, kSuite, kDrive, Euria and their logos are trademarks of Infomaniak Network SA. The
+GPL does not grant permission to use them; they are used here only to say what this is a port of.
+
+Taken from upstream, unchanged in content:
+  Strings and translations (English, Danish, German, Greek, Spanish, Finnish, French, Italian,
+  Norwegian Bokmal, Dutch, Polish, Portuguese, Swedish), the app icon, the onboarding illustrations
+  (entry/src/main/resources/rawfile/illu_onboarding_*.json), the Easter egg animations
+  (rawfile/easter_egg_*.json), the Euria animation and its images (rawfile/euria/, unpacked from
+  euria.lottie), the icons and colors of MailResources, and the scripts and style sheets of
+  MailResources/js and MailResources/css in rawfile/web/ and rawfile/editor/. Files whose names start
+  with "ohos" in those two folders were written for this port, and so was the privacy text
+  (pm_trackingManagementDescription) in English, German, Spanish, French and Italian.
+
+Third-party material included in this app:
+
+Infomaniak RichHTMLEditor 3.3.1 (https://github.com/Infomaniak/swift-rich-html-editor),
+  Apache License 2.0. Copyright [2013-2014] Infomaniak Network SA.
+  "This product includes software developed at Infomaniak Network SA."
+  Its editor scripts (captureLog.js, commands.js, focus.js, javascriptBridge.js, links.js, main.js,
+  observer.js, selection.js, text-attributes.js, utils.js) are bundled in
+  entry/src/main/resources/rawfile/editor/.
+
+Elegant Emoji Picker (https://github.com/Finalet/Elegant-Emoji-Picker), MIT License,
+  Copyright (c) 2023 Grant Oganyan.
+  entry/src/main/resources/rawfile/emoji/emoji.json is built from its emoji data.
+
+The other Swift packages that upstream depends on (Alamofire, Atlantis, dotLottie, Lottie, Matomo,
+Nuke, Realm, Sentry, SnapKit, SwiftSoup, SVGView and Infomaniak's ios-core libraries, among others)
+are not part of this port. Their jobs are done by code written for HarmonyOS and by HarmonyOS system
+kits. The Lottie player in entry/src/main/ets/views/components/LottieView.ets was written for this
+port.
+
+Emails, contacts, names and attachments shown in the app are loaded at run time from the user's
+Infomaniak mailbox and belong to their owners.

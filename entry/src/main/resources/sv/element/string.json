@@ -1,0 +1,3224 @@
+{
+ "string": [
+  {
+   "name": "settingsLanguageTitle",
+   "value": "Språk"
+  },
+  {
+   "name": "NSCameraUsageDescription",
+   "value": "Kameran kommer att användas för att bifoga ett foto till ditt e-postmeddelande."
+  },
+  {
+   "name": "NSContactsUsageDescription",
+   "value": "Lokala kontakter används för att visa mottagarinformation. Vi kommer INTE att skicka dem till servern."
+  },
+  {
+   "name": "NSFaceIDUsageDescription",
+   "value": "Face ID kommer att användas för att låsa upp applikationen."
+  },
+  {
+   "name": "NSPhotoLibraryAddUsageDescription",
+   "value": "Fotoåtkomst används för att spara bilder i ditt fotobibliotek."
+  },
+  {
+   "name": "NSPhotoLibraryUsageDescription",
+   "value": "Fotoåtkomst används för att spara bilder i ditt fotobibliotek."
+  },
+  {
+   "name": "accentColorBlueTitle",
+   "value": "Blå"
+  },
+  {
+   "name": "accentColorPinkTitle",
+   "value": "Rosa"
+  },
+  {
+   "name": "accentColorSystemTitle",
+   "value": "Systemfärg"
+  },
+  {
+   "name": "acknowledgementMessage",
+   "value": "Avsändaren har begärt ett läskvitto."
+  },
+  {
+   "name": "acknowledgementMessageSent",
+   "value": "Ett läskvitto har skickats till avsändaren."
+  },
+  {
+   "name": "actionArchive",
+   "value": "Arkivera"
+  },
+  {
+   "name": "actionBlockSender",
+   "value": "Blockera avsändare"
+  },
+  {
+   "name": "actionCancelSnooze",
+   "value": "Avbryt vänteläge"
+  },
+  {
+   "name": "actionCloseSummaryWindow",
+   "value": "Stäng sammanfattningsfönstret"
+  },
+  {
+   "name": "actionDelete",
+   "value": "Ta bort"
+  },
+  {
+   "name": "actionEditMenu",
+   "value": "Redigera meny"
+  },
+  {
+   "name": "actionForward",
+   "value": "Vidarebefordra"
+  },
+  {
+   "name": "actionMarkAsRead",
+   "value": "Markera som läst"
+  },
+  {
+   "name": "actionMarkAsUnread",
+   "value": "Markera som oläst"
+  },
+  {
+   "name": "actionModifySnooze",
+   "value": "Ändra vänteläge"
+  },
+  {
+   "name": "actionMove",
+   "value": "Flytta"
+  },
+  {
+   "name": "actionMoveToInbox",
+   "value": "Flytta till inkorg"
+  },
+  {
+   "name": "actionNonSpam",
+   "value": "Rapportera som legitim"
+  },
+  {
+   "name": "actionPhishing",
+   "value": "Rapportera nätfiske"
+  },
+  {
+   "name": "actionPrint",
+   "value": "Skriv ut"
+  },
+  {
+   "name": "actionRename",
+   "value": "Byt namn"
+  },
+  {
+   "name": "actionReply",
+   "value": "Svara"
+  },
+  {
+   "name": "actionReplyAll",
+   "value": "Svara alla"
+  },
+  {
+   "name": "actionReportDisplayProblem",
+   "value": "Rapportera visningsproblem"
+  },
+  {
+   "name": "actionShortMarkAsRead",
+   "value": "Läst"
+  },
+  {
+   "name": "actionShortMarkAsUnread",
+   "value": "Oläst"
+  },
+  {
+   "name": "actionShortSpam",
+   "value": "Spam"
+  },
+  {
+   "name": "actionShortStar",
+   "value": "Favoriter"
+  },
+  {
+   "name": "actionSnooze",
+   "value": "Sätt i vänteläge"
+  },
+  {
+   "name": "actionSpam",
+   "value": "Rapportera som spam"
+  },
+  {
+   "name": "actionStar",
+   "value": "Lägg till i favoriter"
+  },
+  {
+   "name": "actionSummarize",
+   "value": "Sammanfatta"
+  },
+  {
+   "name": "actionUnstar",
+   "value": "Ta bort från favoriter"
+  },
+  {
+   "name": "actionViewInDark",
+   "value": "Visa i mörkt tema"
+  },
+  {
+   "name": "actionViewInLight",
+   "value": "Visa i ljust tema"
+  },
+  {
+   "name": "activeFocusFilterTitle",
+   "value": "Filtrering av brevlådor"
+  },
+  {
+   "name": "addLinkTextPlaceholder",
+   "value": "Text att visa"
+  },
+  {
+   "name": "addUnknownRecipientAlreadyUsed",
+   "value": "E-postadressen används redan"
+  },
+  {
+   "name": "addUnknownRecipientInvalidEmail",
+   "value": "E-postadressen är ogiltig"
+  },
+  {
+   "name": "addUnknownRecipientTitle",
+   "value": "Lägg till mottagare"
+  },
+  {
+   "name": "addressBookTitle",
+   "value": "Adressbok: %s"
+  },
+  {
+   "name": "aiButtonInsert",
+   "value": "Infoga"
+  },
+  {
+   "name": "aiButtonRefine",
+   "value": "Förfina"
+  },
+  {
+   "name": "aiButtonRetry",
+   "value": "Försök igen"
+  },
+  {
+   "name": "aiDiscoveryDescription",
+   "value": "Förenkla skrivandet av dina meddelanden med hjälp av artificiell intelligens."
+  },
+  {
+   "name": "aiDiscoveryTitle",
+   "value": "Skriv dina e-postmeddelanden med Euria"
+  },
+  {
+   "name": "aiErrorContextMaxTokenReached",
+   "value": "E-postmeddelandet du svarar på är för långt för att AI:n ska kunna generera ett svar.\n\nSammanfatta vad du vill säga för att få hjälp."
+  },
+  {
+   "name": "aiErrorMaxTokenReached",
+   "value": "Din begäran är för lång, vänligen förkorta den."
+  },
+  {
+   "name": "aiErrorTooManyRequests",
+   "value": "För många förfrågningar på kort tid. Vänligen vänta."
+  },
+  {
+   "name": "aiErrorUnknown",
+   "value": "Ett fel har inträffat. Om felet kvarstår, vänligen kontakta vår support.\nTack för ditt tålamod."
+  },
+  {
+   "name": "aiMenuEditRequest",
+   "value": "Redigera min begäran"
+  },
+  {
+   "name": "aiMenuExpand",
+   "value": "Förläng"
+  },
+  {
+   "name": "aiMenuFriendlyWriting",
+   "value": "Vänligt skrivande"
+  },
+  {
+   "name": "aiMenuRegenerate",
+   "value": "Generera om ett svar"
+  },
+  {
+   "name": "aiMenuSeriousWriting",
+   "value": "Seriöst skrivande"
+  },
+  {
+   "name": "aiMenuShorten",
+   "value": "Förkorta"
+  },
+  {
+   "name": "aiPromptAnswer",
+   "value": "Förklara för Euria hur du vill få hjälp att svara på detta e-postmeddelande."
+  },
+  {
+   "name": "aiPromptExample1",
+   "value": "ett tack-e-post för en välkomstpresent"
+  },
+  {
+   "name": "aiPromptExample2",
+   "value": "ett e-postmeddelande som bekräftar din hotellbokning"
+  },
+  {
+   "name": "aiPromptExample3",
+   "value": "ett tack-e-post för en inbjudan till ett evenemang"
+  },
+  {
+   "name": "aiPromptExample4",
+   "value": "en inbjudan till ett företagsevenemang"
+  },
+  {
+   "name": "aiPromptExample5",
+   "value": "ett e-postmeddelande för att begära ett möte med en viktig kund"
+  },
+  {
+   "name": "aiPromptGenerationLoader",
+   "value": "Euria skriver…"
+  },
+  {
+   "name": "aiPromptPlaceholder",
+   "value": "Berätta för Euria vad du vill skriva. Till exempel \"%s\"."
+  },
+  {
+   "name": "aiPromptTitle",
+   "value": "Euria"
+  },
+  {
+   "name": "aiPromptValidateButton",
+   "value": "Generera"
+  },
+  {
+   "name": "aiReplaceSubjectDescription",
+   "value": "Ämnet kommer att bli:\n\n%s"
+  },
+  {
+   "name": "aiReplaceSubjectTitle",
+   "value": "Ersätt nuvarande ämne med Eurias förslag?"
+  },
+  {
+   "name": "aiReplacementDialogDescription",
+   "value": "Genom att klicka på \"Ersätt\" kommer befintligt innehåll att förloras."
+  },
+  {
+   "name": "aiReplacementDialogPositiveButton",
+   "value": "Ersätt"
+  },
+  {
+   "name": "aiReplacementDialogTitle",
+   "value": "Ersätta befintligt innehåll?"
+  },
+  {
+   "name": "alertBlockedImagesDescription",
+   "value": "För din säkerhet har vi blockerat vissa innehåll i ditt meddelande."
+  },
+  {
+   "name": "alertBlockedImagesDisplayContent",
+   "value": "Visa innehåll"
+  },
+  {
+   "name": "alertNotificationsDisabledButton",
+   "value": "Visa inställningar"
+  },
+  {
+   "name": "alertNotificationsDisabledDescription",
+   "value": "Aktivera notiser för Infomaniak Mail **i systeminställningarna** för att bli avisad när nya meddelanden tas emot"
+  },
+  {
+   "name": "alertNotificationsDisabledTitle",
+   "value": "Notiser inaktiverade"
+  },
+  {
+   "name": "alertSenderNoReply",
+   "value": "Observera att avsändaren av detta e-postmeddelande verkar inte vilja ha ett svar."
+  },
+  {
+   "name": "appSecurityDescription",
+   "value": "Skydda åtkomsten till din app genom att aktivera din telefons lås."
+  },
+  {
+   "name": "applock_buttonUnlock",
+   "value": "Lås upp"
+  },
+  {
+   "name": "applock_lockAppTitle",
+   "value": "Applikationen är låst"
+  },
+  {
+   "name": "archiveFolder",
+   "value": "Arkiverade"
+  },
+  {
+   "name": "askEuriaTitle",
+   "value": "Fråga Euria"
+  },
+  {
+   "name": "attachMailboxDescription1",
+   "value": "Om du redan har en Infomaniak e-postadress, anslut nu"
+  },
+  {
+   "name": "attachMailboxDescription2",
+   "value": "Endast Infomaniak e-postadresser stöds"
+  },
+  {
+   "name": "attachMailboxInputHint",
+   "value": "E-postadress"
+  },
+  {
+   "name": "attachMailboxPasswordInputHint",
+   "value": "Lösenord"
+  },
+  {
+   "name": "attachMailboxTitle",
+   "value": "Lägg till e-postadress"
+  },
+  {
+   "name": "attachmentActionFile",
+   "value": "Bifoga en fil"
+  },
+  {
+   "name": "attachmentActionPhotoLibrary",
+   "value": "Skicka ett foto från fotobiblioteket"
+  },
+  {
+   "name": "attachmentActionTitle",
+   "value": "Lägg till en bilaga"
+  },
+  {
+   "name": "attachmentFileLimitReached",
+   "value": "Filer som du försöker skicka överstiger gränsen på 25 MB för bilagor"
+  },
+  {
+   "name": "attachmentsReminderDescription",
+   "value": "Du nämnde en bilaga, men ingen fil har lagts till. Skicka ändå?"
+  },
+  {
+   "name": "attachmentsReminderTitle",
+   "value": "Saknad bilaga"
+  },
+  {
+   "name": "attendeesListTitle",
+   "value": "Lista över deltagare (%d)"
+  },
+  {
+   "name": "bccTitle",
+   "value": "Dold kopia:"
+  },
+  {
+   "name": "blockAnExpeditorTitle",
+   "value": "Blockera en avsändare"
+  },
+  {
+   "name": "blockExpeditorTitle",
+   "value": "Blockera %s"
+  },
+  {
+   "name": "blockMultipleExpeditorsTitle",
+   "value": "Blockera %d avsändare"
+  },
+  {
+   "name": "buttonAccept",
+   "value": "Acceptera"
+  },
+  {
+   "name": "buttonAccountDelete",
+   "value": "Ta bort konto"
+  },
+  {
+   "name": "buttonAccountLogOut",
+   "value": "Logga ut"
+  },
+  {
+   "name": "buttonAccountSwitch",
+   "value": "Byt konto"
+  },
+  {
+   "name": "buttonActivate",
+   "value": "Aktivera"
+  },
+  {
+   "name": "buttonAddAccount",
+   "value": "Lägg till ett konto"
+  },
+  {
+   "name": "buttonAddEmailAddress",
+   "value": "Lägg till en e-postadress"
+  },
+  {
+   "name": "buttonAddReaction",
+   "value": "Lägg till reaktion"
+  },
+  {
+   "name": "buttonAllReactions",
+   "value": "Alla"
+  },
+  {
+   "name": "buttonAttachMailbox",
+   "value": "Lägg till denna e-postadress"
+  },
+  {
+   "name": "buttonAttachment",
+   "value": "Lägg till en bilaga"
+  },
+  {
+   "name": "buttonAttendees",
+   "value": "Deltagare"
+  },
+  {
+   "name": "buttonBackToApp",
+   "value": "Tillbaka till Mail-appen"
+  },
+  {
+   "name": "buttonBlockAnExpeditor",
+   "value": "Blockera"
+  },
+  {
+   "name": "buttonBold",
+   "value": "Fet"
+  },
+  {
+   "name": "buttonCamera",
+   "value": "Ta ett foto"
+  },
+  {
+   "name": "buttonCancel",
+   "value": "Avbryt"
+  },
+  {
+   "name": "buttonCancelFormatting",
+   "value": "Avbryt formatering"
+  },
+  {
+   "name": "buttonCancelReminder",
+   "value": "Avbryt påminnelse"
+  },
+  {
+   "name": "buttonClose",
+   "value": "Stäng"
+  },
+  {
+   "name": "buttonConfirm",
+   "value": "Bekräfta"
+  },
+  {
+   "name": "buttonConfirmRestoreEmails",
+   "value": "Återställ"
+  },
+  {
+   "name": "buttonContinue",
+   "value": "Fortsätt"
+  },
+  {
+   "name": "buttonCopy",
+   "value": "Kopiera"
+  },
+  {
+   "name": "buttonCopyPassword",
+   "value": "Kopiera lösenord"
+  },
+  {
+   "name": "buttonCreate",
+   "value": "Skapa"
+  },
+  {
+   "name": "buttonCreateFolder",
+   "value": "Lägg till en mapp"
+  },
+  {
+   "name": "buttonCustomSchedule",
+   "value": "Anpassat schema"
+  },
+  {
+   "name": "buttonDownload",
+   "value": "Ladda ner"
+  },
+  {
+   "name": "buttonDownloadAll",
+   "value": "Ladda ner alla"
+  },
+  {
+   "name": "buttonEditText",
+   "value": "Redigera text"
+  },
+  {
+   "name": "buttonFeedback",
+   "value": "Feedback"
+  },
+  {
+   "name": "buttonFolders",
+   "value": "Mappar"
+  },
+  {
+   "name": "buttonGoToSettings",
+   "value": "Gå till inställningar"
+  },
+  {
+   "name": "buttonHelp",
+   "value": "Hjälp"
+  },
+  {
+   "name": "buttonHyperlink",
+   "value": "Lägg till en hyperlänk"
+  },
+  {
+   "name": "buttonImDone",
+   "value": "Jag är klar"
+  },
+  {
+   "name": "buttonImportEmails",
+   "value": "Importera e-post"
+  },
+  {
+   "name": "buttonItalic",
+   "value": "Kursiv"
+  },
+  {
+   "name": "buttonLater",
+   "value": "Senare"
+  },
+  {
+   "name": "buttonLoadMore",
+   "value": "Ladda fler konversationer"
+  },
+  {
+   "name": "buttonLogInDifferentAccount",
+   "value": "Logga in med ett annat konto"
+  },
+  {
+   "name": "buttonLogin",
+   "value": "Logga in"
+  },
+  {
+   "name": "buttonMaybe",
+   "value": "Kanske"
+  },
+  {
+   "name": "buttonModify",
+   "value": "Ändra"
+  },
+  {
+   "name": "buttonMore",
+   "value": "Mer"
+  },
+  {
+   "name": "buttonMultiselect",
+   "value": "Välj"
+  },
+  {
+   "name": "buttonNewMessage",
+   "value": "Nytt meddelande"
+  },
+  {
+   "name": "buttonNewWindow",
+   "value": "Nytt fönster"
+  },
+  {
+   "name": "buttonNo",
+   "value": "Nej"
+  },
+  {
+   "name": "buttonOpenKdrive",
+   "value": "Öppna i kDrive"
+  },
+  {
+   "name": "buttonOpenMyCalendar",
+   "value": "Öppna i min kalender"
+  },
+  {
+   "name": "buttonRefuse",
+   "value": "Avböj"
+  },
+  {
+   "name": "buttonReschedule",
+   "value": "Schemalägg om"
+  },
+  {
+   "name": "buttonRestoreEmails",
+   "value": "Återställ e-post"
+  },
+  {
+   "name": "buttonSee",
+   "value": "Se"
+  },
+  {
+   "name": "buttonSelectAll",
+   "value": "Alla"
+  },
+  {
+   "name": "buttonSendWithDifferentAddress",
+   "value": "Skicka med en annan adress"
+  },
+  {
+   "name": "buttonSetNow",
+   "value": "Ställ in nu"
+  },
+  {
+   "name": "buttonShare",
+   "value": "Dela"
+  },
+  {
+   "name": "buttonShowOriginal",
+   "value": "Visa ursprungligt meddelande"
+  },
+  {
+   "name": "buttonStart",
+   "value": "Starta"
+  },
+  {
+   "name": "buttonStrikeThrough",
+   "value": "Genomstruken"
+  },
+  {
+   "name": "buttonTextOptionsClose",
+   "value": "Stäng textformatering"
+  },
+  {
+   "name": "buttonTextOptionsOpen",
+   "value": "Öppna textformatering"
+  },
+  {
+   "name": "buttonTranslate",
+   "value": "Översätt"
+  },
+  {
+   "name": "buttonTry",
+   "value": "Prova"
+  },
+  {
+   "name": "buttonUnderline",
+   "value": "Understruken"
+  },
+  {
+   "name": "buttonUnlock",
+   "value": "Lås upp"
+  },
+  {
+   "name": "buttonUnorderedList",
+   "value": "Oordnad lista"
+  },
+  {
+   "name": "buttonUnselectAll",
+   "value": "Ingen"
+  },
+  {
+   "name": "buttonUpdate",
+   "value": "Uppdatera"
+  },
+  {
+   "name": "buttonUpgrade",
+   "value": "Uppgradera"
+  },
+  {
+   "name": "buttonValid",
+   "value": "Validera"
+  },
+  {
+   "name": "buttonYes",
+   "value": "Ja"
+  },
+  {
+   "name": "calendarAllDayLong",
+   "value": "Hela dagen"
+  },
+  {
+   "name": "calendarNotInvited",
+   "value": "Du är inte inbjuden"
+  },
+  {
+   "name": "calendarOrganizerName",
+   "value": "%s (Arrangör)"
+  },
+  {
+   "name": "ccTitle",
+   "value": "Kopia:"
+  },
+  {
+   "name": "cc_addUrl",
+   "value": "Lägg till webbadress"
+  },
+  {
+   "name": "cc_alertDescription",
+   "value": "Fyll i alla obligatoriska fält (förnamn, efternamn, e-postadress, telefonnummer)."
+  },
+  {
+   "name": "cc_alertTitle",
+   "value": "Obligatoriska fält"
+  },
+  {
+   "name": "cc_buttonCreate",
+   "value": "Skapa"
+  },
+  {
+   "name": "cc_buttonMore",
+   "value": "Mer"
+  },
+  {
+   "name": "cc_company",
+   "value": "Företag"
+  },
+  {
+   "name": "cc_contactCardOnBoardingDescription",
+   "value": "Låt din QR-kod skannas med en enda gest. Dina kontakter kan lägga till dig på ett ögonblick, oavsett om de har internetuppkoppling eller inte."
+  },
+  {
+   "name": "cc_contactCardOnBoardingFirstItem",
+   "value": "All din information i en QR-kod"
+  },
+  {
+   "name": "cc_contactCardOnBoardingSecondItem",
+   "value": "Mottagaren behöver inte ha något konto"
+  },
+  {
+   "name": "cc_contactCardOnBoardingStart",
+   "value": "Kom igång"
+  },
+  {
+   "name": "cc_contactCardOnBoardingThirdItem",
+   "value": "Alltid tillgängligt, även offline"
+  },
+  {
+   "name": "cc_contactCardOnBoardingTitle",
+   "value": "Skapa ditt visitkort"
+  },
+  {
+   "name": "cc_contactCardTitle",
+   "value": "Kontaktkort"
+  },
+  {
+   "name": "cc_continueButton",
+   "value": "Fortsätt"
+  },
+  {
+   "name": "cc_deleteAlertDescription",
+   "value": "Är du säker på att du vill ta bort kontaktkortet som är kopplat till det här kontot?"
+  },
+  {
+   "name": "cc_deleteAlertTitle",
+   "value": "Ta bort kontaktkortet"
+  },
+  {
+   "name": "cc_deleteButton",
+   "value": "Ta bort"
+  },
+  {
+   "name": "cc_email",
+   "value": "E-post"
+  },
+  {
+   "name": "cc_facebook",
+   "value": "Facebook"
+  },
+  {
+   "name": "cc_firstName",
+   "value": "Förnamn"
+  },
+  {
+   "name": "cc_generalInformation",
+   "value": "Allmän information"
+  },
+  {
+   "name": "cc_instagram",
+   "value": "Instagram"
+  },
+  {
+   "name": "cc_lastName",
+   "value": "Efternamn"
+  },
+  {
+   "name": "cc_linkedIn",
+   "value": "LinkedIn"
+  },
+  {
+   "name": "cc_linksAndSocialNetwork",
+   "value": "Länkar och sociala nätverk"
+  },
+  {
+   "name": "cc_menuEdit",
+   "value": "Redigera"
+  },
+  {
+   "name": "cc_otherUrl",
+   "value": "Annan URL"
+  },
+  {
+   "name": "cc_phone",
+   "value": "Telefon"
+  },
+  {
+   "name": "cc_qrCodeGenerationError",
+   "value": "Det går inte att skapa QR-koden"
+  },
+  {
+   "name": "cc_sharedButton",
+   "value": "Dela"
+  },
+  {
+   "name": "cc_webSite",
+   "value": "Webbplats"
+  },
+  {
+   "name": "cc_x",
+   "value": "X"
+  },
+  {
+   "name": "comingSoon",
+   "value": "Kommer snart…"
+  },
+  {
+   "name": "commercialFolder",
+   "value": "Kampanjer"
+  },
+  {
+   "name": "composeMailboxCurrentTitle",
+   "value": "Skicka ett meddelande med adressen:"
+  },
+  {
+   "name": "composeMailboxSelectionTitle",
+   "value": "Välj avsändaradress:"
+  },
+  {
+   "name": "confirmLogoutDescription",
+   "value": "Är du säker på att du vill logga ut från %s?"
+  },
+  {
+   "name": "confirmLogoutTitle",
+   "value": "Logga ut"
+  },
+  {
+   "name": "confirmationToBlockAnExpeditorText",
+   "value": "Alla framtida meddelanden från %s kommer att flyttas till skräppostmappen."
+  },
+  {
+   "name": "confirmationToBlockMultipleExpeditorsText",
+   "value": "Alla framtida meddelanden från dessa avsändare flyttas till skräppostmappen."
+  },
+  {
+   "name": "contactActionAddToContacts",
+   "value": "Lägg till i kontakter"
+  },
+  {
+   "name": "contactActionCopyEmailAddress",
+   "value": "Kopiera e-postadress"
+  },
+  {
+   "name": "contactActionWriteEmail",
+   "value": "Skriv ett e-postmeddelande"
+  },
+  {
+   "name": "contactMe",
+   "value": "Jag"
+  },
+  {
+   "name": "contactsSearch",
+   "value": "Kontakter"
+  },
+  {
+   "name": "contentDescriptionButtonBack",
+   "value": "Tillbaka"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteDraft",
+   "value": "Ta bort utkast"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteHistory",
+   "value": "Ta bort historikpost"
+  },
+  {
+   "name": "contentDescriptionButtonExpandAccountSelection",
+   "value": "Expandera kontoval"
+  },
+  {
+   "name": "contentDescriptionButtonExpandCustomFolders",
+   "value": "Expandera anpassade mappar"
+  },
+  {
+   "name": "contentDescriptionButtonExpandFolder",
+   "value": "Expandera mapp %s"
+  },
+  {
+   "name": "contentDescriptionButtonExpandHeader",
+   "value": "Expandera rubrik"
+  },
+  {
+   "name": "contentDescriptionButtonExpandRecipients",
+   "value": "Visa detaljer"
+  },
+  {
+   "name": "contentDescriptionButtonFilterSearch",
+   "value": "Filtrera sökning"
+  },
+  {
+   "name": "contentDescriptionButtonMenu",
+   "value": "Meny"
+  },
+  {
+   "name": "contentDescriptionButtonNext",
+   "value": "Nästa"
+  },
+  {
+   "name": "contentDescriptionButtonSelectSignature",
+   "value": "Välj en annan signatur"
+  },
+  {
+   "name": "contentDescriptionButtonSettings",
+   "value": "Inställningar"
+  },
+  {
+   "name": "contentDescriptionButtonShowPassword",
+   "value": "Visa lösenord"
+  },
+  {
+   "name": "contentDescriptionButtonWarning",
+   "value": "Varning"
+  },
+  {
+   "name": "contentDescriptionContactAlreadyUsed",
+   "value": "Kontakt redan använd som mottagare"
+  },
+  {
+   "name": "contentDescriptionIconAttachments",
+   "value": "Har bilagor"
+  },
+  {
+   "name": "contentDescriptionIconCalendar",
+   "value": "Har kalenderhändelse"
+  },
+  {
+   "name": "contentDescriptionIconFavorite",
+   "value": "Är favorit"
+  },
+  {
+   "name": "contentDescriptionIconForward",
+   "value": "Vidarebefordrad"
+  },
+  {
+   "name": "contentDescriptionIconMention",
+   "value": "Du har blivit omnämnd."
+  },
+  {
+   "name": "contentDescriptionIconNewMail",
+   "value": "Ny"
+  },
+  {
+   "name": "contentDescriptionIconReply",
+   "value": "Svara"
+  },
+  {
+   "name": "contentDescriptionIconStorage",
+   "value": "Lagringsstatus"
+  },
+  {
+   "name": "contentDescriptionSelectedItem",
+   "value": "Vald"
+  },
+  {
+   "name": "contentDescriptionUnreadPastille",
+   "value": "Denna mapp innehåller olästa meddelanden"
+  },
+  {
+   "name": "contentDescriptionUserAvatar",
+   "value": "Användaravatar"
+  },
+  {
+   "name": "contentDescriptionWarningIcon",
+   "value": "Varning"
+  },
+  {
+   "name": "core_anErrorHasOccurred",
+   "value": "Ett fel har inträffat"
+  },
+  {
+   "name": "core_buttonCancel",
+   "value": "Avbryt"
+  },
+  {
+   "name": "core_buttonClose",
+   "value": "Stäng"
+  },
+  {
+   "name": "core_buttonCreateAccount",
+   "value": "Skapa ett konto"
+  },
+  {
+   "name": "core_buttonLater",
+   "value": "Senare"
+  },
+  {
+   "name": "core_buttonLogin",
+   "value": "Logga in"
+  },
+  {
+   "name": "core_buttonMaybe",
+   "value": "Kanske"
+  },
+  {
+   "name": "core_buttonNext",
+   "value": "Nästa"
+  },
+  {
+   "name": "core_buttonNo",
+   "value": "Nej"
+  },
+  {
+   "name": "core_buttonRetry",
+   "value": "Försök igen"
+  },
+  {
+   "name": "core_buttonSave",
+   "value": "Spara"
+  },
+  {
+   "name": "core_buttonUploadFromCamera",
+   "value": "Kamera"
+  },
+  {
+   "name": "core_buttonUploadFromFiles",
+   "value": "Bläddra bland filer"
+  },
+  {
+   "name": "core_buttonUploadFromGallery",
+   "value": "Foto- och videogalleri"
+  },
+  {
+   "name": "core_buttonYes",
+   "value": "Ja"
+  },
+  {
+   "name": "core_errorAppIntegrity",
+   "value": "Din enhet känns inte igen som säker"
+  },
+  {
+   "name": "core_errorDownload",
+   "value": "Nedladdningsfel"
+  },
+  {
+   "name": "core_errorDownloadInsufficientSpace",
+   "value": "Kan inte ladda ner: Otillräckligt utrymme"
+  },
+  {
+   "name": "core_errorLoginTitle",
+   "value": "Inloggningsfel"
+  },
+  {
+   "name": "core_joinTheBetaButton",
+   "value": "Gå med i betaprogrammet"
+  },
+  {
+   "name": "core_reviewAlertTitle",
+   "value": "Gillar du %s?"
+  },
+  {
+   "name": "core_themeDark",
+   "value": "Mörkt"
+  },
+  {
+   "name": "core_themeLight",
+   "value": "Ljust"
+  },
+  {
+   "name": "core_themeSystem",
+   "value": "System"
+  },
+  {
+   "name": "core_themeTitle",
+   "value": "Tema"
+  },
+  {
+   "name": "core_youHaveBeenDisconnectedLabel",
+   "value": "Du har kopplats bort"
+  },
+  {
+   "name": "createFolderName",
+   "value": "Mappens namn"
+  },
+  {
+   "name": "datePickerTitle",
+   "value": "Välj datum och tid"
+  },
+  {
+   "name": "dateTitle",
+   "value": "Datum:"
+  },
+  {
+   "name": "deleteAccountWarning",
+   "value": "Raderingen av ditt konto blir slutgiltig. Du kommer inte att kunna återaktivera ditt konto."
+  },
+  {
+   "name": "deleteFolderDialogDescription",
+   "value": "Innehållet i mappen %s kommer att raderas permanent utan att gå via papperskorgen."
+  },
+  {
+   "name": "deleteFolderDialogTitle",
+   "value": "Ta bort mapp"
+  },
+  {
+   "name": "disabledFeatureFlagDescription",
+   "value": "Du kommer snart att kunna låsa upp begränsningarna för din ik.me e-postadress\n(lagringsgräns, anpassat schema, sändning och mer…)"
+  },
+  {
+   "name": "disabledFeatureFlagTitle",
+   "value": "Behöver du mer lagring och funktioner?"
+  },
+  {
+   "name": "downloadAlertDescription",
+   "value": "Nedladdningen kan ta en stund."
+  },
+  {
+   "name": "draftFolder",
+   "value": "Utkast"
+  },
+  {
+   "name": "draftPrefix",
+   "value": "(Utkast)"
+  },
+  {
+   "name": "editSendDescription",
+   "value": "Detta meddelande kommer att flyttas till dina utkast för att skickas när du vill."
+  },
+  {
+   "name": "editSendTitle",
+   "value": "Redigera sändning"
+  },
+  {
+   "name": "emailWithoutSubjectDescription",
+   "value": "Du är på väg att skicka ett meddelande utan ämne. Vill du fortsätta?"
+  },
+  {
+   "name": "emailWithoutSubjectTitle",
+   "value": "Tomt ämne"
+  },
+  {
+   "name": "emojiPickerCategoryActivities",
+   "value": "Aktiviteter"
+  },
+  {
+   "name": "emojiPickerCategoryAnimalsAndNature",
+   "value": "Djur och natur"
+  },
+  {
+   "name": "emojiPickerCategoryFlags",
+   "value": "Flaggor"
+  },
+  {
+   "name": "emojiPickerCategoryFoodAndDrink",
+   "value": "Mat och dryck"
+  },
+  {
+   "name": "emojiPickerCategoryObjects",
+   "value": "Objekt"
+  },
+  {
+   "name": "emojiPickerCategoryPeopleAndBody",
+   "value": "Personer och kroppar"
+  },
+  {
+   "name": "emojiPickerCategoryRecentlyUsed",
+   "value": "Nyligen använda"
+  },
+  {
+   "name": "emojiPickerCategorySmileysAndEmotion",
+   "value": "Smileys och känslor"
+  },
+  {
+   "name": "emojiPickerCategorySymbols",
+   "value": "Symboler"
+  },
+  {
+   "name": "emojiPickerCategoryTravelAndPlaces",
+   "value": "Resor och platser"
+  },
+  {
+   "name": "emojiPickerResultsTitle",
+   "value": "Resultat"
+  },
+  {
+   "name": "emptyStateFolderDescription",
+   "value": "Det finns inget att se här."
+  },
+  {
+   "name": "emptyStateFolderTitle",
+   "value": "Denna mapp är tom"
+  },
+  {
+   "name": "emptyStateHistoryDescription",
+   "value": "Sök efter kontakt eller nyckelord"
+  },
+  {
+   "name": "emptyStateInboxDescription",
+   "value": "Skriv ett nytt e-postmeddelande genom att klicka på \"Nytt meddelande\" längst ner till höger."
+  },
+  {
+   "name": "emptyStateInboxTitle",
+   "value": "Du har inga e-postmeddelanden"
+  },
+  {
+   "name": "emptyStateNetworkDescription",
+   "value": "Kontrollera din anslutning eller anslut till internet för att kunna läsa dina e-postmeddelanden."
+  },
+  {
+   "name": "emptyStateNetworkTitle",
+   "value": "Du är inte ansluten till internet"
+  },
+  {
+   "name": "emptyStateSearchDescription",
+   "value": "Vi hittade inga e-postmeddelanden som matchar din sökning."
+  },
+  {
+   "name": "emptyStateSearchTitle",
+   "value": "Inga resultat"
+  },
+  {
+   "name": "emptyStateTrashDescription",
+   "value": "Flytta meddelandena till papperskorgen. De kommer att raderas permanent efter 30 dagar."
+  },
+  {
+   "name": "emptyStateTrashTitle",
+   "value": "Papperskorgen är tom"
+  },
+  {
+   "name": "enableFilterButton",
+   "value": "Aktivera filter"
+  },
+  {
+   "name": "encryptedButtonSeeConcernedRecipients",
+   "value": "Se berörda mottagare"
+  },
+  {
+   "name": "encryptedMessageAddPasswordButton",
+   "value": "Skydda med lösenord"
+  },
+  {
+   "name": "encryptedMessageAddPasswordInformation",
+   "value": "Lösenord krävs endast för mottagare utanför Infomaniak. För dem upphör meddelandet att gälla 30 dagar efter sändning."
+  },
+  {
+   "name": "encryptedMessageDisableEncryptionButton",
+   "value": "Inaktivera kryptering"
+  },
+  {
+   "name": "encryptedMessageHeader",
+   "value": "Detta meddelande är krypterat."
+  },
+  {
+   "name": "encryptedMessageHeaderPasswordExpiryDate",
+   "value": "Detta meddelande har krypterats och upphör att gälla %s endast för mottagare som inte kan dra nytta av automatisk kryptering."
+  },
+  {
+   "name": "encryptedMessagePasswordConcernedUserTitle",
+   "value": "Berörda mottagare"
+  },
+  {
+   "name": "encryptedMessagePasswordLabel",
+   "value": "Dela detta lösenord via privat meddelande. Du kommer inte att kunna kopiera det när du väl har skickat det."
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionActivated",
+   "value": "Kryptering har aktiverats"
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionDisabled",
+   "value": "Krypteringen har inaktiverats"
+  },
+  {
+   "name": "encryptedMessageSnackbarProtectAction",
+   "value": "Skydda"
+  },
+  {
+   "name": "encryptedMessageSnackbarScheduledUnavailable",
+   "value": "Schemalagda e-postmeddelanden är inte tillgängliga för krypterade meddelanden"
+  },
+  {
+   "name": "encryptedMessageUpdatePasswordButton",
+   "value": "Ändra lösenord"
+  },
+  {
+   "name": "encryptedPasswordProtectionTitle",
+   "value": "Lösenordsskydd"
+  },
+  {
+   "name": "encryptedProtectionAdDescription",
+   "value": "Skydda ditt meddelande från obehörig åtkomst med Infomaniak-kryptering."
+  },
+  {
+   "name": "encryptedProtectionAdDescription1",
+   "value": "Meddelandets ämne förblir synligt, men innehållet är helt säkert."
+  },
+  {
+   "name": "encryptedProtectionAdDescription2",
+   "value": "Ett lösenord krävs för mottagare utanför Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdTitle",
+   "value": "Kryptera dina konfidentiella meddelanden"
+  },
+  {
+   "name": "encryptedRecipientRequiringPasswordTitle",
+   "value": "Mottagare med lösenord (%d)"
+  },
+  {
+   "name": "encryptedStatePanelEnable",
+   "value": "Ditt meddelande är skyddat."
+  },
+  {
+   "name": "encryptedStatePanelIncomplete",
+   "value": "Ett lösenord krävs för att slutföra sändningen."
+  },
+  {
+   "name": "encryptedStatePanelStatePartialLabel",
+   "value": "Delvis"
+  },
+  {
+   "name": "encryptedStatePanelTitle",
+   "value": "Kryptering"
+  },
+  {
+   "name": "enterPasswordTitle",
+   "value": "Ange lösenord"
+  },
+  {
+   "name": "errorAlreadyLinkedMailbox",
+   "value": "Denna e-postadress är redan länkad till ditt konto"
+  },
+  {
+   "name": "errorAtLeastOneRecipient",
+   "value": "Minst en mottagare krävs"
+  },
+  {
+   "name": "errorAttachmentNotFound",
+   "value": "Bilagan kan inte hittas"
+  },
+  {
+   "name": "errorCalendarChoiceCouldNotBeSent",
+   "value": "Ett fel inträffade när ditt svar skulle skickas"
+  },
+  {
+   "name": "errorCancelAttachmentsUploadInProgress",
+   "value": "Vissa bilagor importeras fortfarande. Om du stänger vyn kommer bilagorna att gå förlorade."
+  },
+  {
+   "name": "errorDraftNotFound",
+   "value": "Utkastet kan inte hittas"
+  },
+  {
+   "name": "errorEditScheduledMessage",
+   "value": "Schemalagda eller skickade meddelanden kan inte redigeras"
+  },
+  {
+   "name": "errorEmojiReactionAlreadyUsed",
+   "value": "Du har redan reagerat med denna reaktion"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedDraft",
+   "value": "Du kan inte reagera på ett utkast"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedScheduledDraft",
+   "value": "Du kan inte reagera på ett schemalagt e-postmeddelande"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedSpam",
+   "value": "Du kan inte reagera på ett e-postmeddelande markerat som spam"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedTrash",
+   "value": "Du kan inte reagera på ett e-postmeddelande i papperskorgen"
+  },
+  {
+   "name": "errorEmojiReactionMaxReactionReached",
+   "value": "Du har nått det maximala antalet reaktioner för detta e-postmeddelande"
+  },
+  {
+   "name": "errorEmojiReactionMaxRecipient",
+   "value": "Du kan inte reagera på ett e-postmeddelande med fler än 20 mottagare"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyEncrypted",
+   "value": "Du kan inte reagera på ett krypterat e-postmeddelande"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotAllowed",
+   "value": "Du kan inte reagera på denna typ av e-postmeddelande"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotValid",
+   "value": "Du kan inte reagera på detta e-postmeddelande"
+  },
+  {
+   "name": "errorEmojiReactionRecipientNotAllowed",
+   "value": "Endast mottagare och avsändare kan reagera på detta e-postmeddelande"
+  },
+  {
+   "name": "errorEventCouldNotBeOpenedInMyCalendar",
+   "value": "Ett fel uppstod när händelsen öppnades i Infomaniak Calendar"
+  },
+  {
+   "name": "errorFolderDoesNotExist",
+   "value": "Mappen existerar inte"
+  },
+  {
+   "name": "errorFolderNotFound",
+   "value": "Mappen hittades inte"
+  },
+  {
+   "name": "errorInvalidAttachment",
+   "value": "Ogiltig bilaga"
+  },
+  {
+   "name": "errorInvalidCredentials",
+   "value": "Ogiltig e-postadress eller lösenord"
+  },
+  {
+   "name": "errorInvalidEmailAddress",
+   "value": "Ogiltig e-postadress"
+  },
+  {
+   "name": "errorLoadingMessage",
+   "value": "Detta meddelande kunde inte laddas ner från servern."
+  },
+  {
+   "name": "errorLoginDescription",
+   "value": "Anslutningen misslyckades."
+  },
+  {
+   "name": "errorMailboxLocked",
+   "value": "Denna postlåda är låst"
+  },
+  {
+   "name": "errorMailboxUnavailable",
+   "value": "Den här e-postadressen är inte tillgänglig"
+  },
+  {
+   "name": "errorMaxNumberOfScheduledSnoozeReached",
+   "value": "Du har nått det maximala antalet schemalagda väntelägen"
+  },
+  {
+   "name": "errorMessageCannotBeSnoozed",
+   "value": "Detta meddelande kan inte sättas i vänteläge"
+  },
+  {
+   "name": "errorMessageNotFound",
+   "value": "Meddelandet hittades inte"
+  },
+  {
+   "name": "errorMessageNotSnoozed",
+   "value": "Detta meddelande är inte för närvarande i vänteläge"
+  },
+  {
+   "name": "errorMessageSnoozeAlreadyScheduled",
+   "value": "Ett vänteläge är redan schemalagt för detta meddelande"
+  },
+  {
+   "name": "errorMoveDestinationNotFound",
+   "value": "Målmappen existerar inte"
+  },
+  {
+   "name": "errorNewFolderAlreadyExists",
+   "value": "Mappen finns redan"
+  },
+  {
+   "name": "errorNewFolderInvalidCharacter",
+   "value": "Mappnamnet innehåller ogiltiga tecken"
+  },
+  {
+   "name": "errorNewFolderNameTooLong",
+   "value": "Mappnamnet får inte överstiga 255 tecken"
+  },
+  {
+   "name": "errorRefusedRecipients",
+   "value": "Servern vägrar alla mottagare"
+  },
+  {
+   "name": "errorRefusedSender",
+   "value": "Servern vägrar avsändaren"
+  },
+  {
+   "name": "errorScheduleDelayTooShort",
+   "value": "Du kan inte schemalägga ett e-postmeddelande mindre än %d minuter framåt i tiden"
+  },
+  {
+   "name": "errorScheduledSnoozeDelayTooShort",
+   "value": "Minimitiden för att sätta ett e-postmeddelande i vänteläge är %d minuter"
+  },
+  {
+   "name": "errorSendLimitExceeded",
+   "value": "Sändningsgränsen nådd"
+  },
+  {
+   "name": "errorTooManyRecipients",
+   "value": "För många mottagare"
+  },
+  {
+   "name": "errorUnableToCreateFolder",
+   "value": "Kunde inte skapa mappen"
+  },
+  {
+   "name": "errorUnableToFlushFolder",
+   "value": "Mappen kan inte tömmas"
+  },
+  {
+   "name": "errorUnknown",
+   "value": "Okänt fel"
+  },
+  {
+   "name": "euriaTranslateMessage",
+   "value": "Euria översätter ditt meddelande…"
+  },
+  {
+   "name": "expandMessage",
+   "value": "Visa meddelande"
+  },
+  {
+   "name": "expeditorAuthenticationDescription",
+   "value": "Avsändarens ursprung har autentiserats."
+  },
+  {
+   "name": "externalDialogConfirmButton",
+   "value": "Jag förstår"
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor",
+   "value": "Avsändaren %s är inte en del av din organisation eller dina kontakter. Var försiktig om du delar känslig information."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural",
+   "value": "Vissa avsändare är inte en del av din organisation eller dina kontakter. Var försiktig om du delar känslig information."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient",
+   "value": "Mottagaren %s är inte en del av din organisation eller dina kontakter. Var försiktig om du delar känslig information."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural",
+   "value": "Vissa mottagare är inte en del av din organisation eller dina kontakter. Var försiktig om du delar känslig information."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogTitleExpeditor",
+   "value": "Extern avsändare"
+  },
+  {
+   "name": "externalDialogTitleRecipient",
+   "value": "Extern mottagare"
+  },
+  {
+   "name": "externalTag",
+   "value": "Extern"
+  },
+  {
+   "name": "failToOpenDraft",
+   "value": "Misslyckades med att öppna utkast"
+  },
+  {
+   "name": "faqUrl",
+   "value": "https://www.infomaniak.com/en/support/faq/admin2/email-service"
+  },
+  {
+   "name": "favoritesFolder",
+   "value": "Favoriter"
+  },
+  {
+   "name": "filterFocusAllowedMailboxesTitle",
+   "value": "Tillåtna brevlådor"
+  },
+  {
+   "name": "filterFocusDescription",
+   "value": "Tillåt notiser för valda brevlådor."
+  },
+  {
+   "name": "filterFocusTitle",
+   "value": "Filtrera brevlådor"
+  },
+  {
+   "name": "fromTitle",
+   "value": "Från:"
+  },
+  {
+   "name": "genericMessageTranslated",
+   "value": "Meddelande översatt"
+  },
+  {
+   "name": "groupContactsTitle",
+   "value": "Grupp: %s"
+  },
+  {
+   "name": "helpChatbot",
+   "value": "Chatbot"
+  },
+  {
+   "name": "helpFAQ",
+   "value": "FAQ"
+  },
+  {
+   "name": "helpSubtitle",
+   "value": "För att hjälpa dig"
+  },
+  {
+   "name": "ial_buttonCreateAccount",
+   "value": "Skapa ett konto"
+  },
+  {
+   "name": "ial_buttonLogin",
+   "value": "Logga in"
+  },
+  {
+   "name": "ial_buttonStart",
+   "value": "Starta"
+  },
+  {
+   "name": "ial_buttonUseOtherAccount",
+   "value": "Använd ett annat konto"
+  },
+  {
+   "name": "ial_crossAppLoginAccountsLoaderTitle",
+   "value": "Hämtar dina konton…"
+  },
+  {
+   "name": "ial_selectAccountPanelTitle",
+   "value": "Välj ett eller flera konton"
+  },
+  {
+   "name": "ial_selectSingleAccountPanelTitle",
+   "value": "Välj ett konto"
+  },
+  {
+   "name": "inboxFolder",
+   "value": "Inkorg"
+  },
+  {
+   "name": "kSuiteProQuotasAlertDescription",
+   "value": "Din e-postlagring är nästan full. Uppgradera till obegränsad lagring och lås upp nya funktioner."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullDescription",
+   "value": "Din e-postlagring är full. Uppgradera till obegränsad lagring och lås upp nya funktioner."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullTitle",
+   "value": "Din e-postlagring är full"
+  },
+  {
+   "name": "ks_kSuiteBusinessKChatLabel",
+   "value": "kChat: delade kanaler, obegränsad integration med andra applikationer"
+  },
+  {
+   "name": "ks_kSuiteBusinessKDriveLabel",
+   "value": "kDrive: innehållssökning, utökad versionshistorik"
+  },
+  {
+   "name": "ks_kSuiteBusinessMicrosoftLabel",
+   "value": "Integration med Microsoft Office Online"
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferDescription",
+   "value": "Optimera dina utbyten och strukturera samarbete i hela din organisation."
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferTitle",
+   "value": "Få större inverkan och kontroll med företagserbjudandet"
+  },
+  {
+   "name": "ks_kSuiteBusinessSecurityLabel",
+   "value": "Säkerhet: SSO-inloggning, PC-säkerhetskopiering, etc."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseFunctionalityLabel",
+   "value": "Avancerade funktioner: Premium Support, Anpassat Varumärke, etc."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKChatLabel",
+   "value": "kChat: 200 externa användare, upp till 1000 offentliga/privata kanaler"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKDriveLabel",
+   "value": "kDrive: 365-dagars filversionsbevarande"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferDescription",
+   "value": "En säker samarbetsmiljö för även de mest krävande teamen."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferTitle",
+   "value": "Säkra, centralisera, kontrollera med Enterprise-erbjudandet"
+  },
+  {
+   "name": "ks_kSuiteGetProDescription",
+   "value": "Skapa och samarbeta utan gränser"
+  },
+  {
+   "name": "ks_kSuiteGetProTitle",
+   "value": "Skaffa kSuite"
+  },
+  {
+   "name": "ks_kSuiteMoreLabel",
+   "value": "Och mycket, mycket mer!"
+  },
+  {
+   "name": "ks_kSuiteStandardEuriaLabel",
+   "value": "Euria: videotranskription, bildskapande, etc."
+  },
+  {
+   "name": "ks_kSuiteStandardKChatLabel",
+   "value": "kChat: obegränsad meddelandehistorik, fler kanaler, etc."
+  },
+  {
+   "name": "ks_kSuiteStandardMailLabel",
+   "value": "Mail: obegränsad e-postlagring, schemalagda utskick, etc."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferDescription",
+   "value": "Ge ditt team de nödvändiga verktygen för att samarbeta effektivt dagligen."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferTitle",
+   "value": "Gå upp ett växel med standarderbjudandet"
+  },
+  {
+   "name": "ks_kSuiteStorageLabel",
+   "value": "%s per kDrive och kChat molnlagringsanvändare"
+  },
+  {
+   "name": "ks_kSuiteUpgradeButton",
+   "value": "UTVECKLA"
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetails",
+   "value": "För att uppgradera ditt erbjudande, använd webbgränssnittet."
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetailsContactAdmin",
+   "value": "Kontakta din administratör för att uppgradera ditt erbjudande."
+  },
+  {
+   "name": "lastEventOccurrence",
+   "value": "Återkommande händelse, senaste förekomsten den"
+  },
+  {
+   "name": "lastSelectedSchedule",
+   "value": "Senaste valda schemat"
+  },
+  {
+   "name": "laterThisMorning",
+   "value": "Senare i morse"
+  },
+  {
+   "name": "loadingText",
+   "value": "Laddar…"
+  },
+  {
+   "name": "lockAppTitle",
+   "value": "Applikationen är låst"
+  },
+  {
+   "name": "lockedMailboxBottomSheetDescription",
+   "value": "Åtkomst till din postlåda är för närvarande blockerad.\nFör mer information, läs FAQ."
+  },
+  {
+   "name": "lockedMailboxBottomSheetTitle",
+   "value": "Postlådan %s är blockerad"
+  },
+  {
+   "name": "lockedMailboxViewDescription",
+   "value": "För mer information:"
+  },
+  {
+   "name": "lockedMailboxViewTitle",
+   "value": "Vissa av dina postlådor är blockerade"
+  },
+  {
+   "name": "macUsageDisclaimerTitle",
+   "value": "Den här appen fungerar på macOS, men är optimerad för mobil och surfplatta."
+  },
+  {
+   "name": "mailPremiumUpgradeDescription",
+   "value": "Få mer lagring och nya funktioner med din e-postadress."
+  },
+  {
+   "name": "mailPremiumUpgradeDetails",
+   "value": "För att dra nytta av Premium, ändra ditt erbjudande från ditt webbgränssnitt."
+  },
+  {
+   "name": "mailPremiumUpgradeTitle",
+   "value": "Ta det till nästa nivå med Premium-planen"
+  },
+  {
+   "name": "manageSignatures",
+   "value": "Hantera mina signaturer"
+  },
+  {
+   "name": "menuDrawerAdvancedActions",
+   "value": "Avancerade åtgärder"
+  },
+  {
+   "name": "menuDrawerMailboxStorage",
+   "value": "%1$s / %2$s använt"
+  },
+  {
+   "name": "messageComesFromDiscussionList",
+   "value": "Detta meddelande kommer från en diskussionslista."
+  },
+  {
+   "name": "messageDetailsDateAt",
+   "value": "%1$s kl %2$s"
+  },
+  {
+   "name": "messageDetailsYesterday",
+   "value": "Igår"
+  },
+  {
+   "name": "messageForwardHeader",
+   "value": "Vidarebefordrat meddelande"
+  },
+  {
+   "name": "messageHideQuotedText",
+   "value": "Dölj konversationen"
+  },
+  {
+   "name": "messageIsDraftOption",
+   "value": "Utkast"
+  },
+  {
+   "name": "messageIsSending",
+   "value": "Skickar…"
+  },
+  {
+   "name": "messageIsSpamBecauseSenderIsBlocked",
+   "value": "Detta meddelande visas i spam-mappen eftersom %s finns på listan över blockerade avsändare."
+  },
+  {
+   "name": "messageIsSpamShouldActivateFilter",
+   "value": "Detta meddelande anses vara spam. För säkerhets skull rekommenderar vi dig att aktivera ditt spamfilter."
+  },
+  {
+   "name": "messageIsSpamShouldMoveToSpam",
+   "value": "Detta meddelande anses vara spam. Vi rekommenderar dig att flytta det till mappen \"Spam\"."
+  },
+  {
+   "name": "messageMenuTitle",
+   "value": "Meddelande"
+  },
+  {
+   "name": "messageReplyHeader",
+   "value": "Den %1$s skrev %2$s:"
+  },
+  {
+   "name": "messageShowQuotedText",
+   "value": "Visa konversationen"
+  },
+  {
+   "name": "messageSummary",
+   "value": "Meddelandesammanfattning"
+  },
+  {
+   "name": "messageSummaryErrorRetry",
+   "value": "Euria kunde inte sammanfatta detta meddelande. Försök igen."
+  },
+  {
+   "name": "messageSummaryLoading",
+   "value": "Meddelandesammanfattning…"
+  },
+  {
+   "name": "messageTranslateErrorRetry",
+   "value": "Euria kunde inte översätta detta meddelande. Försök igen."
+  },
+  {
+   "name": "messageTranslatedTitle",
+   "value": "Översatt i %s"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionButton",
+   "value": "Hantera min prenumeration"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionLabel",
+   "value": "För att avbryta eller ändra frekvensen av din prenumeration, gå till dina Apple Store-inställningar."
+  },
+  {
+   "name": "mks_myKSuiteDashboardDataUnlimited",
+   "value": "Obegränsat"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeMailLabel",
+   "value": "En gratis e-postadress för livet"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialButton",
+   "value": "Starta din kostnadsfria provperiod"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialDescription",
+   "value": "Få mer funktionalitet och lagring med my kSuite+"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialTitle",
+   "value": "30 dagar gratis"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityCustomReminders",
+   "value": "Anpassa otillgängliga tider för påminnelser och schemalagda utskick"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityLimit",
+   "value": "Begränsade dagliga utskick"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityMailAndDrive",
+   "value": "Lagring för Mail och kDrive"
+  },
+  {
+   "name": "mks_myKSuiteDashboardLimitedFunctionalityLabel",
+   "value": "Begränsad funktionalitet"
+  },
+  {
+   "name": "mks_myKSuiteDashboardPaymentMethod",
+   "value": "Betalningsmetod"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTitle",
+   "value": "Min prenumeration"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTrialPeriod",
+   "value": "Provperiod"
+  },
+  {
+   "name": "mks_myKSuiteDashboardUntil",
+   "value": "Till %s"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionButton",
+   "value": "Hantera mitt erbjudande"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionDescription",
+   "value": "För att hantera eller avbryta din prenumeration, logga in på kSuite webbgränssnittet"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeBenefitsTitle",
+   "value": "DINA FÖRDELAR"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDescription",
+   "value": "Mer utrymme, fler möjligheter och mer flexibilitet för att göra vad du älskar."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDetails",
+   "value": "För att dra nytta av my kSuite+, ändra ditt erbjudande från ditt webbgränssnitt."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDriveLabel",
+   "value": "1 eller 6 TB för dina foton, dokument och filer"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDropboxLabel",
+   "value": "Dropboxar, PDF-redigering…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeLabel",
+   "value": "Och ännu mer!"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeRedirectLabel",
+   "value": "Omdirigeringar, anpassade påminnelser…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeTitle",
+   "value": "Ge dina idéer mer utrymme"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeUnlimitedMailLabel",
+   "value": "Obegränsad e-postlagring och utskick"
+  },
+  {
+   "name": "mondayAfternoon",
+   "value": "Måndag eftermiddag"
+  },
+  {
+   "name": "mondayMorning",
+   "value": "Måndag morgon"
+  },
+  {
+   "name": "moreInfo",
+   "value": "Mer information"
+  },
+  {
+   "name": "moveInSpamButton",
+   "value": "Flytta till Spam"
+  },
+  {
+   "name": "myKSuiteQuotasAlertDescription",
+   "value": "När du har nått denna gräns kommer du inte längre att kunna skicka eller ta emot meddelanden. Frigör utrymme eller uppgradera till my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullDescription",
+   "value": "Frigör utrymme eller uppgradera till my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullTitle",
+   "value": "Mottagning och sändning av meddelanden blockerad"
+  },
+  {
+   "name": "myKSuiteQuotasAlertTitle",
+   "value": "Lagringsgränsen nästan nådd"
+  },
+  {
+   "name": "myKSuiteSpaceFullAlert",
+   "value": "Det finns inte tillräckligt med lagringsutrymme för att utföra denna åtgärd."
+  },
+  {
+   "name": "myKSuiteSubscriptionTitle",
+   "value": "Min prenumeration"
+  },
+  {
+   "name": "newAccountDescription",
+   "value": "Kommunicera och lagra dina dokument och foton i ett reklamfritt ekosystem som respekterar din integritet"
+  },
+  {
+   "name": "newAccountStorageDrive",
+   "value": "15 GB kDrive-lagring"
+  },
+  {
+   "name": "newAccountStorageMail",
+   "value": "20 GB gratis e-postlagring"
+  },
+  {
+   "name": "newAccountTitle",
+   "value": "Skapa din livslånga gratis e-postadress"
+  },
+  {
+   "name": "newFolderDialogHint",
+   "value": "Mappnamn"
+  },
+  {
+   "name": "newFolderDialogMovePositiveButton",
+   "value": "Skapa och flytta"
+  },
+  {
+   "name": "newFolderDialogTitle",
+   "value": "Ny mapp"
+  },
+  {
+   "name": "newMessagePlaceholderTitle",
+   "value": "Skriv ditt meddelande"
+  },
+  {
+   "name": "nextEventOccurrence",
+   "value": "Återkommande händelse, nästa förekomst den"
+  },
+  {
+   "name": "nextMonday",
+   "value": "Nästa måndag"
+  },
+  {
+   "name": "noBodyDescription",
+   "value": "Detta meddelande är tomt."
+  },
+  {
+   "name": "noConnection",
+   "value": "Ingen anslutning"
+  },
+  {
+   "name": "noConversationSelected",
+   "value": "Ingen konversation vald i %s"
+  },
+  {
+   "name": "noFolderTitle",
+   "value": "Du har inte någon mapp än…"
+  },
+  {
+   "name": "noMailboxDescription",
+   "value": "Du har ingen e-postadress kopplad till ditt Infomaniak-konto."
+  },
+  {
+   "name": "noMailboxTitle",
+   "value": "Ingen e-postadress kopplad till detta konto"
+  },
+  {
+   "name": "noNetwork",
+   "value": "Ingen internetanslutning"
+  },
+  {
+   "name": "noSubjectTitle",
+   "value": "(inget ämne)"
+  },
+  {
+   "name": "noUpdatedAt",
+   "value": "Aldrig uppdaterad"
+  },
+  {
+   "name": "notification2faApproval",
+   "value": "Bekräfta inloggning"
+  },
+  {
+   "name": "notificationGeneralChannelName",
+   "value": "Allmänna aviseringar"
+  },
+  {
+   "name": "notificationNewEmail",
+   "value": "Du kan ha fått nya meddelanden"
+  },
+  {
+   "name": "notificationTitle2faApproval",
+   "value": "Infomaniak Mail"
+  },
+  {
+   "name": "notificationTitleArchive",
+   "value": "Arkiverad"
+  },
+  {
+   "name": "notificationTitleCouldNotSaveDraft",
+   "value": "Utkastet kunde inte sparas"
+  },
+  {
+   "name": "notificationTitleCouldNotSendDraft",
+   "value": "E-postmeddelandet kunde inte skickas"
+  },
+  {
+   "name": "notificationTitleDelete",
+   "value": "Borttagen"
+  },
+  {
+   "name": "onBoardingContactsDescription",
+   "value": "Denna åtkomst gör att du enkelt kan skriva till dina kontakter från Infomaniak Mail.\nVi respekterar din integritet och dina kontakter kommer inte att användas för något annat ändamål."
+  },
+  {
+   "name": "onBoardingContactsTitle",
+   "value": "Tillåt appen att komma åt dina kontakter"
+  },
+  {
+   "name": "onBoardingDescription2",
+   "value": "Anpassa dina genvägar fritt i appinställningarna."
+  },
+  {
+   "name": "onBoardingDescription3",
+   "value": "Arkivera, ta bort, flytta eller favorisera flera meddelanden samtidigt."
+  },
+  {
+   "name": "onBoardingDescription4",
+   "value": "Skapa en gratis adress eller anslut till ett befintligt Infomaniak-konto."
+  },
+  {
+   "name": "onBoardingNotificationsDescription",
+   "value": "Miss inte några viktiga e-postmeddelanden och svara snabbt genom att aktivera aviseringar."
+  },
+  {
+   "name": "onBoardingNotificationsTitle",
+   "value": "Aktivera aviseringar"
+  },
+  {
+   "name": "onBoardingTitle1",
+   "value": "Välj ditt tema"
+  },
+  {
+   "name": "onBoardingTitle2",
+   "value": "Spara tid med svepåtgärder"
+  },
+  {
+   "name": "onBoardingTitle3",
+   "value": "Tryck på ett meddelande i några sekunder för att markera flera meddelanden"
+  },
+  {
+   "name": "onBoardingTitle4",
+   "value": "Kom igång!"
+  },
+  {
+   "name": "organizationName",
+   "value": "Organisation: %s"
+  },
+  {
+   "name": "otherOrganisation",
+   "value": "Annan"
+  },
+  {
+   "name": "pickerNoSelection",
+   "value": "Inget val"
+  },
+  {
+   "name": "pleaseLogInFirst",
+   "value": "Logga först in i Infomaniak Mail-appen."
+  },
+  {
+   "name": "previewMultiReaction",
+   "value": "%1$s %2$s och %3$s person reagerade"
+  },
+  {
+   "name": "previewMultiReaction_plural",
+   "value": "%1$s %2$s och %3$s personer reagerade"
+  },
+  {
+   "name": "previewMultiReaction_plural_2",
+   "value": ""
+  },
+  {
+   "name": "previewMultiReaction_plural_3",
+   "value": ""
+  },
+  {
+   "name": "previewReaction",
+   "value": "%2$s %1$s reagerade"
+  },
+  {
+   "name": "reactionsAll",
+   "value": "Alla"
+  },
+  {
+   "name": "reactionsTitle",
+   "value": "Reaktioner"
+  },
+  {
+   "name": "readFAQ",
+   "value": "Läs FAQ"
+  },
+  {
+   "name": "recentSearchesTitle",
+   "value": "Senaste sökningar"
+  },
+  {
+   "name": "renameFolder",
+   "value": "Byt namn på mappen"
+  },
+  {
+   "name": "reportDisplayProblemDescription",
+   "value": "Samtycker du till att dela dina data med våra utvecklare så att de kan hjälpa dig med ditt problem?"
+  },
+  {
+   "name": "reportDisplayProblemTitle",
+   "value": "Rapportera ett visningsproblem"
+  },
+  {
+   "name": "reportPhishingTitle",
+   "value": "Rapportera ett nätfiskeförsök"
+  },
+  {
+   "name": "restoreEmailsBackupDate",
+   "value": "Säkerhetskopieringsdatum"
+  },
+  {
+   "name": "restoreEmailsNoBackup",
+   "value": "Ingen säkerhetskopia hittades"
+  },
+  {
+   "name": "restoreEmailsText",
+   "value": "Alla e-postmeddelanden kommer tillbaka till din inkorg."
+  },
+  {
+   "name": "restoreEmailsTitle",
+   "value": "Återställ e-post"
+  },
+  {
+   "name": "reviewAlertTitle",
+   "value": "Gillar du Infomaniak Mail?"
+  },
+  {
+   "name": "saveMailInkDrive",
+   "value": "Spara i kDrive"
+  },
+  {
+   "name": "scheduleSendingTitle",
+   "value": "Schemalägg sändning"
+  },
+  {
+   "name": "scheduledEmailHeader",
+   "value": "Detta e-postmeddelande kommer att skickas detta datum: %s"
+  },
+  {
+   "name": "scheduledMessagesFolder",
+   "value": "Schemalagda meddelanden"
+  },
+  {
+   "name": "searchAction",
+   "value": "Sök"
+  },
+  {
+   "name": "searchAllMessages",
+   "value": "Alla meddelanden"
+  },
+  {
+   "name": "searchFieldPlaceholder",
+   "value": "Sök e-post"
+  },
+  {
+   "name": "searchFilterAttachment",
+   "value": "Bilagor"
+  },
+  {
+   "name": "searchFilterFolder",
+   "value": "Alla mappar"
+  },
+  {
+   "name": "searchFilterRead",
+   "value": "Lästa"
+  },
+  {
+   "name": "searchFilterUnread",
+   "value": "Olästa"
+  },
+  {
+   "name": "searchFolderName",
+   "value": "Sök"
+  },
+  {
+   "name": "selectSignatureNone",
+   "value": "Ingen signatur"
+  },
+  {
+   "name": "send",
+   "value": "Skicka"
+  },
+  {
+   "name": "sendConfirmationAction",
+   "value": "Skicka bekräftelsen"
+  },
+  {
+   "name": "sentFolder",
+   "value": "Skickade meddelanden"
+  },
+  {
+   "name": "serverUnavailable",
+   "value": "Servrar otillgängliga"
+  },
+  {
+   "name": "setAsDefaultAppDescription",
+   "value": "Välj som standard en säker e-posttjänst som respekterar din integritet och miljön."
+  },
+  {
+   "name": "setAsDefaultAppTitle",
+   "value": "Gör Infomaniak till din standardapp för e-post"
+  },
+  {
+   "name": "settingsAccentColor",
+   "value": "Accentfärg"
+  },
+  {
+   "name": "settingsAccentColorDescription",
+   "value": "Välj accentfärg för applikationen"
+  },
+  {
+   "name": "settingsAccountManagementTitle",
+   "value": "Kontohantering"
+  },
+  {
+   "name": "settingsAppLock",
+   "value": "Applås"
+  },
+  {
+   "name": "settingsAutoAdvanceDescription",
+   "value": "Välj vad som ska visas när ett meddelande arkiveras eller tas bort"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadDescription",
+   "value": "Visa följande konversation vid arkivering eller borttagning"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadTitle",
+   "value": "Följande konversation"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsDescription",
+   "value": "Visa listan över konversationer vid arkivering eller borttagning"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsTitle",
+   "value": "Lista över konversationer"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadDescription",
+   "value": "Upprepar den senaste åtgärden du utförde"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadHint",
+   "value": "Väljer automatiskt nästa eller föregående konversation, beroende på din senaste interaktion."
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadTitle",
+   "value": "Upprepa senaste åtgärden"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadDescription",
+   "value": "Visa föregående konversation vid arkivering eller borttagning"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadTitle",
+   "value": "Föregående konversation"
+  },
+  {
+   "name": "settingsAutoAdvanceTitle",
+   "value": "Automatisk avancering"
+  },
+  {
+   "name": "settingsCancellationPeriodDescription",
+   "value": "Du har möjlighet att avbryta sändningen av ditt e-postmeddelande upp till 30 sekunder"
+  },
+  {
+   "name": "settingsCancellationPeriodTitle",
+   "value": "Sändningsavbrottstid"
+  },
+  {
+   "name": "settingsDataManagementTitle",
+   "value": "Datahantering"
+  },
+  {
+   "name": "settingsDefault",
+   "value": "Standard"
+  },
+  {
+   "name": "settingsDelaySeconds",
+   "value": "%d sekunder"
+  },
+  {
+   "name": "settingsDensityOptionCompact",
+   "value": "Kompakt"
+  },
+  {
+   "name": "settingsDensityOptionLarge",
+   "value": "Stor"
+  },
+  {
+   "name": "settingsDensityOptionNormal",
+   "value": "Normal"
+  },
+  {
+   "name": "settingsDisabled",
+   "value": "Inaktiverad"
+  },
+  {
+   "name": "settingsEnableMailDarkMode",
+   "value": "Visa e-postmeddelanden i mörkt läge"
+  },
+  {
+   "name": "settingsEnableNotifications",
+   "value": "Aktivera notiser"
+  },
+  {
+   "name": "settingsEnabled",
+   "value": "Aktiverad"
+  },
+  {
+   "name": "settingsExternalContentDescription",
+   "value": "Visa externt innehåll"
+  },
+  {
+   "name": "settingsExternalContentTitle",
+   "value": "Externt innehåll"
+  },
+  {
+   "name": "settingsInboxAlias",
+   "value": "Alias"
+  },
+  {
+   "name": "settingsInboxRedirect",
+   "value": "Omdirigeringar"
+  },
+  {
+   "name": "settingsInboxRules",
+   "value": "Regler"
+  },
+  {
+   "name": "settingsInboxType",
+   "value": "Inkorgstyp"
+  },
+  {
+   "name": "settingsMailboxGeneralAutoreply",
+   "value": "Automatiskt svar"
+  },
+  {
+   "name": "settingsMailboxGeneralFolders",
+   "value": "Mappinställningar"
+  },
+  {
+   "name": "settingsMailboxGeneralNotifications",
+   "value": "Aviseringar"
+  },
+  {
+   "name": "settingsMailboxGeneralSignature",
+   "value": "Signaturinställningar"
+  },
+  {
+   "name": "settingsOptionAlways",
+   "value": "Alltid"
+  },
+  {
+   "name": "settingsOptionAskMe",
+   "value": "Fråga mig"
+  },
+  {
+   "name": "settingsOptionThreadModeConversation",
+   "value": "Konversationer"
+  },
+  {
+   "name": "settingsOptionThreadModeMessage",
+   "value": "Meddelanden"
+  },
+  {
+   "name": "settingsPrivacyDeleteSearchHistory",
+   "value": "Radera sökhistorik"
+  },
+  {
+   "name": "settingsPrivacyViewLogs",
+   "value": "Visa loggar"
+  },
+  {
+   "name": "settingsSectionAppearance",
+   "value": "Utseende"
+  },
+  {
+   "name": "settingsSectionDataPrivacy",
+   "value": "Data & integritet"
+  },
+  {
+   "name": "settingsSectionEmailAddresses",
+   "value": "E-postadresser"
+  },
+  {
+   "name": "settingsSectionGeneral",
+   "value": "Allmänt"
+  },
+  {
+   "name": "settingsSectionPrivacy",
+   "value": "Integritet"
+  },
+  {
+   "name": "settingsSectionSecurity",
+   "value": "Säkerhet"
+  },
+  {
+   "name": "settingsSecurityAdsFilter",
+   "value": "Annons- och sociala nätverksfilter"
+  },
+  {
+   "name": "settingsSecurityBlockedRecipients",
+   "value": "Blockerade / auktoriserade mottagare"
+  },
+  {
+   "name": "settingsSecuritySpamFilter",
+   "value": "Spamfilter"
+  },
+  {
+   "name": "settingsSelectDisplayModeDescription",
+   "value": "Välj visningsläge"
+  },
+  {
+   "name": "settingsSendAcknowledgementSubtitle",
+   "value": "Begär läskvitto för varje skickat meddelande"
+  },
+  {
+   "name": "settingsSendAcknowledgementTitle",
+   "value": "Läskvitton"
+  },
+  {
+   "name": "settingsSendIncludeOriginalMessage",
+   "value": "Inkludera originalmeddelandet i svaret"
+  },
+  {
+   "name": "settingsSendTitle",
+   "value": "Sänd"
+  },
+  {
+   "name": "settingsSignatureDescription",
+   "value": "Välj en standardsignatur"
+  },
+  {
+   "name": "settingsSignatureTitle",
+   "value": "Signaturer"
+  },
+  {
+   "name": "settingsSwipeActionNone",
+   "value": "Ingen"
+  },
+  {
+   "name": "settingsSwipeActionQuickActionsMenu",
+   "value": "Snabbåtgärdsmeny"
+  },
+  {
+   "name": "settingsSwipeActionReadUnread",
+   "value": "Läst / oläst"
+  },
+  {
+   "name": "settingsSwipeActionToDefine",
+   "value": "Att definiera"
+  },
+  {
+   "name": "settingsSwipeActionsTitle",
+   "value": "Svepåtgärder"
+  },
+  {
+   "name": "settingsSwipeDescription",
+   "value": "Svep objekt i din inkorg och få snabb åtkomst till dina vanligaste åtgärder"
+  },
+  {
+   "name": "settingsSwipeLongLeft",
+   "value": "Lång svepning åt vänster"
+  },
+  {
+   "name": "settingsSwipeLongRight",
+   "value": "Lång svepning åt höger"
+  },
+  {
+   "name": "settingsSwipeShortLeft",
+   "value": "Kort svepning åt vänster"
+  },
+  {
+   "name": "settingsSwipeShortRight",
+   "value": "Kort svepning åt höger"
+  },
+  {
+   "name": "settingsThemeDescription",
+   "value": "Temavalg"
+  },
+  {
+   "name": "settingsThreadListDensityTitle",
+   "value": "Konversationslistans täthet"
+  },
+  {
+   "name": "settingsThreadModeTitle",
+   "value": "Meddelandets visningsläge"
+  },
+  {
+   "name": "settingsThreadModeWarningDescription",
+   "value": "Observera att ändring av detta alternativ kommer att ladda ner alla dina meddelanden igen"
+  },
+  {
+   "name": "settingsThreadModeWarningTitle",
+   "value": "Byta till %s-läge?"
+  },
+  {
+   "name": "settingsTitle",
+   "value": "Inställningar"
+  },
+  {
+   "name": "settingsTransferAsAttachment",
+   "value": "Som bilaga"
+  },
+  {
+   "name": "settingsTransferEmailsDescription",
+   "value": "När du vidarebefordrar ett e-postmeddelande, välj det visningsläge som passar dig bäst"
+  },
+  {
+   "name": "settingsTransferEmailsTitle",
+   "value": "Vidarebefordra e-post"
+  },
+  {
+   "name": "settingsTransferInBody",
+   "value": "I meddelandetexten"
+  },
+  {
+   "name": "shareEmail",
+   "value": "Dela e-post"
+  },
+  {
+   "name": "shortcutContactCardTitle",
+   "value": "Mitt kontaktkort"
+  },
+  {
+   "name": "shortcutNewMessageTitle",
+   "value": "Nytt meddelande"
+  },
+  {
+   "name": "shortcutRefreshAction",
+   "value": "Uppdatera"
+  },
+  {
+   "name": "shortcutSupportTitle",
+   "value": "Hjälp & support"
+  },
+  {
+   "name": "snackBarAccountDeleted",
+   "value": "Kontot har raderats"
+  },
+  {
+   "name": "snackbarAcknowledgementFailure",
+   "value": "Kunde inte skicka"
+  },
+  {
+   "name": "snackbarAcknowledgementSuccess",
+   "value": "Läskvitto skickat"
+  },
+  {
+   "name": "snackbarAdminDisabledEmailSendingFromAddress",
+   "value": "En administratör har inaktiverat e-postutskick från den här adressen"
+  },
+  {
+   "name": "snackbarAdminDisabledMessageSending",
+   "value": "En administratör har inaktiverat meddelandesändning"
+  },
+  {
+   "name": "snackbarBlockUserConfirmation",
+   "value": "Avsändaren är nu blockerad"
+  },
+  {
+   "name": "snackbarCalendarChoiceSent",
+   "value": "Svar beaktat"
+  },
+  {
+   "name": "snackbarContactSaved",
+   "value": "Ny kontakt registrerad"
+  },
+  {
+   "name": "snackbarDeletedConversation",
+   "value": "Konversationen finns inte längre"
+  },
+  {
+   "name": "snackbarDisplayProblemReported",
+   "value": "Visningsproblem rapporterat"
+  },
+  {
+   "name": "snackbarDraftDeleted",
+   "value": "Utkast raderat"
+  },
+  {
+   "name": "snackbarDraftSaved",
+   "value": "Utkast sparat"
+  },
+  {
+   "name": "snackbarDraftSaving",
+   "value": "Sparar utkast"
+  },
+  {
+   "name": "snackbarEmailCopiedToClipboard",
+   "value": "E-postadress kopierad till urklipp"
+  },
+  {
+   "name": "snackbarEmailSending",
+   "value": "E-post skickas"
+  },
+  {
+   "name": "snackbarEmailSent",
+   "value": "E-post skickad"
+  },
+  {
+   "name": "snackbarInvalidUrl",
+   "value": "Ogiltig URL"
+  },
+  {
+   "name": "snackbarMessageDeletedPermanently",
+   "value": "Meddelande raderat"
+  },
+  {
+   "name": "snackbarMessageMoved",
+   "value": "Meddelande flyttat till %s"
+  },
+  {
+   "name": "snackbarMessageMovedToSpam",
+   "value": "Meddelande flyttat till skräppost och användare blockerad"
+  },
+  {
+   "name": "snackbarMoveCancelled",
+   "value": "Flytt avbruten"
+  },
+  {
+   "name": "snackbarPasswordCopied",
+   "value": "Lösenord kopierat"
+  },
+  {
+   "name": "snackbarReactionSent",
+   "value": "Reaktion %s skickad"
+  },
+  {
+   "name": "snackbarReportPhishingConfirmation",
+   "value": "Rapportering genomförd"
+  },
+  {
+   "name": "snackbarReportPhishingError",
+   "value": "Ett fel uppstod vid rapporteringen, försök igen."
+  },
+  {
+   "name": "snackbarRestorationLaunched",
+   "value": "Återställning startas"
+  },
+  {
+   "name": "snackbarSaveInDraft",
+   "value": "Ditt meddelande har sparats i utkast."
+  },
+  {
+   "name": "snackbarScheduleSaved",
+   "value": "Meddelandet kommer att skickas %s"
+  },
+  {
+   "name": "snackbarScheduling",
+   "value": "Meddelandet schemaläggs"
+  },
+  {
+   "name": "snackbarSendCancelled",
+   "value": "Sändning avbruten"
+  },
+  {
+   "name": "snackbarSnoozeSuccess",
+   "value": "Du kommer att få en påminnelse om detta meddelande %s"
+  },
+  {
+   "name": "snackbarSubjectCopiedToClipboard",
+   "value": "Ämne kopierat till urklipp"
+  },
+  {
+   "name": "snackbarThreadMoved",
+   "value": "Konversationen flyttades till %s"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam",
+   "value": "Konversationen flyttades till skräppost och användaren blockerades"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural",
+   "value": "Konversationerna flyttades till skräppost och användarna blockerades"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural",
+   "value": "Konversationerna flyttades till %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarUnsubscribeFailure",
+   "value": "Avregistrering omöjlig"
+  },
+  {
+   "name": "snackbarUnsubscribeSuccess",
+   "value": "Avregistrering genomförd"
+  },
+  {
+   "name": "snoozeAlertTitle",
+   "value": "Uppskjutet till: %s"
+  },
+  {
+   "name": "snoozedFolder",
+   "value": "Uppskjutet"
+  },
+  {
+   "name": "socialNetworksFolder",
+   "value": "Sociala nätverk"
+  },
+  {
+   "name": "spamFolder",
+   "value": "Skräppost"
+  },
+  {
+   "name": "subjectTitle",
+   "value": "Ämne:"
+  },
+  {
+   "name": "superCollapsedBlock",
+   "value": "Se alla (%d)"
+  },
+  {
+   "name": "syncCalendarsAndContactsDescription",
+   "value": "Visa dina kontakter och kalender direkt från din enhet."
+  },
+  {
+   "name": "syncCalendarsAndContactsTitle",
+   "value": "Kalender- och kontaktsynkronisering"
+  },
+  {
+   "name": "syncTutorialCopyPasswordDescription",
+   "value": "Kopiera lösenordet, du behöver det för att bekräfta nästa steg."
+  },
+  {
+   "name": "syncTutorialCopyPasswordTitle",
+   "value": "Kopiera verifieringslösenord"
+  },
+  {
+   "name": "syncTutorialDownloadProfileDescription",
+   "value": "För att ladda ner profilen, klicka på \"Ladda ner\" och godkänn sedan nedladdningen."
+  },
+  {
+   "name": "syncTutorialDownloadProfileTitle",
+   "value": "Ladda ner konfigurationsprofil"
+  },
+  {
+   "name": "syncTutorialInstallProfileStep1",
+   "value": "Öppna fliken \"Nedladdad profil\" i dina inställningar och tryck på installera."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep2",
+   "value": "Ange koden: ange telefonens **PIN-kod**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep3",
+   "value": "Tryck på **Installera**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep4",
+   "value": "Ange verifieringslösenordet **två gånger**: en gång för kalendrar och en gång för adressböcker."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep5",
+   "value": "Gå tillbaka till din Mail-app."
+  },
+  {
+   "name": "syncTutorialInstallProfileTip",
+   "value": "Skriv \"Nedladdad profil\" i inställningarnas sökfält för att enkelt hitta fliken!"
+  },
+  {
+   "name": "syncTutorialInstallProfileTitle",
+   "value": "Installera profil"
+  },
+  {
+   "name": "syncTutorialStepCount",
+   "value": "%1$d av %2$d"
+  },
+  {
+   "name": "tfa_buttonApprove",
+   "value": "Godkänn"
+  },
+  {
+   "name": "tfa_buttonDeny",
+   "value": "Neka"
+  },
+  {
+   "name": "tfa_buttonEditPassword",
+   "value": "Redigera lösenord"
+  },
+  {
+   "name": "tfa_twoFactorAuthAlreadyProcessedErrorTitle",
+   "value": "Denna begäran har redan behandlats"
+  },
+  {
+   "name": "tfa_twoFactorAuthCheckOriginDescription",
+   "value": "Påbörjade du inte denna åtgärd?\nKontrollera dina aktiva enheter och koppla bort de du inte känner igen."
+  },
+  {
+   "name": "tfa_twoFactorAuthConfirmationDescription",
+   "value": "Genom att bekräfta denna inloggningsförsök kommer den enheten att få åtkomst till ditt Infomaniak-konto"
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedDescription",
+   "value": "Du har nekat en inloggningsförsök. För att säkra ditt konto, ändra ditt lösenord.\n\nOm du är källan till detta försök, försök att logga in igen."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedTitle",
+   "value": "Anslutning avvisad"
+  },
+  {
+   "name": "tfa_twoFactorAuthDeviceLabel",
+   "value": "Enhet"
+  },
+  {
+   "name": "tfa_twoFactorAuthExpiredErrorTitle",
+   "value": "Denna inloggningsbegäran har upphört att gälla"
+  },
+  {
+   "name": "tfa_twoFactorAuthGenericErrorDescription",
+   "value": "Kunde inte slutföra operationen.\nFörsök igen."
+  },
+  {
+   "name": "tfa_twoFactorAuthJustNowLabel",
+   "value": "Just nu"
+  },
+  {
+   "name": "tfa_twoFactorAuthLocationLabel",
+   "value": "Plats"
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorDescription",
+   "value": "Kunde inte slutföra operationen.\nKontrollera din anslutning och försök igen."
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorTitle",
+   "value": "Ingen nätverksanslutning"
+  },
+  {
+   "name": "tfa_twoFactorAuthTryingToLogInTitle",
+   "value": "Försöker du att logga in?"
+  },
+  {
+   "name": "tfa_twoFactorAuthWhenLabel",
+   "value": "När"
+  },
+  {
+   "name": "thisAfternoon",
+   "value": "Denna eftermiddag"
+  },
+  {
+   "name": "thisEvening",
+   "value": "Denna kväll"
+  },
+  {
+   "name": "threadListEmptyFolderAlertDescription",
+   "value": "Är du säker på att du vill radera alla meddelanden i denna mapp permanent?"
+  },
+  {
+   "name": "threadListEmptySpamButton",
+   "value": "Töm skräppost"
+  },
+  {
+   "name": "threadListEmptyTrashButton",
+   "value": "Töm papperskorgen"
+  },
+  {
+   "name": "threadListHeaderLastUpdate",
+   "value": "Uppdaterad %s"
+  },
+  {
+   "name": "threadListHeaderUnreadCount",
+   "value": "%s oläst"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural",
+   "value": "%s olästa"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_2",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_3",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUpdating",
+   "value": "Hämtning pågår"
+  },
+  {
+   "name": "threadListSectionLastWeek",
+   "value": "Förra veckan"
+  },
+  {
+   "name": "threadListSectionThisMonth",
+   "value": "Denna månad"
+  },
+  {
+   "name": "threadListSectionThisWeek",
+   "value": "Denna vecka"
+  },
+  {
+   "name": "threadListSectionToday",
+   "value": "Idag"
+  },
+  {
+   "name": "threadListSpamHint",
+   "value": "Meddelanden som har funnits i skräppostmappen i mer än 30 dagar kommer automatiskt att raderas."
+  },
+  {
+   "name": "threadListTrashHint",
+   "value": "Meddelanden som har funnits i papperskorgen i mer än 30 dagar kommer automatiskt att raderas."
+  },
+  {
+   "name": "toTitle",
+   "value": "Till:"
+  },
+  {
+   "name": "tomorrowMorning",
+   "value": "I morgon bitti"
+  },
+  {
+   "name": "tooManyRecipients",
+   "value": "Du kan inte lägga till denna adress eftersom du har nått gränsen för mottagare"
+  },
+  {
+   "name": "translationTargetSameAsSource",
+   "value": "Detta meddelande finns redan på ditt språk"
+  },
+  {
+   "name": "trashFolder",
+   "value": "Papperskorg"
+  },
+  {
+   "name": "unblockButton",
+   "value": "Avblockera"
+  },
+  {
+   "name": "unknownDialogTitleExpeditor",
+   "value": "Okänd avsändare"
+  },
+  {
+   "name": "unknownDialogTitleRecipient",
+   "value": "Okänd mottagare"
+  },
+  {
+   "name": "unknownRecipientTitle",
+   "value": "(okänd)"
+  },
+  {
+   "name": "unknownTag",
+   "value": "Okänd"
+  },
+  {
+   "name": "unsubscribeButtonTitle",
+   "value": "Avregistrera"
+  },
+  {
+   "name": "updateAvailableDescription",
+   "value": "För att få ut det bästa av Infomaniak Mail rekommenderar vi att du uppdaterar din applikation."
+  },
+  {
+   "name": "updateAvailableTitle",
+   "value": "Uppdatering tillgänglig!"
+  },
+  {
+   "name": "updateVersionDescription",
+   "value": "För din säkerhet och för att förbättra din upplevelse, uppdatera din enhet."
+  },
+  {
+   "name": "updateVersionTitle",
+   "value": "Din upplevelse kan försämras eftersom din enhet inte är uppdaterad"
+  },
+  {
+   "name": "urlEntryTitle",
+   "value": "Skapa en hyperlänk"
+  },
+  {
+   "name": "urlPlaceholder",
+   "value": "URL"
+  },
+  {
+   "name": "urlUserReportiOS",
+   "value": "https://feedback.userreport.com/d6b0e711-0c77-459c-9d06-79f92264f221/"
+  },
+  {
+   "name": "usernameTitle",
+   "value": "Användarnamn"
+  },
+  {
+   "name": "warningEventHasPassed",
+   "value": "Detta evenemang har redan ägt rum"
+  },
+  {
+   "name": "warningEventIsCancelled",
+   "value": "Detta evenemang har ställts in"
+  },
+  {
+   "name": "warningNotificationsDisabledButton",
+   "value": "Aktivera dem i inställningarna"
+  },
+  {
+   "name": "warningNotificationsDisabledDescription",
+   "value": "VARNING: Pushnotiser är inaktiverade."
+  },
+  {
+   "name": "workInProgressTitle",
+   "value": "Tillgängligt snart"
+  },
+  {
+   "name": "buttonSave",
+   "value": "Spara"
+  }
+ ]
+}

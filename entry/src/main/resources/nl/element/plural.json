@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d bijlage"
+    },
+    {
+     "quantity": "other",
+     "value": "%d bijlagen"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mijn account"
+    },
+    {
+     "quantity": "other",
+     "value": "Mijn accounts"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Versleuteling wordt niet ondersteund door %d ontvanger."
+    },
+    {
+     "quantity": "other",
+     "value": "Versleuteling wordt niet ondersteund door %d ontvangers."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d bestand verzonden via SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d bestanden verzonden via SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Doorgaan met dit account"
+    },
+    {
+     "quantity": "other",
+     "value": "Doorgaan met deze accounts"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d account geselecteerd"
+    },
+    {
+     "quantity": "other",
+     "value": "%d accounts geselecteerd"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Geblokkeerde mailbox"
+    },
+    {
+     "quantity": "other",
+     "value": "Geblokkeerde mailboxen"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d bericht verwijderen"
+    },
+    {
+     "quantity": "other",
+     "value": "%d berichten verwijderen"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d geselecteerd"
+    },
+    {
+     "quantity": "other",
+     "value": "%d geselecteerd"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Als dit bericht probeert gevoelige informatie te stelen (wachtwoord, bankgegevens, enz.) en/of een erkende identiteit nabootst, dan is het phishing.\n\nDoor het aan ons te melden, versnelt u de detectie van gevaarlijke berichten voor al onze gebruikers.\n\nDe melding wordt naar ons beveiligingsteam gestuurd voor analyse en actie. De e-mail wordt ook automatisch naar uw spammap verplaatst."
+    },
+    {
+     "quantity": "other",
+     "value": "Als deze berichten proberen gevoelige informatie te stelen (wachtwoorden, bankgegevens, enz.) en/of erkende identiteiten nabootsen, dan is het phishing.\n\nDoor ze aan ons te melden, versnelt u de detectie van gevaarlijke berichten voor al onze gebruikers.\n\nDe meldingen worden naar ons beveiligingsteam gestuurd voor analyse en actie. De e-mails worden ook automatisch naar uw spammap verplaatst."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Dit gesprek wordt verwijderd en alle geplande leveringen worden geannuleerd."
+    },
+    {
+     "quantity": "other",
+     "value": "Deze gesprekken worden verwijderd en alle geplande leveringen worden geannuleerd."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Afzender succesvol op de blacklist gezet"
+    },
+    {
+     "quantity": "other",
+     "value": "Afzenders succesvol op de blacklist gezet"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Conversatie verwijderd"
+    },
+    {
+     "quantity": "other",
+     "value": "Conversaties verwijderd"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Herinnering geannuleerd. Uw bericht is terug in uw inbox"
+    },
+    {
+     "quantity": "other",
+     "value": "Herinneringen geannuleerd. Uw berichten zijn terug in uw inbox"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Deze conversatie zal niet meer worden uitgesteld en wordt gearchiveerd"
+    },
+    {
+     "quantity": "other",
+     "value": "Deze conversaties zullen niet meer worden uitgesteld en worden gearchiveerd"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Deze conversatie zal niet meer worden uitgesteld en wordt verwijderd"
+    },
+    {
+     "quantity": "other",
+     "value": "Deze conversaties zullen niet meer worden uitgesteld en worden verwijderd"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Deze conversatie zal niet meer worden uitgesteld en wordt verplaatst"
+    },
+    {
+     "quantity": "other",
+     "value": "Deze conversaties zullen niet meer worden uitgesteld en worden verplaatst"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Een minuut geleden"
+    },
+    {
+     "quantity": "other",
+     "value": "%d minuten geleden"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Weet u zeker dat u deze conversatie definitief wilt verwijderen?"
+    },
+    {
+     "quantity": "other",
+     "value": "Weet u zeker dat u deze conversaties definitief wilt verwijderen?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d conversatie verwijderen"
+    },
+    {
+     "quantity": "other",
+     "value": "%d conversaties verwijderen"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mijn account"
+    },
+    {
+     "quantity": "other",
+     "value": "Mijn accounts"
+    }
+   ]
+  }
+ ]
+}

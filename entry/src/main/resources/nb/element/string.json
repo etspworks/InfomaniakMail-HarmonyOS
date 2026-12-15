@@ -1,0 +1,3224 @@
+{
+ "string": [
+  {
+   "name": "settingsLanguageTitle",
+   "value": "Språk"
+  },
+  {
+   "name": "NSCameraUsageDescription",
+   "value": "Kameraet vil bli brukt til å legge ved et bilde i e-posten din."
+  },
+  {
+   "name": "NSContactsUsageDescription",
+   "value": "Lokale kontakter vil bli brukt til å vise informasjon om mottakere. Vi vil IKKE sende dem til serveren."
+  },
+  {
+   "name": "NSFaceIDUsageDescription",
+   "value": "Face ID vil bli brukt til å låse opp applikasjonen."
+  },
+  {
+   "name": "NSPhotoLibraryAddUsageDescription",
+   "value": "Tilgang til bilder vil bli brukt til å lagre bilder i bildebiblioteket ditt."
+  },
+  {
+   "name": "NSPhotoLibraryUsageDescription",
+   "value": "Tilgang til bilder vil bli brukt til å lagre bilder i bildebiblioteket ditt."
+  },
+  {
+   "name": "accentColorBlueTitle",
+   "value": "Blå"
+  },
+  {
+   "name": "accentColorPinkTitle",
+   "value": "Rosa"
+  },
+  {
+   "name": "accentColorSystemTitle",
+   "value": "Systemfarge"
+  },
+  {
+   "name": "acknowledgementMessage",
+   "value": "Avsenderen har bedt om lesebekreftelse."
+  },
+  {
+   "name": "acknowledgementMessageSent",
+   "value": "Lesebekreftelse er sendt til avsenderen."
+  },
+  {
+   "name": "actionArchive",
+   "value": "Arkiver"
+  },
+  {
+   "name": "actionBlockSender",
+   "value": "Blokker avsender"
+  },
+  {
+   "name": "actionCancelSnooze",
+   "value": "Avbryt utsettelse"
+  },
+  {
+   "name": "actionCloseSummaryWindow",
+   "value": "Lukk oppsummeringsvinduet"
+  },
+  {
+   "name": "actionDelete",
+   "value": "Slett"
+  },
+  {
+   "name": "actionEditMenu",
+   "value": "Rediger meny"
+  },
+  {
+   "name": "actionForward",
+   "value": "Videresend"
+  },
+  {
+   "name": "actionMarkAsRead",
+   "value": "Merk som lest"
+  },
+  {
+   "name": "actionMarkAsUnread",
+   "value": "Merk som ulest"
+  },
+  {
+   "name": "actionModifySnooze",
+   "value": "Endre utsettelse"
+  },
+  {
+   "name": "actionMove",
+   "value": "Flytt"
+  },
+  {
+   "name": "actionMoveToInbox",
+   "value": "Flytt til innboks"
+  },
+  {
+   "name": "actionNonSpam",
+   "value": "Rapporter som ikke spam"
+  },
+  {
+   "name": "actionPhishing",
+   "value": "Rapporter phishing"
+  },
+  {
+   "name": "actionPrint",
+   "value": "Skriv ut"
+  },
+  {
+   "name": "actionRename",
+   "value": "Gi nytt navn"
+  },
+  {
+   "name": "actionReply",
+   "value": "Svar"
+  },
+  {
+   "name": "actionReplyAll",
+   "value": "Svar alle"
+  },
+  {
+   "name": "actionReportDisplayProblem",
+   "value": "Rapporter visningsproblem"
+  },
+  {
+   "name": "actionShortMarkAsRead",
+   "value": "Lest"
+  },
+  {
+   "name": "actionShortMarkAsUnread",
+   "value": "Ulest"
+  },
+  {
+   "name": "actionShortSpam",
+   "value": "Spam"
+  },
+  {
+   "name": "actionShortStar",
+   "value": "Favoritter"
+  },
+  {
+   "name": "actionSnooze",
+   "value": "Utsett"
+  },
+  {
+   "name": "actionSpam",
+   "value": "Rapporter spam"
+  },
+  {
+   "name": "actionStar",
+   "value": "Legg til favoritter"
+  },
+  {
+   "name": "actionSummarize",
+   "value": "Oppsummer"
+  },
+  {
+   "name": "actionUnstar",
+   "value": "Fjern fra favoritter"
+  },
+  {
+   "name": "actionViewInDark",
+   "value": "Vis i mørkt tema"
+  },
+  {
+   "name": "actionViewInLight",
+   "value": "Vis i lyst tema"
+  },
+  {
+   "name": "activeFocusFilterTitle",
+   "value": "Filtrering av postbokser"
+  },
+  {
+   "name": "addLinkTextPlaceholder",
+   "value": "Tekst å vise"
+  },
+  {
+   "name": "addUnknownRecipientAlreadyUsed",
+   "value": "E-postadressen er allerede i bruk"
+  },
+  {
+   "name": "addUnknownRecipientInvalidEmail",
+   "value": "E-postadressen er ugyldig"
+  },
+  {
+   "name": "addUnknownRecipientTitle",
+   "value": "Legg til mottaker"
+  },
+  {
+   "name": "addressBookTitle",
+   "value": "Adressebok: %s"
+  },
+  {
+   "name": "aiButtonInsert",
+   "value": "Sett inn"
+  },
+  {
+   "name": "aiButtonRefine",
+   "value": "Forbedre"
+  },
+  {
+   "name": "aiButtonRetry",
+   "value": "Prøv igjen"
+  },
+  {
+   "name": "aiDiscoveryDescription",
+   "value": "Forenkle skrivingen av meldingene dine med kunstig intelligens."
+  },
+  {
+   "name": "aiDiscoveryTitle",
+   "value": "Skriv e-postene dine med Euria"
+  },
+  {
+   "name": "aiErrorContextMaxTokenReached",
+   "value": "E-posten du svarer på er for lang for at AI-en skal kunne generere et svar.\n\nOppsummer det du vil si for å få hjelp."
+  },
+  {
+   "name": "aiErrorMaxTokenReached",
+   "value": "Forespørselen din er for lang, vennligst forkort den."
+  },
+  {
+   "name": "aiErrorTooManyRequests",
+   "value": "For mange forespørsler på kort tid. Vennligst vent."
+  },
+  {
+   "name": "aiErrorUnknown",
+   "value": "En feil har oppstått. Hvis denne feilen vedvarer, vennligst kontakt vår brukerstøtte.\nTakk for din tålmodighet."
+  },
+  {
+   "name": "aiMenuEditRequest",
+   "value": "Rediger forespørselen min"
+  },
+  {
+   "name": "aiMenuExpand",
+   "value": "Utvid"
+  },
+  {
+   "name": "aiMenuFriendlyWriting",
+   "value": "Vennlig skriving"
+  },
+  {
+   "name": "aiMenuRegenerate",
+   "value": "Generer et svar på nytt"
+  },
+  {
+   "name": "aiMenuSeriousWriting",
+   "value": "Seriøs skriving"
+  },
+  {
+   "name": "aiMenuShorten",
+   "value": "Forkort"
+  },
+  {
+   "name": "aiPromptAnswer",
+   "value": "Forklar Euria hvordan du kan få hjelp til å svare på denne e-posten."
+  },
+  {
+   "name": "aiPromptExample1",
+   "value": "en takke-e-post for en velkomstgave"
+  },
+  {
+   "name": "aiPromptExample2",
+   "value": "en e-post som bekrefter hotellreservasjonen din"
+  },
+  {
+   "name": "aiPromptExample3",
+   "value": "en takke-e-post for en invitasjon til en begivenhet"
+  },
+  {
+   "name": "aiPromptExample4",
+   "value": "en invitasjon til en bedriftsbegivenhet"
+  },
+  {
+   "name": "aiPromptExample5",
+   "value": "en e-post som ber om et møte med en viktig kunde"
+  },
+  {
+   "name": "aiPromptGenerationLoader",
+   "value": "Euria skriver…"
+  },
+  {
+   "name": "aiPromptPlaceholder",
+   "value": "Fortell Euria hva du vil skrive. For eksempel \"%s\"."
+  },
+  {
+   "name": "aiPromptTitle",
+   "value": "Euria"
+  },
+  {
+   "name": "aiPromptValidateButton",
+   "value": "Generer"
+  },
+  {
+   "name": "aiReplaceSubjectDescription",
+   "value": "Emnet vil bli:\n\n%s"
+  },
+  {
+   "name": "aiReplaceSubjectTitle",
+   "value": "Erstatt gjeldende emne med Euria sitt forslag?"
+  },
+  {
+   "name": "aiReplacementDialogDescription",
+   "value": "Ved å klikke på \"Erstatt\" vil eksisterende innhold gå tapt."
+  },
+  {
+   "name": "aiReplacementDialogPositiveButton",
+   "value": "Erstatt"
+  },
+  {
+   "name": "aiReplacementDialogTitle",
+   "value": "Erstatt eksisterende innhold?"
+  },
+  {
+   "name": "alertBlockedImagesDescription",
+   "value": "For din sikkerhet har vi blokkert visse innhold i meldingen din."
+  },
+  {
+   "name": "alertBlockedImagesDisplayContent",
+   "value": "Vis innhold"
+  },
+  {
+   "name": "alertNotificationsDisabledButton",
+   "value": "Se innstillinger"
+  },
+  {
+   "name": "alertNotificationsDisabledDescription",
+   "value": "Vennligst aktiver varsler for Infomaniak Mail **i systeminnstillingene** for å bli varslet når nye meldinger mottas"
+  },
+  {
+   "name": "alertNotificationsDisabledTitle",
+   "value": "Varsler deaktivert"
+  },
+  {
+   "name": "alertSenderNoReply",
+   "value": "Obs, avsenderen av denne e-posten ser ikke ut til å ønske et svar."
+  },
+  {
+   "name": "appSecurityDescription",
+   "value": "Beskytte tilgangen til appen ved å aktivere telefonlåsen."
+  },
+  {
+   "name": "applock_buttonUnlock",
+   "value": "Lås opp"
+  },
+  {
+   "name": "applock_lockAppTitle",
+   "value": "Applikasjonen er låst"
+  },
+  {
+   "name": "archiveFolder",
+   "value": "Arkiv"
+  },
+  {
+   "name": "askEuriaTitle",
+   "value": "Spør Euria"
+  },
+  {
+   "name": "attachMailboxDescription1",
+   "value": "Hvis du allerede har en Infomaniak e-postadresse, koble til nå"
+  },
+  {
+   "name": "attachMailboxDescription2",
+   "value": "Kun Infomaniak e-postadresser støttes"
+  },
+  {
+   "name": "attachMailboxInputHint",
+   "value": "E-postadresse"
+  },
+  {
+   "name": "attachMailboxPasswordInputHint",
+   "value": "Passord"
+  },
+  {
+   "name": "attachMailboxTitle",
+   "value": "Legg til e-postadresse"
+  },
+  {
+   "name": "attachmentActionFile",
+   "value": "Legg ved en fil"
+  },
+  {
+   "name": "attachmentActionPhotoLibrary",
+   "value": "Send et bilde fra bildelageret"
+  },
+  {
+   "name": "attachmentActionTitle",
+   "value": "Legg til et vedlegg"
+  },
+  {
+   "name": "attachmentFileLimitReached",
+   "value": "Filene du prøver å sende overstiger grensen på 25 MB for vedlegg"
+  },
+  {
+   "name": "attachmentsReminderDescription",
+   "value": "Du nevnte et vedlegg, men ingen fil ble lagt til. Sende likevel?"
+  },
+  {
+   "name": "attachmentsReminderTitle",
+   "value": "Manglende vedlegg"
+  },
+  {
+   "name": "attendeesListTitle",
+   "value": "Liste over deltakere (%d)"
+  },
+  {
+   "name": "bccTitle",
+   "value": "Bcc:"
+  },
+  {
+   "name": "blockAnExpeditorTitle",
+   "value": "Blokker en avsender"
+  },
+  {
+   "name": "blockExpeditorTitle",
+   "value": "Blokker %s"
+  },
+  {
+   "name": "blockMultipleExpeditorsTitle",
+   "value": "Blokker %d avsendere"
+  },
+  {
+   "name": "buttonAccept",
+   "value": "Godta"
+  },
+  {
+   "name": "buttonAccountDelete",
+   "value": "Slett konto"
+  },
+  {
+   "name": "buttonAccountLogOut",
+   "value": "Logg ut"
+  },
+  {
+   "name": "buttonAccountSwitch",
+   "value": "Bytt konto"
+  },
+  {
+   "name": "buttonActivate",
+   "value": "Aktiver"
+  },
+  {
+   "name": "buttonAddAccount",
+   "value": "Legg til konto"
+  },
+  {
+   "name": "buttonAddEmailAddress",
+   "value": "Legg til e-postadresse"
+  },
+  {
+   "name": "buttonAddReaction",
+   "value": "Legg til reaksjon"
+  },
+  {
+   "name": "buttonAllReactions",
+   "value": "Alle"
+  },
+  {
+   "name": "buttonAttachMailbox",
+   "value": "Legg til denne e-postadressen"
+  },
+  {
+   "name": "buttonAttachment",
+   "value": "Legg til et vedlegg"
+  },
+  {
+   "name": "buttonAttendees",
+   "value": "Deltakere"
+  },
+  {
+   "name": "buttonBackToApp",
+   "value": "Tilbake til Mail-applikasjonen"
+  },
+  {
+   "name": "buttonBlockAnExpeditor",
+   "value": "Blokker"
+  },
+  {
+   "name": "buttonBold",
+   "value": "Fet"
+  },
+  {
+   "name": "buttonCamera",
+   "value": "Ta et bilde"
+  },
+  {
+   "name": "buttonCancel",
+   "value": "Avbryt"
+  },
+  {
+   "name": "buttonCancelFormatting",
+   "value": "Avbryt formatering"
+  },
+  {
+   "name": "buttonCancelReminder",
+   "value": "Avbryt påminnelse"
+  },
+  {
+   "name": "buttonClose",
+   "value": "Lukk"
+  },
+  {
+   "name": "buttonConfirm",
+   "value": "Bekreft"
+  },
+  {
+   "name": "buttonConfirmRestoreEmails",
+   "value": "Gjenopprett"
+  },
+  {
+   "name": "buttonContinue",
+   "value": "Fortsett"
+  },
+  {
+   "name": "buttonCopy",
+   "value": "Kopier"
+  },
+  {
+   "name": "buttonCopyPassword",
+   "value": "Kopier passord"
+  },
+  {
+   "name": "buttonCreate",
+   "value": "Opprett"
+  },
+  {
+   "name": "buttonCreateFolder",
+   "value": "Legg til mappe"
+  },
+  {
+   "name": "buttonCustomSchedule",
+   "value": "Egendefinert timeplan"
+  },
+  {
+   "name": "buttonDownload",
+   "value": "Last ned"
+  },
+  {
+   "name": "buttonDownloadAll",
+   "value": "Last ned alle"
+  },
+  {
+   "name": "buttonEditText",
+   "value": "Rediger tekst"
+  },
+  {
+   "name": "buttonFeedback",
+   "value": "Tilbakemelding"
+  },
+  {
+   "name": "buttonFolders",
+   "value": "Mapper"
+  },
+  {
+   "name": "buttonGoToSettings",
+   "value": "Gå til innstillinger"
+  },
+  {
+   "name": "buttonHelp",
+   "value": "Hjelp"
+  },
+  {
+   "name": "buttonHyperlink",
+   "value": "Legg til hyperlenke"
+  },
+  {
+   "name": "buttonImDone",
+   "value": "Jeg er ferdig"
+  },
+  {
+   "name": "buttonImportEmails",
+   "value": "Importer e-poster"
+  },
+  {
+   "name": "buttonItalic",
+   "value": "Kursiv"
+  },
+  {
+   "name": "buttonLater",
+   "value": "Senere"
+  },
+  {
+   "name": "buttonLoadMore",
+   "value": "Last flere samtaler"
+  },
+  {
+   "name": "buttonLogInDifferentAccount",
+   "value": "Logg inn med en annen konto"
+  },
+  {
+   "name": "buttonLogin",
+   "value": "Logg inn"
+  },
+  {
+   "name": "buttonMaybe",
+   "value": "Kanskje"
+  },
+  {
+   "name": "buttonModify",
+   "value": "Endre"
+  },
+  {
+   "name": "buttonMore",
+   "value": "Mer"
+  },
+  {
+   "name": "buttonMultiselect",
+   "value": "Velg"
+  },
+  {
+   "name": "buttonNewMessage",
+   "value": "Ny melding"
+  },
+  {
+   "name": "buttonNewWindow",
+   "value": "Nytt vindu"
+  },
+  {
+   "name": "buttonNo",
+   "value": "Nei"
+  },
+  {
+   "name": "buttonOpenKdrive",
+   "value": "Åpne i kDrive"
+  },
+  {
+   "name": "buttonOpenMyCalendar",
+   "value": "Åpne i kalenderen min"
+  },
+  {
+   "name": "buttonRefuse",
+   "value": "Avslå"
+  },
+  {
+   "name": "buttonReschedule",
+   "value": "Endre timeplan"
+  },
+  {
+   "name": "buttonRestoreEmails",
+   "value": "Gjenopprett e-poster"
+  },
+  {
+   "name": "buttonSee",
+   "value": "Se"
+  },
+  {
+   "name": "buttonSelectAll",
+   "value": "Alle"
+  },
+  {
+   "name": "buttonSendWithDifferentAddress",
+   "value": "Send med en annen adresse"
+  },
+  {
+   "name": "buttonSetNow",
+   "value": "Angi nå"
+  },
+  {
+   "name": "buttonShare",
+   "value": "Del"
+  },
+  {
+   "name": "buttonShowOriginal",
+   "value": "Vis opprinnelig melding"
+  },
+  {
+   "name": "buttonStart",
+   "value": "Start"
+  },
+  {
+   "name": "buttonStrikeThrough",
+   "value": "Gjennomstreking"
+  },
+  {
+   "name": "buttonTextOptionsClose",
+   "value": "Lukk tekstformatering"
+  },
+  {
+   "name": "buttonTextOptionsOpen",
+   "value": "Åpne tekstformatering"
+  },
+  {
+   "name": "buttonTranslate",
+   "value": "Oversett"
+  },
+  {
+   "name": "buttonTry",
+   "value": "Prøv"
+  },
+  {
+   "name": "buttonUnderline",
+   "value": "Understreking"
+  },
+  {
+   "name": "buttonUnlock",
+   "value": "Lås opp"
+  },
+  {
+   "name": "buttonUnorderedList",
+   "value": "Usortert liste"
+  },
+  {
+   "name": "buttonUnselectAll",
+   "value": "Ingen"
+  },
+  {
+   "name": "buttonUpdate",
+   "value": "Oppdater"
+  },
+  {
+   "name": "buttonUpgrade",
+   "value": "Oppgrader"
+  },
+  {
+   "name": "buttonValid",
+   "value": "Bekreft"
+  },
+  {
+   "name": "buttonYes",
+   "value": "Ja"
+  },
+  {
+   "name": "calendarAllDayLong",
+   "value": "Hele dagen"
+  },
+  {
+   "name": "calendarNotInvited",
+   "value": "Du er ikke invitert"
+  },
+  {
+   "name": "calendarOrganizerName",
+   "value": "%s (Arrangør)"
+  },
+  {
+   "name": "ccTitle",
+   "value": "Cc:"
+  },
+  {
+   "name": "cc_addUrl",
+   "value": "Legg til nettadresse"
+  },
+  {
+   "name": "cc_alertDescription",
+   "value": "Vennligst fyll ut alle obligatoriske felter (fornavn, etternavn, e-postadresse, telefonnummer)."
+  },
+  {
+   "name": "cc_alertTitle",
+   "value": "Obligatoriske felt"
+  },
+  {
+   "name": "cc_buttonCreate",
+   "value": "Opprett"
+  },
+  {
+   "name": "cc_buttonMore",
+   "value": "Mer"
+  },
+  {
+   "name": "cc_company",
+   "value": "Selskap"
+  },
+  {
+   "name": "cc_contactCardOnBoardingDescription",
+   "value": "Få QR-koden din skannet med en enkel bevegelse. Kontaktene dine kan legge deg til på et øyeblikk, både med og uten internettforbindelse."
+  },
+  {
+   "name": "cc_contactCardOnBoardingFirstItem",
+   "value": "All informasjonen din i en QR-kode"
+  },
+  {
+   "name": "cc_contactCardOnBoardingSecondItem",
+   "value": "Det kreves ingen konto hos mottakeren"
+  },
+  {
+   "name": "cc_contactCardOnBoardingStart",
+   "value": "Kom i gang"
+  },
+  {
+   "name": "cc_contactCardOnBoardingThirdItem",
+   "value": "Alltid tilgjengelig, selv uten nettilgang"
+  },
+  {
+   "name": "cc_contactCardOnBoardingTitle",
+   "value": "Lag ditt eget visittkort"
+  },
+  {
+   "name": "cc_contactCardTitle",
+   "value": "Kontaktkort"
+  },
+  {
+   "name": "cc_continueButton",
+   "value": "Fortsett"
+  },
+  {
+   "name": "cc_deleteAlertDescription",
+   "value": "Er du sikker på at du vil slette kontaktkortet som er knyttet til denne kontoen?"
+  },
+  {
+   "name": "cc_deleteAlertTitle",
+   "value": "Slett kontaktkortet"
+  },
+  {
+   "name": "cc_deleteButton",
+   "value": "Slett"
+  },
+  {
+   "name": "cc_email",
+   "value": "E-post"
+  },
+  {
+   "name": "cc_facebook",
+   "value": "Facebook"
+  },
+  {
+   "name": "cc_firstName",
+   "value": "Fornavn"
+  },
+  {
+   "name": "cc_generalInformation",
+   "value": "Generell informasjon"
+  },
+  {
+   "name": "cc_instagram",
+   "value": "Instagram"
+  },
+  {
+   "name": "cc_lastName",
+   "value": "Etternavn"
+  },
+  {
+   "name": "cc_linkedIn",
+   "value": "LinkedIn"
+  },
+  {
+   "name": "cc_linksAndSocialNetwork",
+   "value": "Lenker og sosiale nettverk"
+  },
+  {
+   "name": "cc_menuEdit",
+   "value": "Rediger"
+  },
+  {
+   "name": "cc_otherUrl",
+   "value": "Annen URL"
+  },
+  {
+   "name": "cc_phone",
+   "value": "Telefon"
+  },
+  {
+   "name": "cc_qrCodeGenerationError",
+   "value": "Det er ikke mulig å generere QR-koden"
+  },
+  {
+   "name": "cc_sharedButton",
+   "value": "Del"
+  },
+  {
+   "name": "cc_webSite",
+   "value": "Nettsted"
+  },
+  {
+   "name": "cc_x",
+   "value": "X"
+  },
+  {
+   "name": "comingSoon",
+   "value": "Kommer snart…"
+  },
+  {
+   "name": "commercialFolder",
+   "value": "Kampanjer"
+  },
+  {
+   "name": "composeMailboxCurrentTitle",
+   "value": "Send en melding med adressen:"
+  },
+  {
+   "name": "composeMailboxSelectionTitle",
+   "value": "Velg avsenderadresse:"
+  },
+  {
+   "name": "confirmLogoutDescription",
+   "value": "Er du sikker på at du vil logge ut fra %s?"
+  },
+  {
+   "name": "confirmLogoutTitle",
+   "value": "Logg ut"
+  },
+  {
+   "name": "confirmationToBlockAnExpeditorText",
+   "value": "Alle fremtidige meldinger fra %s vil bli flyttet til spam-mappen."
+  },
+  {
+   "name": "confirmationToBlockMultipleExpeditorsText",
+   "value": "Alle fremtidige meldinger fra disse avsenderne vil bli flyttet til Søppelpost-mappen."
+  },
+  {
+   "name": "contactActionAddToContacts",
+   "value": "Legg til kontakter"
+  },
+  {
+   "name": "contactActionCopyEmailAddress",
+   "value": "Kopier e-postadresse"
+  },
+  {
+   "name": "contactActionWriteEmail",
+   "value": "Skriv en e-post"
+  },
+  {
+   "name": "contactMe",
+   "value": "Meg"
+  },
+  {
+   "name": "contactsSearch",
+   "value": "Kontakter"
+  },
+  {
+   "name": "contentDescriptionButtonBack",
+   "value": "Tilbake"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteDraft",
+   "value": "Slett utkast"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteHistory",
+   "value": "Slett historikkoppføring"
+  },
+  {
+   "name": "contentDescriptionButtonExpandAccountSelection",
+   "value": "Utvid kontovalg"
+  },
+  {
+   "name": "contentDescriptionButtonExpandCustomFolders",
+   "value": "Utvid egendefinerte mapper"
+  },
+  {
+   "name": "contentDescriptionButtonExpandFolder",
+   "value": "Utvid mappe %s"
+  },
+  {
+   "name": "contentDescriptionButtonExpandHeader",
+   "value": "Utvid overskrift"
+  },
+  {
+   "name": "contentDescriptionButtonExpandRecipients",
+   "value": "Se detaljer"
+  },
+  {
+   "name": "contentDescriptionButtonFilterSearch",
+   "value": "Filtrer søk"
+  },
+  {
+   "name": "contentDescriptionButtonMenu",
+   "value": "Meny"
+  },
+  {
+   "name": "contentDescriptionButtonNext",
+   "value": "Neste"
+  },
+  {
+   "name": "contentDescriptionButtonSelectSignature",
+   "value": "Velg en annen signatur"
+  },
+  {
+   "name": "contentDescriptionButtonSettings",
+   "value": "Innstillinger"
+  },
+  {
+   "name": "contentDescriptionButtonShowPassword",
+   "value": "Vis passord"
+  },
+  {
+   "name": "contentDescriptionButtonWarning",
+   "value": "Advarsel"
+  },
+  {
+   "name": "contentDescriptionContactAlreadyUsed",
+   "value": "Kontakt allerede brukt som mottaker"
+  },
+  {
+   "name": "contentDescriptionIconAttachments",
+   "value": "Har vedlegg"
+  },
+  {
+   "name": "contentDescriptionIconCalendar",
+   "value": "Har kalenderhendelse"
+  },
+  {
+   "name": "contentDescriptionIconFavorite",
+   "value": "Er favoritt"
+  },
+  {
+   "name": "contentDescriptionIconForward",
+   "value": "Videresendt"
+  },
+  {
+   "name": "contentDescriptionIconMention",
+   "value": "Du har blitt nevnt."
+  },
+  {
+   "name": "contentDescriptionIconNewMail",
+   "value": "Ny"
+  },
+  {
+   "name": "contentDescriptionIconReply",
+   "value": "Svar"
+  },
+  {
+   "name": "contentDescriptionIconStorage",
+   "value": "Lagringsstatus"
+  },
+  {
+   "name": "contentDescriptionSelectedItem",
+   "value": "Valgt"
+  },
+  {
+   "name": "contentDescriptionUnreadPastille",
+   "value": "Denne mappen inneholder uleste e-poster"
+  },
+  {
+   "name": "contentDescriptionUserAvatar",
+   "value": "Brukeravatar"
+  },
+  {
+   "name": "contentDescriptionWarningIcon",
+   "value": "Advarsel"
+  },
+  {
+   "name": "core_anErrorHasOccurred",
+   "value": "En feil har oppstått"
+  },
+  {
+   "name": "core_buttonCancel",
+   "value": "Avbryt"
+  },
+  {
+   "name": "core_buttonClose",
+   "value": "Lukk"
+  },
+  {
+   "name": "core_buttonCreateAccount",
+   "value": "Opprett en konto"
+  },
+  {
+   "name": "core_buttonLater",
+   "value": "Senere"
+  },
+  {
+   "name": "core_buttonLogin",
+   "value": "Logg inn"
+  },
+  {
+   "name": "core_buttonMaybe",
+   "value": "Kanskje"
+  },
+  {
+   "name": "core_buttonNext",
+   "value": "Neste"
+  },
+  {
+   "name": "core_buttonNo",
+   "value": "Nei"
+  },
+  {
+   "name": "core_buttonRetry",
+   "value": "Prøv igjen"
+  },
+  {
+   "name": "core_buttonSave",
+   "value": "Lagre"
+  },
+  {
+   "name": "core_buttonUploadFromCamera",
+   "value": "Kamera"
+  },
+  {
+   "name": "core_buttonUploadFromFiles",
+   "value": "Bla gjennom filer"
+  },
+  {
+   "name": "core_buttonUploadFromGallery",
+   "value": "Bilde- og videogalleri"
+  },
+  {
+   "name": "core_buttonYes",
+   "value": "Ja"
+  },
+  {
+   "name": "core_errorAppIntegrity",
+   "value": "Enheten din er ikke gjenkjent som trygg"
+  },
+  {
+   "name": "core_errorDownload",
+   "value": "Nedlastingsfeil"
+  },
+  {
+   "name": "core_errorDownloadInsufficientSpace",
+   "value": "Kan ikke laste ned: Utilstrekkelig plass"
+  },
+  {
+   "name": "core_errorLoginTitle",
+   "value": "Innloggingsfeil"
+  },
+  {
+   "name": "core_joinTheBetaButton",
+   "value": "Bli med i betaprogrammet"
+  },
+  {
+   "name": "core_reviewAlertTitle",
+   "value": "Liker du %s?"
+  },
+  {
+   "name": "core_themeDark",
+   "value": "Mørk"
+  },
+  {
+   "name": "core_themeLight",
+   "value": "Lys"
+  },
+  {
+   "name": "core_themeSystem",
+   "value": "System"
+  },
+  {
+   "name": "core_themeTitle",
+   "value": "Tema"
+  },
+  {
+   "name": "core_youHaveBeenDisconnectedLabel",
+   "value": "Du har blitt koblet fra"
+  },
+  {
+   "name": "createFolderName",
+   "value": "Navn på mappen"
+  },
+  {
+   "name": "datePickerTitle",
+   "value": "Velg dato og tid"
+  },
+  {
+   "name": "dateTitle",
+   "value": "Dato:"
+  },
+  {
+   "name": "deleteAccountWarning",
+   "value": "Sletting av kontoen din vil være endelig. Du vil ikke kunne reaktivere kontoen din."
+  },
+  {
+   "name": "deleteFolderDialogDescription",
+   "value": "Innholdet i mappen %s vil bli permanent slettet uten å gå via papirkurven."
+  },
+  {
+   "name": "deleteFolderDialogTitle",
+   "value": "Slett mappe"
+  },
+  {
+   "name": "disabledFeatureFlagDescription",
+   "value": "Du vil snart kunne låse opp grensene for din ik.me e-postadresse\n(lagringsgrense, egendefinert timeplan, sending og mer…)"
+  },
+  {
+   "name": "disabledFeatureFlagTitle",
+   "value": "Trenger du mer lagring og funksjoner?"
+  },
+  {
+   "name": "downloadAlertDescription",
+   "value": "Nedlastingen kan ta litt tid."
+  },
+  {
+   "name": "draftFolder",
+   "value": "Utkast"
+  },
+  {
+   "name": "draftPrefix",
+   "value": "(Utkast)"
+  },
+  {
+   "name": "editSendDescription",
+   "value": "Denne meldingen vil bli flyttet til utkastene dine for å bli sendt når du vil."
+  },
+  {
+   "name": "editSendTitle",
+   "value": "Rediger sending"
+  },
+  {
+   "name": "emailWithoutSubjectDescription",
+   "value": "Du er i ferd med å sende en melding uten emne. Vil du fortsette?"
+  },
+  {
+   "name": "emailWithoutSubjectTitle",
+   "value": "Tomt emne"
+  },
+  {
+   "name": "emojiPickerCategoryActivities",
+   "value": "Aktiviteter"
+  },
+  {
+   "name": "emojiPickerCategoryAnimalsAndNature",
+   "value": "Dyr og natur"
+  },
+  {
+   "name": "emojiPickerCategoryFlags",
+   "value": "Flagg"
+  },
+  {
+   "name": "emojiPickerCategoryFoodAndDrink",
+   "value": "Mat og drikke"
+  },
+  {
+   "name": "emojiPickerCategoryObjects",
+   "value": "Objekter"
+  },
+  {
+   "name": "emojiPickerCategoryPeopleAndBody",
+   "value": "Personer og kropp"
+  },
+  {
+   "name": "emojiPickerCategoryRecentlyUsed",
+   "value": "Nylig brukt"
+  },
+  {
+   "name": "emojiPickerCategorySmileysAndEmotion",
+   "value": "Smileys og følelser"
+  },
+  {
+   "name": "emojiPickerCategorySymbols",
+   "value": "Symboler"
+  },
+  {
+   "name": "emojiPickerCategoryTravelAndPlaces",
+   "value": "Reiser og steder"
+  },
+  {
+   "name": "emojiPickerResultsTitle",
+   "value": "Resultater"
+  },
+  {
+   "name": "emptyStateFolderDescription",
+   "value": "Det er ingenting å se her."
+  },
+  {
+   "name": "emptyStateFolderTitle",
+   "value": "Denne mappen er tom"
+  },
+  {
+   "name": "emptyStateHistoryDescription",
+   "value": "Søk etter kontakt eller nøkkelord"
+  },
+  {
+   "name": "emptyStateInboxDescription",
+   "value": "Skriv en ny e-post ved å klikke på \"Ny melding\" nederst til høyre."
+  },
+  {
+   "name": "emptyStateInboxTitle",
+   "value": "Du har ingen e-poster"
+  },
+  {
+   "name": "emptyStateNetworkDescription",
+   "value": "Vennligst sjekk tilkoblingen din eller koble til Internett for å sjekke e-postene dine."
+  },
+  {
+   "name": "emptyStateNetworkTitle",
+   "value": "Du er ikke koblet til Internett"
+  },
+  {
+   "name": "emptyStateSearchDescription",
+   "value": "Vi fant ingen e-poster som matcher søket ditt."
+  },
+  {
+   "name": "emptyStateSearchTitle",
+   "value": "Ingen resultater"
+  },
+  {
+   "name": "emptyStateTrashDescription",
+   "value": "Flytt meldingene til papirkurven. De vil bli permanent slettet etter 30 dager."
+  },
+  {
+   "name": "emptyStateTrashTitle",
+   "value": "Papirkurven er tom"
+  },
+  {
+   "name": "enableFilterButton",
+   "value": "Aktiver filter"
+  },
+  {
+   "name": "encryptedButtonSeeConcernedRecipients",
+   "value": "Se relevante mottakere"
+  },
+  {
+   "name": "encryptedMessageAddPasswordButton",
+   "value": "Beskytte med passord"
+  },
+  {
+   "name": "encryptedMessageAddPasswordInformation",
+   "value": "Passord kreves kun for mottakere utenfor Infomaniak. For dem vil meldingen utløpe 30 dager etter sending."
+  },
+  {
+   "name": "encryptedMessageDisableEncryptionButton",
+   "value": "Deaktiver kryptering"
+  },
+  {
+   "name": "encryptedMessageHeader",
+   "value": "Denne meldingen er kryptert."
+  },
+  {
+   "name": "encryptedMessageHeaderPasswordExpiryDate",
+   "value": "Denne meldingen har blitt kryptert og vil utløpe %s kun for mottakere som ikke kan nyte godt av automatisk kryptering."
+  },
+  {
+   "name": "encryptedMessagePasswordConcernedUserTitle",
+   "value": "Berørte mottakere"
+  },
+  {
+   "name": "encryptedMessagePasswordLabel",
+   "value": "Del dette passordet via privat melding. Du vil ikke kunne kopiere det etter at du har sendt det."
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionActivated",
+   "value": "Kryptering er aktivert"
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionDisabled",
+   "value": "Kryptering er deaktivert"
+  },
+  {
+   "name": "encryptedMessageSnackbarProtectAction",
+   "value": "Beskytt"
+  },
+  {
+   "name": "encryptedMessageSnackbarScheduledUnavailable",
+   "value": "Planlagte e-poster er ikke tilgjengelig for krypterte meldinger"
+  },
+  {
+   "name": "encryptedMessageUpdatePasswordButton",
+   "value": "Endre passord"
+  },
+  {
+   "name": "encryptedPasswordProtectionTitle",
+   "value": "Passordbeskyttelse"
+  },
+  {
+   "name": "encryptedProtectionAdDescription",
+   "value": "Beskytte meldingen din mot uautorisert tilgang med Infomaniak-kryptering."
+  },
+  {
+   "name": "encryptedProtectionAdDescription1",
+   "value": "Meldingsemnet forblir synlig, men innholdet er helt sikkert."
+  },
+  {
+   "name": "encryptedProtectionAdDescription2",
+   "value": "Passord kreves for mottakere utenfor Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdTitle",
+   "value": "Krypter konfidensielle meldinger"
+  },
+  {
+   "name": "encryptedRecipientRequiringPasswordTitle",
+   "value": "Mottakere med passord (%d)"
+  },
+  {
+   "name": "encryptedStatePanelEnable",
+   "value": "Meldingen din er beskyttet."
+  },
+  {
+   "name": "encryptedStatePanelIncomplete",
+   "value": "Passord kreves for å fullføre sendingen."
+  },
+  {
+   "name": "encryptedStatePanelStatePartialLabel",
+   "value": "Delvis"
+  },
+  {
+   "name": "encryptedStatePanelTitle",
+   "value": "Kryptering"
+  },
+  {
+   "name": "enterPasswordTitle",
+   "value": "Skriv inn passord"
+  },
+  {
+   "name": "errorAlreadyLinkedMailbox",
+   "value": "Denne e-postadressen er allerede koblet til kontoen din"
+  },
+  {
+   "name": "errorAtLeastOneRecipient",
+   "value": "Minst én mottaker kreves"
+  },
+  {
+   "name": "errorAttachmentNotFound",
+   "value": "Vedlegg ikke funnet"
+  },
+  {
+   "name": "errorCalendarChoiceCouldNotBeSent",
+   "value": "En feil oppstod under sending av svaret ditt"
+  },
+  {
+   "name": "errorCancelAttachmentsUploadInProgress",
+   "value": "Noen vedlegg importeres fortsatt. Hvis du lukker visningen vil vedleggene gå tapt."
+  },
+  {
+   "name": "errorDraftNotFound",
+   "value": "Utkast ikke funnet"
+  },
+  {
+   "name": "errorEditScheduledMessage",
+   "value": "Planlagte eller sendte meldinger kan ikke redigeres"
+  },
+  {
+   "name": "errorEmojiReactionAlreadyUsed",
+   "value": "Du har allerede reagert med denne reaksjonen"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedDraft",
+   "value": "Du kan ikke reagere på et utkast"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedScheduledDraft",
+   "value": "Du kan ikke reagere på en planlagt e-post"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedSpam",
+   "value": "Du kan ikke reagere på en e-post markert som spam"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedTrash",
+   "value": "Du kan ikke reagere på en e-post i papirkurven"
+  },
+  {
+   "name": "errorEmojiReactionMaxReactionReached",
+   "value": "Du har nådd maksimalt antall reaksjoner for denne e-posten"
+  },
+  {
+   "name": "errorEmojiReactionMaxRecipient",
+   "value": "Du kan ikke reagere på en e-post med mer enn 20 mottakere"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyEncrypted",
+   "value": "Du kan ikke reagere på en kryptert e-post"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotAllowed",
+   "value": "Du kan ikke reagere på denne typen e-post"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotValid",
+   "value": "Du kan ikke reagere på denne e-posten"
+  },
+  {
+   "name": "errorEmojiReactionRecipientNotAllowed",
+   "value": "Kun mottakere og avsendere kan reagere på denne e-posten"
+  },
+  {
+   "name": "errorEventCouldNotBeOpenedInMyCalendar",
+   "value": "En feil oppstod ved åpning av hendelsen i Infomaniak Calendar"
+  },
+  {
+   "name": "errorFolderDoesNotExist",
+   "value": "Mappen finnes ikke"
+  },
+  {
+   "name": "errorFolderNotFound",
+   "value": "Mappe ikke funnet"
+  },
+  {
+   "name": "errorInvalidAttachment",
+   "value": "Ugyldig vedlegg"
+  },
+  {
+   "name": "errorInvalidCredentials",
+   "value": "Ugyldig e-post eller passord"
+  },
+  {
+   "name": "errorInvalidEmailAddress",
+   "value": "Ugyldig e-postadresse"
+  },
+  {
+   "name": "errorLoadingMessage",
+   "value": "Denne meldingen kunne ikke lastes ned fra serveren."
+  },
+  {
+   "name": "errorLoginDescription",
+   "value": "Tilkoblingen mislyktes."
+  },
+  {
+   "name": "errorMailboxLocked",
+   "value": "Denne postboksen er låst"
+  },
+  {
+   "name": "errorMailboxUnavailable",
+   "value": "Denne e-postadressen er ikke tilgjengelig"
+  },
+  {
+   "name": "errorMaxNumberOfScheduledSnoozeReached",
+   "value": "Du har nådd maksimalt antall planlagte utsettelser"
+  },
+  {
+   "name": "errorMessageCannotBeSnoozed",
+   "value": "Denne meldingen kan ikke utsettes"
+  },
+  {
+   "name": "errorMessageNotFound",
+   "value": "Melding ikke funnet"
+  },
+  {
+   "name": "errorMessageNotSnoozed",
+   "value": "Denne meldingen er ikke utsatt"
+  },
+  {
+   "name": "errorMessageSnoozeAlreadyScheduled",
+   "value": "En utsettelse er allerede planlagt for denne meldingen"
+  },
+  {
+   "name": "errorMoveDestinationNotFound",
+   "value": "Målmappen finnes ikke"
+  },
+  {
+   "name": "errorNewFolderAlreadyExists",
+   "value": "Mappen finnes allerede"
+  },
+  {
+   "name": "errorNewFolderInvalidCharacter",
+   "value": "Mappenavnet inneholder ugyldige tegn"
+  },
+  {
+   "name": "errorNewFolderNameTooLong",
+   "value": "Mappenavnet må ikke overstige 255 tegn"
+  },
+  {
+   "name": "errorRefusedRecipients",
+   "value": "Serveren nekter alle mottakere"
+  },
+  {
+   "name": "errorRefusedSender",
+   "value": "Serveren nekter avsenderen"
+  },
+  {
+   "name": "errorScheduleDelayTooShort",
+   "value": "Du kan ikke planlegge en e-post på mindre enn %d minutter"
+  },
+  {
+   "name": "errorScheduledSnoozeDelayTooShort",
+   "value": "Minimumstid for å utsette en e-post er %d minutter"
+  },
+  {
+   "name": "errorSendLimitExceeded",
+   "value": "Sendegrense nådd"
+  },
+  {
+   "name": "errorTooManyRecipients",
+   "value": "For mange mottakere"
+  },
+  {
+   "name": "errorUnableToCreateFolder",
+   "value": "Kan ikke opprette mappen"
+  },
+  {
+   "name": "errorUnableToFlushFolder",
+   "value": "Mappen kan ikke tømmes"
+  },
+  {
+   "name": "errorUnknown",
+   "value": "Ukjent feil"
+  },
+  {
+   "name": "euriaTranslateMessage",
+   "value": "Euria oversetter meldingen din…"
+  },
+  {
+   "name": "expandMessage",
+   "value": "Vis melding"
+  },
+  {
+   "name": "expeditorAuthenticationDescription",
+   "value": "Avsenderens opprinnelse har blitt autentisert."
+  },
+  {
+   "name": "externalDialogConfirmButton",
+   "value": "Jeg forstår"
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor",
+   "value": "Avsenderen %s er ikke en del av organisasjonen din eller kontaktene dine. Vær forsiktig hvis du deler sensitiv informasjon."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural",
+   "value": "Noen avsendere er ikke en del av organisasjonen din eller kontaktene dine. Vær forsiktig hvis du deler sensitiv informasjon."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient",
+   "value": "Mottakeren %s er ikke en del av organisasjonen din eller kontaktene dine. Vær forsiktig hvis du deler sensitiv informasjon."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural",
+   "value": "Noen mottakere er ikke en del av organisasjonen din eller kontaktene dine. Vær forsiktig hvis du deler sensitiv informasjon."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogTitleExpeditor",
+   "value": "Ekstern avsender"
+  },
+  {
+   "name": "externalDialogTitleRecipient",
+   "value": "Ekstern mottaker"
+  },
+  {
+   "name": "externalTag",
+   "value": "Ekstern"
+  },
+  {
+   "name": "failToOpenDraft",
+   "value": "Kunne ikke åpne utkast"
+  },
+  {
+   "name": "faqUrl",
+   "value": "https://www.infomaniak.com/en/support/faq/admin2/email-service"
+  },
+  {
+   "name": "favoritesFolder",
+   "value": "Favoritter"
+  },
+  {
+   "name": "filterFocusAllowedMailboxesTitle",
+   "value": "Tillatte postbokser"
+  },
+  {
+   "name": "filterFocusDescription",
+   "value": "Tillat varsler for valgte postbokser."
+  },
+  {
+   "name": "filterFocusTitle",
+   "value": "Filtrer postbokser"
+  },
+  {
+   "name": "fromTitle",
+   "value": "Fra:"
+  },
+  {
+   "name": "genericMessageTranslated",
+   "value": "Melding oversatt"
+  },
+  {
+   "name": "groupContactsTitle",
+   "value": "Gruppe: %s"
+  },
+  {
+   "name": "helpChatbot",
+   "value": "Chatbot"
+  },
+  {
+   "name": "helpFAQ",
+   "value": "FAQ"
+  },
+  {
+   "name": "helpSubtitle",
+   "value": "For å hjelpe deg"
+  },
+  {
+   "name": "ial_buttonCreateAccount",
+   "value": "Opprett en konto"
+  },
+  {
+   "name": "ial_buttonLogin",
+   "value": "Logg inn"
+  },
+  {
+   "name": "ial_buttonStart",
+   "value": "Start"
+  },
+  {
+   "name": "ial_buttonUseOtherAccount",
+   "value": "Bruk en annen konto"
+  },
+  {
+   "name": "ial_crossAppLoginAccountsLoaderTitle",
+   "value": "Henter kontoene dine…"
+  },
+  {
+   "name": "ial_selectAccountPanelTitle",
+   "value": "Velg en eller flere kontoer"
+  },
+  {
+   "name": "ial_selectSingleAccountPanelTitle",
+   "value": "Velg en konto"
+  },
+  {
+   "name": "inboxFolder",
+   "value": "Innboks"
+  },
+  {
+   "name": "kSuiteProQuotasAlertDescription",
+   "value": "Din e-postlagringsplass er nesten full. Oppgrader til ubegrenset lagring og lås opp nye funksjoner."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullDescription",
+   "value": "Din e-postlagringsplass er full. Oppgrader til ubegrenset lagring og lås opp nye funksjoner."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullTitle",
+   "value": "Din e-postlagringsplass er full"
+  },
+  {
+   "name": "ks_kSuiteBusinessKChatLabel",
+   "value": "kChat: delte kanaler, ubegrenset integrasjon med andre applikasjoner"
+  },
+  {
+   "name": "ks_kSuiteBusinessKDriveLabel",
+   "value": "kDrive: innholdssøk, utvidet versjonshistorikk"
+  },
+  {
+   "name": "ks_kSuiteBusinessMicrosoftLabel",
+   "value": "Microsoft Office Online-integrasjon"
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferDescription",
+   "value": "Optimaliser dine utvekslinger og strukturer samarbeidet i hele organisasjonen din."
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferTitle",
+   "value": "Få innflytelse og kontroll med bedriftstilbudet"
+  },
+  {
+   "name": "ks_kSuiteBusinessSecurityLabel",
+   "value": "Sikkerhet: SSO-pålogging, PC-sikkerhetskopi, etc."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseFunctionalityLabel",
+   "value": "Avanserte funksjoner: Premium Support, Egendefinert merkevare, etc."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKChatLabel",
+   "value": "kChat: 200 eksterne brukere, opptil 1000 offentlige/private kanaler"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKDriveLabel",
+   "value": "kDrive: 365-dagers oppbevaring av filversjoner"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferDescription",
+   "value": "Et sikkert samarbeidsmiljø selv for de mest krevende teamene."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferTitle",
+   "value": "Sikre, sentraliser, kontroller med Enterprise-tilbudet"
+  },
+  {
+   "name": "ks_kSuiteGetProDescription",
+   "value": "Opprett og samarbeid uten grenser"
+  },
+  {
+   "name": "ks_kSuiteGetProTitle",
+   "value": "Få kSuite"
+  },
+  {
+   "name": "ks_kSuiteMoreLabel",
+   "value": "Og mye, mye mer!"
+  },
+  {
+   "name": "ks_kSuiteStandardEuriaLabel",
+   "value": "Euria: video transkripsjon, bildeopprettelse, etc."
+  },
+  {
+   "name": "ks_kSuiteStandardKChatLabel",
+   "value": "kChat: ubegrenset meldingshistorikk, flere kanaler, etc."
+  },
+  {
+   "name": "ks_kSuiteStandardMailLabel",
+   "value": "Mail: ubegrenset e-postlagring, planlagte sendinger, etc."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferDescription",
+   "value": "Gi teamet ditt de essensielle verktøyene for å samarbeide effektivt daglig."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferTitle",
+   "value": "Skift gir med standardtilbudet"
+  },
+  {
+   "name": "ks_kSuiteStorageLabel",
+   "value": "%s per kDrive- og kChat-sky lagringsbruker"
+  },
+  {
+   "name": "ks_kSuiteUpgradeButton",
+   "value": "UTVIKLE"
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetails",
+   "value": "For å oppgradere tilbudet ditt, bruk webgrensesnittet."
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetailsContactAdmin",
+   "value": "Kontakt administratoren din for å oppgradere tilbudet ditt."
+  },
+  {
+   "name": "lastEventOccurrence",
+   "value": "Gjentakende hendelse, siste forekomst"
+  },
+  {
+   "name": "lastSelectedSchedule",
+   "value": "Siste valgte timeplan"
+  },
+  {
+   "name": "laterThisMorning",
+   "value": "Senere i morges"
+  },
+  {
+   "name": "loadingText",
+   "value": "Laster…"
+  },
+  {
+   "name": "lockAppTitle",
+   "value": "Applikasjonen er låst"
+  },
+  {
+   "name": "lockedMailboxBottomSheetDescription",
+   "value": "Tilgang til postboksen din er for øyeblikket blokkert.\nFor mer informasjon, vennligst les FAQ."
+  },
+  {
+   "name": "lockedMailboxBottomSheetTitle",
+   "value": "Postboks %s er blokkert"
+  },
+  {
+   "name": "lockedMailboxViewDescription",
+   "value": "For mer informasjon:"
+  },
+  {
+   "name": "lockedMailboxViewTitle",
+   "value": "Noen av postboksene dine er blokkert"
+  },
+  {
+   "name": "macUsageDisclaimerTitle",
+   "value": "Denne appen fungerer på macOS, men er optimalisert for bruk på mobil og nettbrett."
+  },
+  {
+   "name": "mailPremiumUpgradeDescription",
+   "value": "Få mer lagringsplass og nye funksjoner med e-postadressen din."
+  },
+  {
+   "name": "mailPremiumUpgradeDetails",
+   "value": "For å dra nytte av Premium, endre tilbudet ditt fra webgrensesnittet ditt."
+  },
+  {
+   "name": "mailPremiumUpgradeTitle",
+   "value": "Ta det til neste nivå med Premium-planen"
+  },
+  {
+   "name": "manageSignatures",
+   "value": "Administrer signaturer"
+  },
+  {
+   "name": "menuDrawerAdvancedActions",
+   "value": "Avanserte handlinger"
+  },
+  {
+   "name": "menuDrawerMailboxStorage",
+   "value": "%1$s / %2$s brukt"
+  },
+  {
+   "name": "messageComesFromDiscussionList",
+   "value": "Denne meldingen kommer fra en diskusjonsliste."
+  },
+  {
+   "name": "messageDetailsDateAt",
+   "value": "%1$s kl. %2$s"
+  },
+  {
+   "name": "messageDetailsYesterday",
+   "value": "I går"
+  },
+  {
+   "name": "messageForwardHeader",
+   "value": "Videresendt melding"
+  },
+  {
+   "name": "messageHideQuotedText",
+   "value": "Skjul samtalen"
+  },
+  {
+   "name": "messageIsDraftOption",
+   "value": "Utkast"
+  },
+  {
+   "name": "messageIsSending",
+   "value": "Sender…"
+  },
+  {
+   "name": "messageIsSpamBecauseSenderIsBlocked",
+   "value": "Denne meldingen vises i spam-mappen fordi %s er på listen over blokkerte avsendere."
+  },
+  {
+   "name": "messageIsSpamShouldActivateFilter",
+   "value": "Denne meldingen anses som spam. For sikkerhet anbefaler vi deg å aktivere spam-filteret."
+  },
+  {
+   "name": "messageIsSpamShouldMoveToSpam",
+   "value": "Denne meldingen anses som spam. Vi anbefaler deg å flytte den til \"Spam\"-mappen."
+  },
+  {
+   "name": "messageMenuTitle",
+   "value": "Melding"
+  },
+  {
+   "name": "messageReplyHeader",
+   "value": "%1$s skrev %2$s:"
+  },
+  {
+   "name": "messageShowQuotedText",
+   "value": "Vis samtalen"
+  },
+  {
+   "name": "messageSummary",
+   "value": "Meldingens oppsummering"
+  },
+  {
+   "name": "messageSummaryErrorRetry",
+   "value": "Euria kunne ikke oppsummere denne meldingen. Vennligst prøv igjen."
+  },
+  {
+   "name": "messageSummaryLoading",
+   "value": "Meldingens oppsummering…"
+  },
+  {
+   "name": "messageTranslateErrorRetry",
+   "value": "Euria kunne ikke oversette denne meldingen. Vennligst prøv igjen."
+  },
+  {
+   "name": "messageTranslatedTitle",
+   "value": "Oversatt i %s"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionButton",
+   "value": "Administrer abonnementet mitt"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionLabel",
+   "value": "For å kansellere eller endre hyppigheten på abonnementet ditt, gå til Apple Store-innstillingene dine."
+  },
+  {
+   "name": "mks_myKSuiteDashboardDataUnlimited",
+   "value": "Ubegrenset"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeMailLabel",
+   "value": "En gratis e-postadresse for livet"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialButton",
+   "value": "Start din gratis prøveperiode"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialDescription",
+   "value": "Få mer funksjonalitet og lagring med my kSuite+"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialTitle",
+   "value": "30 dager gratis"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityCustomReminders",
+   "value": "Tilpass utilgjengelige tider for påminnelser og planlagte sendinger"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityLimit",
+   "value": "Begrenset daglige sendinger"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityMailAndDrive",
+   "value": "Lagring for Mail og kDrive"
+  },
+  {
+   "name": "mks_myKSuiteDashboardLimitedFunctionalityLabel",
+   "value": "Begrenset funksjonalitet"
+  },
+  {
+   "name": "mks_myKSuiteDashboardPaymentMethod",
+   "value": "Betalingsmetode"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTitle",
+   "value": "Mitt abonnement"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTrialPeriod",
+   "value": "Prøveperiode"
+  },
+  {
+   "name": "mks_myKSuiteDashboardUntil",
+   "value": "Til %s"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionButton",
+   "value": "Administrer mitt tilbud"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionDescription",
+   "value": "For å administrere eller kansellere abonnementet ditt, logg på kSuite webgrensesnittet"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeBenefitsTitle",
+   "value": "DINE FORDELER"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDescription",
+   "value": "Mer plass, flere muligheter og mer fleksibilitet til å gjøre det du elsker."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDetails",
+   "value": "For å dra nytte av my kSuite+, endre tilbudet ditt fra webgrensesnittet ditt."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDriveLabel",
+   "value": "1 eller 6 TB for bildene, dokumentene og filene dine"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDropboxLabel",
+   "value": "Dropboxer, PDF-redigering…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeLabel",
+   "value": "Og enda mer!"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeRedirectLabel",
+   "value": "Videresendinger, tilpassede påminnelser…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeTitle",
+   "value": "Gi ideene dine mer plass"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeUnlimitedMailLabel",
+   "value": "Ubegrenset e-postlagring og sending"
+  },
+  {
+   "name": "mondayAfternoon",
+   "value": "Mandag ettermiddag"
+  },
+  {
+   "name": "mondayMorning",
+   "value": "Mandag morgen"
+  },
+  {
+   "name": "moreInfo",
+   "value": "Mer informasjon"
+  },
+  {
+   "name": "moveInSpamButton",
+   "value": "Flytt til Spam"
+  },
+  {
+   "name": "myKSuiteQuotasAlertDescription",
+   "value": "Når du har nådd denne grensen, vil du ikke lenger kunne sende eller motta meldinger. Frigjør plass eller oppgrader til my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullDescription",
+   "value": "Frigjør plass eller oppgrader til my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullTitle",
+   "value": "Mottak og sending av meldinger blokkert"
+  },
+  {
+   "name": "myKSuiteQuotasAlertTitle",
+   "value": "Lagringsgrense nesten nådd"
+  },
+  {
+   "name": "myKSuiteSpaceFullAlert",
+   "value": "Det er ikke nok lagringsplass til å utføre denne handlingen."
+  },
+  {
+   "name": "myKSuiteSubscriptionTitle",
+   "value": "Mitt abonnement"
+  },
+  {
+   "name": "newAccountDescription",
+   "value": "Kommuniser og lagre dokumentene og bildene dine i et reklamefritt økosystem som respekterer personvernet ditt"
+  },
+  {
+   "name": "newAccountStorageDrive",
+   "value": "15 GB kDrive-lagring"
+  },
+  {
+   "name": "newAccountStorageMail",
+   "value": "20 GB gratis e-postlagring"
+  },
+  {
+   "name": "newAccountTitle",
+   "value": "Opprett din livstids gratis e-postadresse"
+  },
+  {
+   "name": "newFolderDialogHint",
+   "value": "Mappenavn"
+  },
+  {
+   "name": "newFolderDialogMovePositiveButton",
+   "value": "Opprett og flytt"
+  },
+  {
+   "name": "newFolderDialogTitle",
+   "value": "Ny mappe"
+  },
+  {
+   "name": "newMessagePlaceholderTitle",
+   "value": "Skriv meldingen din"
+  },
+  {
+   "name": "nextEventOccurrence",
+   "value": "Gjentakende hendelse, neste forekomst"
+  },
+  {
+   "name": "nextMonday",
+   "value": "Neste mandag"
+  },
+  {
+   "name": "noBodyDescription",
+   "value": "Denne meldingen er tom."
+  },
+  {
+   "name": "noConnection",
+   "value": "Ingen tilkobling"
+  },
+  {
+   "name": "noConversationSelected",
+   "value": "Ingen samtale valgt i %s"
+  },
+  {
+   "name": "noFolderTitle",
+   "value": "Du har ingen mappe ennå…"
+  },
+  {
+   "name": "noMailboxDescription",
+   "value": "Du har ingen e-postadresse tilknyttet Infomaniak-kontoen din."
+  },
+  {
+   "name": "noMailboxTitle",
+   "value": "Ingen e-postadresse tilknyttet denne kontoen"
+  },
+  {
+   "name": "noNetwork",
+   "value": "Ingen internettforbindelse"
+  },
+  {
+   "name": "noSubjectTitle",
+   "value": "(intet emne)"
+  },
+  {
+   "name": "noUpdatedAt",
+   "value": "Aldri oppdatert"
+  },
+  {
+   "name": "notification2faApproval",
+   "value": "Bekreft innlogging"
+  },
+  {
+   "name": "notificationGeneralChannelName",
+   "value": "Generelle varsler"
+  },
+  {
+   "name": "notificationNewEmail",
+   "value": "Du kan ha mottatt nye meldinger"
+  },
+  {
+   "name": "notificationTitle2faApproval",
+   "value": "Infomaniak Mail"
+  },
+  {
+   "name": "notificationTitleArchive",
+   "value": "Arkivert"
+  },
+  {
+   "name": "notificationTitleCouldNotSaveDraft",
+   "value": "Utkastet kunne ikke lagres"
+  },
+  {
+   "name": "notificationTitleCouldNotSendDraft",
+   "value": "E-posten kunne ikke sendes"
+  },
+  {
+   "name": "notificationTitleDelete",
+   "value": "Slettet"
+  },
+  {
+   "name": "onBoardingContactsDescription",
+   "value": "Denne tilgangen vil la deg enkelt skrive til kontaktene dine fra Infomaniak Mail.\nVi respekterer personvernet ditt og kontaktene dine vil ikke bli brukt til andre formål."
+  },
+  {
+   "name": "onBoardingContactsTitle",
+   "value": "Tillat appen å få tilgang til kontaktene dine"
+  },
+  {
+   "name": "onBoardingDescription2",
+   "value": "Tilpass snarveiene dine fritt i app-innstillingene."
+  },
+  {
+   "name": "onBoardingDescription3",
+   "value": "Arkiver, slett, flytt eller legg til favoritt flere meldinger på en gang."
+  },
+  {
+   "name": "onBoardingDescription4",
+   "value": "Opprett en gratis adresse eller koble til en eksisterende Infomaniak-konto."
+  },
+  {
+   "name": "onBoardingNotificationsDescription",
+   "value": "Ikke gå glipp av viktige e-poster og vær i stand til å svare raskt ved å aktivere varsler."
+  },
+  {
+   "name": "onBoardingNotificationsTitle",
+   "value": "Aktiver varsler"
+  },
+  {
+   "name": "onBoardingTitle1",
+   "value": "Velg temaet ditt"
+  },
+  {
+   "name": "onBoardingTitle2",
+   "value": "Spar tid med sveipehandlinger"
+  },
+  {
+   "name": "onBoardingTitle3",
+   "value": "Trykk på en melding i noen sekunder for å velge flere meldinger"
+  },
+  {
+   "name": "onBoardingTitle4",
+   "value": "Kom i gang!"
+  },
+  {
+   "name": "organizationName",
+   "value": "Organisasjon: %s"
+  },
+  {
+   "name": "otherOrganisation",
+   "value": "Annet"
+  },
+  {
+   "name": "pickerNoSelection",
+   "value": "Ingen valg"
+  },
+  {
+   "name": "pleaseLogInFirst",
+   "value": "Vennligst logg inn i Infomaniak Mail-appen først."
+  },
+  {
+   "name": "previewMultiReaction",
+   "value": "%1$s %2$s og %3$s person har reagert"
+  },
+  {
+   "name": "previewMultiReaction_plural",
+   "value": "%1$s %2$s og %3$s personer har reagert"
+  },
+  {
+   "name": "previewMultiReaction_plural_2",
+   "value": ""
+  },
+  {
+   "name": "previewMultiReaction_plural_3",
+   "value": ""
+  },
+  {
+   "name": "previewReaction",
+   "value": "%2$s %1$s reagerte"
+  },
+  {
+   "name": "reactionsAll",
+   "value": "Alle"
+  },
+  {
+   "name": "reactionsTitle",
+   "value": "Reaksjoner"
+  },
+  {
+   "name": "readFAQ",
+   "value": "Les FAQ"
+  },
+  {
+   "name": "recentSearchesTitle",
+   "value": "Nylige søk"
+  },
+  {
+   "name": "renameFolder",
+   "value": "Gi nytt navn til mappen"
+  },
+  {
+   "name": "reportDisplayProblemDescription",
+   "value": "Godtar du å dele dataene dine med utviklerne våre slik at de kan hjelpe deg med problemet?"
+  },
+  {
+   "name": "reportDisplayProblemTitle",
+   "value": "Rapporter et visningsproblem"
+  },
+  {
+   "name": "reportPhishingTitle",
+   "value": "Rapporter et phishing-forsøk"
+  },
+  {
+   "name": "restoreEmailsBackupDate",
+   "value": "Sikkerhetskopieringsdato"
+  },
+  {
+   "name": "restoreEmailsNoBackup",
+   "value": "Ingen sikkerhetskopi funnet"
+  },
+  {
+   "name": "restoreEmailsText",
+   "value": "Alle e-poster vil komme tilbake til innboksen din."
+  },
+  {
+   "name": "restoreEmailsTitle",
+   "value": "Gjenopprett e-postene dine"
+  },
+  {
+   "name": "reviewAlertTitle",
+   "value": "Liker du Infomaniak Mail?"
+  },
+  {
+   "name": "saveMailInkDrive",
+   "value": "Lagre i kDrive"
+  },
+  {
+   "name": "scheduleSendingTitle",
+   "value": "Planlegg sending"
+  },
+  {
+   "name": "scheduledEmailHeader",
+   "value": "Denne e-posten vil bli sendt denne datoen: %s"
+  },
+  {
+   "name": "scheduledMessagesFolder",
+   "value": "Planlagte meldinger"
+  },
+  {
+   "name": "searchAction",
+   "value": "Søk"
+  },
+  {
+   "name": "searchAllMessages",
+   "value": "Alle meldinger"
+  },
+  {
+   "name": "searchFieldPlaceholder",
+   "value": "Søk etter e-post"
+  },
+  {
+   "name": "searchFilterAttachment",
+   "value": "Vedlegg"
+  },
+  {
+   "name": "searchFilterFolder",
+   "value": "Alle mapper"
+  },
+  {
+   "name": "searchFilterRead",
+   "value": "Lest"
+  },
+  {
+   "name": "searchFilterUnread",
+   "value": "Ulest"
+  },
+  {
+   "name": "searchFolderName",
+   "value": "Søk"
+  },
+  {
+   "name": "selectSignatureNone",
+   "value": "Ingen signatur"
+  },
+  {
+   "name": "send",
+   "value": "Send"
+  },
+  {
+   "name": "sendConfirmationAction",
+   "value": "Send bekreftelsen"
+  },
+  {
+   "name": "sentFolder",
+   "value": "Sendte meldinger"
+  },
+  {
+   "name": "serverUnavailable",
+   "value": "Servere utilgjengelige"
+  },
+  {
+   "name": "setAsDefaultAppDescription",
+   "value": "Velg som standard en sikker e-posttjeneste som respekterer personvernet ditt og miljøet."
+  },
+  {
+   "name": "setAsDefaultAppTitle",
+   "value": "Gjør Infomaniak til din standard Mail-app"
+  },
+  {
+   "name": "settingsAccentColor",
+   "value": "Aksentfarge"
+  },
+  {
+   "name": "settingsAccentColorDescription",
+   "value": "Velg aksentfargen for applikasjonen"
+  },
+  {
+   "name": "settingsAccountManagementTitle",
+   "value": "Kontoadministrasjon"
+  },
+  {
+   "name": "settingsAppLock",
+   "value": "Applås"
+  },
+  {
+   "name": "settingsAutoAdvanceDescription",
+   "value": "Velg hva som skal vises når en melding arkiveres eller slettes"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadDescription",
+   "value": "Vis neste samtale ved arkivering eller sletting"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadTitle",
+   "value": "Neste samtale"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsDescription",
+   "value": "Vis listen over samtaler ved arkivering eller sletting"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsTitle",
+   "value": "Liste over samtaler"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadDescription",
+   "value": "Gjentar siste handling du utførte"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadHint",
+   "value": "Velger automatisk neste eller forrige samtale, avhengig av din siste interaksjon."
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadTitle",
+   "value": "Gjenta siste handling"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadDescription",
+   "value": "Vis forrige samtale ved arkivering eller sletting"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadTitle",
+   "value": "Forrige samtale"
+  },
+  {
+   "name": "settingsAutoAdvanceTitle",
+   "value": "Automatisk fremgang"
+  },
+  {
+   "name": "settingsCancellationPeriodDescription",
+   "value": "Du har mulighet til å avbryte sendingen av e-posten din i opptil 30 sekunder"
+  },
+  {
+   "name": "settingsCancellationPeriodTitle",
+   "value": "Avbryt varighet for sending"
+  },
+  {
+   "name": "settingsDataManagementTitle",
+   "value": "Databehandling"
+  },
+  {
+   "name": "settingsDefault",
+   "value": "Standard"
+  },
+  {
+   "name": "settingsDelaySeconds",
+   "value": "%d sekunder"
+  },
+  {
+   "name": "settingsDensityOptionCompact",
+   "value": "Kompakt"
+  },
+  {
+   "name": "settingsDensityOptionLarge",
+   "value": "Stor"
+  },
+  {
+   "name": "settingsDensityOptionNormal",
+   "value": "Normal"
+  },
+  {
+   "name": "settingsDisabled",
+   "value": "Deaktivert"
+  },
+  {
+   "name": "settingsEnableMailDarkMode",
+   "value": "Visning av e-poster i mørk modus"
+  },
+  {
+   "name": "settingsEnableNotifications",
+   "value": "Aktiver varsler"
+  },
+  {
+   "name": "settingsEnabled",
+   "value": "Aktivert"
+  },
+  {
+   "name": "settingsExternalContentDescription",
+   "value": "Vis eksternt innhold"
+  },
+  {
+   "name": "settingsExternalContentTitle",
+   "value": "Eksternt innhold"
+  },
+  {
+   "name": "settingsInboxAlias",
+   "value": "Alias"
+  },
+  {
+   "name": "settingsInboxRedirect",
+   "value": "Viderekoblinger"
+  },
+  {
+   "name": "settingsInboxRules",
+   "value": "Regler"
+  },
+  {
+   "name": "settingsInboxType",
+   "value": "Innbokstype"
+  },
+  {
+   "name": "settingsMailboxGeneralAutoreply",
+   "value": "Automatisk svar"
+  },
+  {
+   "name": "settingsMailboxGeneralFolders",
+   "value": "Mappeinnstillinger"
+  },
+  {
+   "name": "settingsMailboxGeneralNotifications",
+   "value": "Varsler"
+  },
+  {
+   "name": "settingsMailboxGeneralSignature",
+   "value": "Signaturinnstillinger"
+  },
+  {
+   "name": "settingsOptionAlways",
+   "value": "Alltid"
+  },
+  {
+   "name": "settingsOptionAskMe",
+   "value": "Spør meg"
+  },
+  {
+   "name": "settingsOptionThreadModeConversation",
+   "value": "Diskusjoner"
+  },
+  {
+   "name": "settingsOptionThreadModeMessage",
+   "value": "Meldinger"
+  },
+  {
+   "name": "settingsPrivacyDeleteSearchHistory",
+   "value": "Slett søkehistorikk"
+  },
+  {
+   "name": "settingsPrivacyViewLogs",
+   "value": "Vis logger"
+  },
+  {
+   "name": "settingsSectionAppearance",
+   "value": "Utseende"
+  },
+  {
+   "name": "settingsSectionDataPrivacy",
+   "value": "Data & Personvern"
+  },
+  {
+   "name": "settingsSectionEmailAddresses",
+   "value": "E-postadresser"
+  },
+  {
+   "name": "settingsSectionGeneral",
+   "value": "Generelt"
+  },
+  {
+   "name": "settingsSectionPrivacy",
+   "value": "Personvern"
+  },
+  {
+   "name": "settingsSectionSecurity",
+   "value": "Sikkerhet"
+  },
+  {
+   "name": "settingsSecurityAdsFilter",
+   "value": "Reklame- og sosiale nettverk-filter"
+  },
+  {
+   "name": "settingsSecurityBlockedRecipients",
+   "value": "Blokkerte / autoriserte mottakere"
+  },
+  {
+   "name": "settingsSecuritySpamFilter",
+   "value": "Spam-filter"
+  },
+  {
+   "name": "settingsSelectDisplayModeDescription",
+   "value": "Velg en visningsmodus"
+  },
+  {
+   "name": "settingsSendAcknowledgementSubtitle",
+   "value": "Be om lesebekreftelse for hver sendt melding"
+  },
+  {
+   "name": "settingsSendAcknowledgementTitle",
+   "value": "Lesebekreftelser"
+  },
+  {
+   "name": "settingsSendIncludeOriginalMessage",
+   "value": "Inkluder den originale meldingen i svaret"
+  },
+  {
+   "name": "settingsSendTitle",
+   "value": "Send"
+  },
+  {
+   "name": "settingsSignatureDescription",
+   "value": "Velg en standard signatur"
+  },
+  {
+   "name": "settingsSignatureTitle",
+   "value": "Signaturer"
+  },
+  {
+   "name": "settingsSwipeActionNone",
+   "value": "Ingen"
+  },
+  {
+   "name": "settingsSwipeActionQuickActionsMenu",
+   "value": "Meny for raske handlinger"
+  },
+  {
+   "name": "settingsSwipeActionReadUnread",
+   "value": "Lest / ulest"
+  },
+  {
+   "name": "settingsSwipeActionToDefine",
+   "value": "Å definere"
+  },
+  {
+   "name": "settingsSwipeActionsTitle",
+   "value": "Sveipehandlinger"
+  },
+  {
+   "name": "settingsSwipeDescription",
+   "value": "Sveip elementer i innboksen din og få rask tilgang til de vanligste handlingene"
+  },
+  {
+   "name": "settingsSwipeLongLeft",
+   "value": "Lang sveip til venstre"
+  },
+  {
+   "name": "settingsSwipeLongRight",
+   "value": "Lang sveip til høyre"
+  },
+  {
+   "name": "settingsSwipeShortLeft",
+   "value": "Kort sveip til venstre"
+  },
+  {
+   "name": "settingsSwipeShortRight",
+   "value": "Kort sveip til høyre"
+  },
+  {
+   "name": "settingsThemeDescription",
+   "value": "Temavalg"
+  },
+  {
+   "name": "settingsThreadListDensityTitle",
+   "value": "Tetthet for samtaleliste"
+  },
+  {
+   "name": "settingsThreadModeTitle",
+   "value": "Melding visningsmodus"
+  },
+  {
+   "name": "settingsThreadModeWarningDescription",
+   "value": "Vær oppmerksom på at endring av dette alternativet vil laste ned alle meldingene dine på nytt"
+  },
+  {
+   "name": "settingsThreadModeWarningTitle",
+   "value": "Bytte til %s modus?"
+  },
+  {
+   "name": "settingsTitle",
+   "value": "Innstillinger"
+  },
+  {
+   "name": "settingsTransferAsAttachment",
+   "value": "Som vedlegg"
+  },
+  {
+   "name": "settingsTransferEmailsDescription",
+   "value": "Når du videresender en e-post, velg visningsmodusen som passer deg best"
+  },
+  {
+   "name": "settingsTransferEmailsTitle",
+   "value": "Videresend e-poster"
+  },
+  {
+   "name": "settingsTransferInBody",
+   "value": "I meldingskroppen"
+  },
+  {
+   "name": "shareEmail",
+   "value": "Del e-post"
+  },
+  {
+   "name": "shortcutContactCardTitle",
+   "value": "Mitt kontaktkort"
+  },
+  {
+   "name": "shortcutNewMessageTitle",
+   "value": "Ny melding"
+  },
+  {
+   "name": "shortcutRefreshAction",
+   "value": "Oppdater"
+  },
+  {
+   "name": "shortcutSupportTitle",
+   "value": "Hjelp & Support"
+  },
+  {
+   "name": "snackBarAccountDeleted",
+   "value": "Konto slettet"
+  },
+  {
+   "name": "snackbarAcknowledgementFailure",
+   "value": "Kunne ikke sende"
+  },
+  {
+   "name": "snackbarAcknowledgementSuccess",
+   "value": "Lesebekreftelse sendt"
+  },
+  {
+   "name": "snackbarAdminDisabledEmailSendingFromAddress",
+   "value": "En administrator har deaktivert e-postsending fra denne adressen"
+  },
+  {
+   "name": "snackbarAdminDisabledMessageSending",
+   "value": "En administrator har deaktivert sending av meldinger"
+  },
+  {
+   "name": "snackbarBlockUserConfirmation",
+   "value": "Avsender er nå blokkert"
+  },
+  {
+   "name": "snackbarCalendarChoiceSent",
+   "value": "Svar tatt i betraktning"
+  },
+  {
+   "name": "snackbarContactSaved",
+   "value": "Ny kontakt registrert"
+  },
+  {
+   "name": "snackbarDeletedConversation",
+   "value": "Samtalen finnes ikke lenger"
+  },
+  {
+   "name": "snackbarDisplayProblemReported",
+   "value": "Visningsproblem rapportert"
+  },
+  {
+   "name": "snackbarDraftDeleted",
+   "value": "Utkast slettet"
+  },
+  {
+   "name": "snackbarDraftSaved",
+   "value": "Utkast lagret"
+  },
+  {
+   "name": "snackbarDraftSaving",
+   "value": "Lagrer utkast"
+  },
+  {
+   "name": "snackbarEmailCopiedToClipboard",
+   "value": "E-postadresse kopiert til utklippstavlen"
+  },
+  {
+   "name": "snackbarEmailSending",
+   "value": "E-post sending pågår"
+  },
+  {
+   "name": "snackbarEmailSent",
+   "value": "E-post sendt"
+  },
+  {
+   "name": "snackbarInvalidUrl",
+   "value": "Ugyldig URL"
+  },
+  {
+   "name": "snackbarMessageDeletedPermanently",
+   "value": "Melding slettet"
+  },
+  {
+   "name": "snackbarMessageMoved",
+   "value": "Melding flyttet til %s"
+  },
+  {
+   "name": "snackbarMessageMovedToSpam",
+   "value": "Melding flyttet til spam og bruker blokkert"
+  },
+  {
+   "name": "snackbarMoveCancelled",
+   "value": "Flytting avbrutt"
+  },
+  {
+   "name": "snackbarPasswordCopied",
+   "value": "Passord kopiert"
+  },
+  {
+   "name": "snackbarReactionSent",
+   "value": "Reaksjon %s sendt"
+  },
+  {
+   "name": "snackbarReportPhishingConfirmation",
+   "value": "Rapportert"
+  },
+  {
+   "name": "snackbarReportPhishingError",
+   "value": "En feil oppstod under rapporteringen, vennligst prøv igjen."
+  },
+  {
+   "name": "snackbarRestorationLaunched",
+   "value": "Starter gjenoppretting"
+  },
+  {
+   "name": "snackbarSaveInDraft",
+   "value": "Meldingen din er lagret i utkast."
+  },
+  {
+   "name": "snackbarScheduleSaved",
+   "value": "Meldingen vil bli sendt %s"
+  },
+  {
+   "name": "snackbarScheduling",
+   "value": "Meldingen planlegges"
+  },
+  {
+   "name": "snackbarSendCancelled",
+   "value": "Sending avbrutt"
+  },
+  {
+   "name": "snackbarSnoozeSuccess",
+   "value": "Du vil motta en påminnelse for denne meldingen %s"
+  },
+  {
+   "name": "snackbarSubjectCopiedToClipboard",
+   "value": "Emne kopiert til utklippstavlen"
+  },
+  {
+   "name": "snackbarThreadMoved",
+   "value": "Samtale flyttet til %s"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam",
+   "value": "Samtale flyttet til Spam og bruker blokkert"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural",
+   "value": "Samtaler flyttet til Spam og brukere blokkert"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural",
+   "value": "Samtaler flyttet til %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarUnsubscribeFailure",
+   "value": "Avmelding umulig"
+  },
+  {
+   "name": "snackbarUnsubscribeSuccess",
+   "value": "Avmelding fullført"
+  },
+  {
+   "name": "snoozeAlertTitle",
+   "value": "Utsatt til: %s"
+  },
+  {
+   "name": "snoozedFolder",
+   "value": "Utsatt"
+  },
+  {
+   "name": "socialNetworksFolder",
+   "value": "Sosiale nettverk"
+  },
+  {
+   "name": "spamFolder",
+   "value": "Spam"
+  },
+  {
+   "name": "subjectTitle",
+   "value": "Emne:"
+  },
+  {
+   "name": "superCollapsedBlock",
+   "value": "Se alle (%d)"
+  },
+  {
+   "name": "syncCalendarsAndContactsDescription",
+   "value": "Se kontakter og kalender direkte fra enheten din."
+  },
+  {
+   "name": "syncCalendarsAndContactsTitle",
+   "value": "Kalender- og kontaktsynkronisering"
+  },
+  {
+   "name": "syncTutorialCopyPasswordDescription",
+   "value": "Kopier passordet, du vil trenge det for å validere neste steg."
+  },
+  {
+   "name": "syncTutorialCopyPasswordTitle",
+   "value": "Kopier valideringspassord"
+  },
+  {
+   "name": "syncTutorialDownloadProfileDescription",
+   "value": "For å laste ned profilen, klikk på \"Last ned\" og tillat deretter nedlastingen."
+  },
+  {
+   "name": "syncTutorialDownloadProfileTitle",
+   "value": "Last ned konfigurasjonsprofil"
+  },
+  {
+   "name": "syncTutorialInstallProfileStep1",
+   "value": "I innstillingene dine, åpne fanen \"Nedlastet profil\" og klikk på installer."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep2",
+   "value": "Skriv inn koden: skriv inn telefonens **PIN-kode**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep3",
+   "value": "Klikk på **Installer**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep4",
+   "value": "Skriv inn valideringspassordet **to ganger**: én gang for kalendere og én gang for adressebøker."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep5",
+   "value": "Gå tilbake til Mail-applikasjonen."
+  },
+  {
+   "name": "syncTutorialInstallProfileTip",
+   "value": "Skriv \"Nedlastet profil\" i søket i innstillingene for å finne fanen enklere!"
+  },
+  {
+   "name": "syncTutorialInstallProfileTitle",
+   "value": "Installer profil"
+  },
+  {
+   "name": "syncTutorialStepCount",
+   "value": "%1$d av %2$d"
+  },
+  {
+   "name": "tfa_buttonApprove",
+   "value": "Godkjenn"
+  },
+  {
+   "name": "tfa_buttonDeny",
+   "value": "Avslå"
+  },
+  {
+   "name": "tfa_buttonEditPassword",
+   "value": "Rediger passord"
+  },
+  {
+   "name": "tfa_twoFactorAuthAlreadyProcessedErrorTitle",
+   "value": "Denne forespørselen har allerede blitt behandlet"
+  },
+  {
+   "name": "tfa_twoFactorAuthCheckOriginDescription",
+   "value": "Startet du ikke denne handlingen?\nSjekk dine aktive enheter, og koble fra de du ikke gjenkjenner."
+  },
+  {
+   "name": "tfa_twoFactorAuthConfirmationDescription",
+   "value": "Ved å bekrefte dette innloggingsforsøket vil du tillate at enheten får tilgang til Infomaniak-kontoen din"
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedDescription",
+   "value": "Du har avslått et innloggingsforsøk. For å sikre kontoen din, endre passordet ditt.\n\nHvis du er kilden til dette forsøket, prøv å logge inn igjen."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedTitle",
+   "value": "Tilkobling avslått"
+  },
+  {
+   "name": "tfa_twoFactorAuthDeviceLabel",
+   "value": "Enhet"
+  },
+  {
+   "name": "tfa_twoFactorAuthExpiredErrorTitle",
+   "value": "Denne innloggingsforespørselen har utløpt"
+  },
+  {
+   "name": "tfa_twoFactorAuthGenericErrorDescription",
+   "value": "Kan ikke fullføre operasjonen.\nVennligst prøv igjen."
+  },
+  {
+   "name": "tfa_twoFactorAuthJustNowLabel",
+   "value": "Akkurat nå"
+  },
+  {
+   "name": "tfa_twoFactorAuthLocationLabel",
+   "value": "Sted"
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorDescription",
+   "value": "Kan ikke fullføre operasjonen.\nSjekk tilkoblingen din og prøv igjen."
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorTitle",
+   "value": "Ingen nettverkstilkobling"
+  },
+  {
+   "name": "tfa_twoFactorAuthTryingToLogInTitle",
+   "value": "Prøver du å logge inn?"
+  },
+  {
+   "name": "tfa_twoFactorAuthWhenLabel",
+   "value": "Når"
+  },
+  {
+   "name": "thisAfternoon",
+   "value": "I ettermiddag"
+  },
+  {
+   "name": "thisEvening",
+   "value": "I kveld"
+  },
+  {
+   "name": "threadListEmptyFolderAlertDescription",
+   "value": "Er du sikker på at du vil slette alle meldingene i denne mappen permanent?"
+  },
+  {
+   "name": "threadListEmptySpamButton",
+   "value": "Tøm spam"
+  },
+  {
+   "name": "threadListEmptyTrashButton",
+   "value": "Tøm papirkurven"
+  },
+  {
+   "name": "threadListHeaderLastUpdate",
+   "value": "Oppdatert %s"
+  },
+  {
+   "name": "threadListHeaderUnreadCount",
+   "value": "%s ulest"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural",
+   "value": "%s ulest"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_2",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_3",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUpdating",
+   "value": "Henter"
+  },
+  {
+   "name": "threadListSectionLastWeek",
+   "value": "Forrige uke"
+  },
+  {
+   "name": "threadListSectionThisMonth",
+   "value": "Denne måneden"
+  },
+  {
+   "name": "threadListSectionThisWeek",
+   "value": "Denne uken"
+  },
+  {
+   "name": "threadListSectionToday",
+   "value": "I dag"
+  },
+  {
+   "name": "threadListSpamHint",
+   "value": "Meldinger som har vært i spam-mappen i mer enn 30 dager vil bli automatisk slettet."
+  },
+  {
+   "name": "threadListTrashHint",
+   "value": "Meldinger som har vært i papirkurven i mer enn 30 dager vil bli automatisk slettet."
+  },
+  {
+   "name": "toTitle",
+   "value": "Til:"
+  },
+  {
+   "name": "tomorrowMorning",
+   "value": "I morgen tidlig"
+  },
+  {
+   "name": "tooManyRecipients",
+   "value": "Du kan ikke legge til denne adressen fordi du har nådd grensen for mottakere"
+  },
+  {
+   "name": "translationTargetSameAsSource",
+   "value": "Denne meldingen er allerede på ditt språk"
+  },
+  {
+   "name": "trashFolder",
+   "value": "Papirkurv"
+  },
+  {
+   "name": "unblockButton",
+   "value": "Opphev blokkering"
+  },
+  {
+   "name": "unknownDialogTitleExpeditor",
+   "value": "Ukjent avsender"
+  },
+  {
+   "name": "unknownDialogTitleRecipient",
+   "value": "Ukjent mottaker"
+  },
+  {
+   "name": "unknownRecipientTitle",
+   "value": "(ukjent)"
+  },
+  {
+   "name": "unknownTag",
+   "value": "Ukjent"
+  },
+  {
+   "name": "unsubscribeButtonTitle",
+   "value": "Meld av"
+  },
+  {
+   "name": "updateAvailableDescription",
+   "value": "For å få mest mulig ut av Infomaniak Mail anbefaler vi at du oppdaterer applikasjonen."
+  },
+  {
+   "name": "updateAvailableTitle",
+   "value": "Oppdatering tilgjengelig!"
+  },
+  {
+   "name": "updateVersionDescription",
+   "value": "For din sikkerhet og for å forbedre opplevelsen din, vennligst oppdater enheten."
+  },
+  {
+   "name": "updateVersionTitle",
+   "value": "Opplevelsen din kan være redusert fordi enheten din ikke er oppdatert"
+  },
+  {
+   "name": "urlEntryTitle",
+   "value": "Opprett en hyperlenke"
+  },
+  {
+   "name": "urlPlaceholder",
+   "value": "URL"
+  },
+  {
+   "name": "urlUserReportiOS",
+   "value": "https://feedback.userreport.com/d6b0e711-0c77-459c-9d06-79f92264f221/"
+  },
+  {
+   "name": "usernameTitle",
+   "value": "Brukernavn"
+  },
+  {
+   "name": "warningEventHasPassed",
+   "value": "Denne hendelsen har allerede funnet sted"
+  },
+  {
+   "name": "warningEventIsCancelled",
+   "value": "Denne hendelsen er avlyst"
+  },
+  {
+   "name": "warningNotificationsDisabledButton",
+   "value": "Aktiver dem i innstillingene"
+  },
+  {
+   "name": "warningNotificationsDisabledDescription",
+   "value": "ADVARSEL: Push-varsler er deaktivert."
+  },
+  {
+   "name": "workInProgressTitle",
+   "value": "Tilgjengelig snart"
+  },
+  {
+   "name": "buttonSave",
+   "value": "Lagre"
+  }
+ ]
+}

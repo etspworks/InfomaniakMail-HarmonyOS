@@ -1,0 +1,3280 @@
+{
+ "string": [
+  {
+   "name": "settingsLanguageTitle",
+   "value": "Lingua"
+  },
+  {
+   "name": "NSCameraUsageDescription",
+   "value": "La fotocamera verrà utilizzata per allegare le foto all’e-mail."
+  },
+  {
+   "name": "NSContactsUsageDescription",
+   "value": "I contatti locali saranno utilizzati per mostrare le informazioni sui destinatari. NON verranno inviati al server."
+  },
+  {
+   "name": "NSFaceIDUsageDescription",
+   "value": "Il Face ID verrà utilizzato per sbloccare l’applicazione."
+  },
+  {
+   "name": "NSPhotoLibraryAddUsageDescription",
+   "value": "L’accesso alle foto verrà utilizzato per salvare le immagini nella libreria fotografica."
+  },
+  {
+   "name": "NSPhotoLibraryUsageDescription",
+   "value": "L’accesso alle foto verrà utilizzato per salvare le immagini nella libreria fotografica."
+  },
+  {
+   "name": "accentColorBlueTitle",
+   "value": "Blu"
+  },
+  {
+   "name": "accentColorPinkTitle",
+   "value": "Rosa"
+  },
+  {
+   "name": "accentColorSystemTitle",
+   "value": "Colore del sistema"
+  },
+  {
+   "name": "acknowledgementMessage",
+   "value": "Il mittente ha richiesto una ricevuta di lettura."
+  },
+  {
+   "name": "acknowledgementMessageSent",
+   "value": "È stata inviata una ricevuta di lettura al mittente."
+  },
+  {
+   "name": "actionArchive",
+   "value": "Archivia"
+  },
+  {
+   "name": "actionBlockSender",
+   "value": "Blocca mittente"
+  },
+  {
+   "name": "actionCancelSnooze",
+   "value": "Annulla il posticipo"
+  },
+  {
+   "name": "actionCloseSummaryWindow",
+   "value": "Chiudi la finestra di riepilogo"
+  },
+  {
+   "name": "actionDelete",
+   "value": "Cestina"
+  },
+  {
+   "name": "actionEditMenu",
+   "value": "Menu Modifica"
+  },
+  {
+   "name": "actionForward",
+   "value": "Inoltra"
+  },
+  {
+   "name": "actionMarkAsRead",
+   "value": "Segna come letto"
+  },
+  {
+   "name": "actionMarkAsUnread",
+   "value": "Segna come non letto"
+  },
+  {
+   "name": "actionModifySnooze",
+   "value": "Modifica il posticipo"
+  },
+  {
+   "name": "actionMove",
+   "value": "Sposta"
+  },
+  {
+   "name": "actionMoveToInbox",
+   "value": "Sposta nella casella di posta"
+  },
+  {
+   "name": "actionNonSpam",
+   "value": "Segnala come non spam"
+  },
+  {
+   "name": "actionPhishing",
+   "value": "Segnala phishing"
+  },
+  {
+   "name": "actionPrint",
+   "value": "Stampa"
+  },
+  {
+   "name": "actionRename",
+   "value": "Rinominare"
+  },
+  {
+   "name": "actionReply",
+   "value": "Rispondi"
+  },
+  {
+   "name": "actionReplyAll",
+   "value": "Rispondi a tutti"
+  },
+  {
+   "name": "actionReportDisplayProblem",
+   "value": "Segnala un problema di visualizzazione"
+  },
+  {
+   "name": "actionShortMarkAsRead",
+   "value": "Letto"
+  },
+  {
+   "name": "actionShortMarkAsUnread",
+   "value": "Non letto"
+  },
+  {
+   "name": "actionShortSpam",
+   "value": "Spam"
+  },
+  {
+   "name": "actionShortStar",
+   "value": "Preferiti"
+  },
+  {
+   "name": "actionSnooze",
+   "value": "Metti in attesa"
+  },
+  {
+   "name": "actionSpam",
+   "value": "Segnala spam"
+  },
+  {
+   "name": "actionStar",
+   "value": "Aggiungi ai preferiti"
+  },
+  {
+   "name": "actionSummarize",
+   "value": "Riassumi"
+  },
+  {
+   "name": "actionUnstar",
+   "value": "Elimina dai preferiti"
+  },
+  {
+   "name": "actionViewInDark",
+   "value": "Visualizzazione in tema scuro"
+  },
+  {
+   "name": "actionViewInLight",
+   "value": "Vista in tema chiaro"
+  },
+  {
+   "name": "activeFocusFilterTitle",
+   "value": "Filtrare le caselle di posta elettronica"
+  },
+  {
+   "name": "addLinkTextPlaceholder",
+   "value": "Testo da visualizzare"
+  },
+  {
+   "name": "addUnknownRecipientAlreadyUsed",
+   "value": "L’e-mail è già utilizzata"
+  },
+  {
+   "name": "addUnknownRecipientInvalidEmail",
+   "value": "L’e-mail non è valida"
+  },
+  {
+   "name": "addUnknownRecipientTitle",
+   "value": "Aggiungi un destinatario"
+  },
+  {
+   "name": "addressBookTitle",
+   "value": "Rubrica: %s"
+  },
+  {
+   "name": "aiButtonInsert",
+   "value": "Inserisci"
+  },
+  {
+   "name": "aiButtonRefine",
+   "value": "Affinare"
+  },
+  {
+   "name": "aiButtonRetry",
+   "value": "Riprova"
+  },
+  {
+   "name": "aiDiscoveryDescription",
+   "value": "Semplifica la scrittura dei messaggi con l’intelligenza artificiale."
+  },
+  {
+   "name": "aiDiscoveryTitle",
+   "value": "Scrivi le tue e-mail utilizzando Euria"
+  },
+  {
+   "name": "aiErrorContextMaxTokenReached",
+   "value": "L’e-mail a cui stai rispondendo è troppo lunga perché l’intelligenza artificiale sia in grado di generare una risposta al momento.\n\nRiassumi ciò che vuoi dire per ottenere il suo aiuto."
+  },
+  {
+   "name": "aiErrorMaxTokenReached",
+   "value": "La tua richiesta è troppo lunga, ti prego di accorciarla."
+  },
+  {
+   "name": "aiErrorTooManyRequests",
+   "value": "Sono state presentate troppe richieste in un breve lasso di tempo. Attendere prego."
+  },
+  {
+   "name": "aiErrorUnknown",
+   "value": "Si è verificato un errore. Se l’errore persiste, si prega di contattare il nostro helpdesk.\nGrazie per la pazienza."
+  },
+  {
+   "name": "aiMenuEditRequest",
+   "value": "Modifica la mia richiesta"
+  },
+  {
+   "name": "aiMenuExpand",
+   "value": "Espandi"
+  },
+  {
+   "name": "aiMenuFriendlyWriting",
+   "value": "Scrittura amichevole"
+  },
+  {
+   "name": "aiMenuRegenerate",
+   "value": "Rigenera una risposta"
+  },
+  {
+   "name": "aiMenuSeriousWriting",
+   "value": "Scrittura seria"
+  },
+  {
+   "name": "aiMenuShorten",
+   "value": "Accorcia"
+  },
+  {
+   "name": "aiPromptAnswer",
+   "value": "Spiegate a Euria come ottenere aiuto per rispondere a questa e-mail."
+  },
+  {
+   "name": "aiPromptExample1",
+   "value": "un’e-mail di ringraziamento per un regalo di benvenuto"
+  },
+  {
+   "name": "aiPromptExample2",
+   "value": "un’e-mail di conferma della prenotazione alberghiera"
+  },
+  {
+   "name": "aiPromptExample3",
+   "value": "un’e-mail di ringraziamento per un invito a un evento"
+  },
+  {
+   "name": "aiPromptExample4",
+   "value": "un invito a un evento aziendale"
+  },
+  {
+   "name": "aiPromptExample5",
+   "value": "un’e-mail di richiesta di incontro con un cliente importante"
+  },
+  {
+   "name": "aiPromptGenerationLoader",
+   "value": "Euria sta scrivendo…"
+  },
+  {
+   "name": "aiPromptPlaceholder",
+   "value": "Communica a Euria cosa si desidera scrivere. Ad esempio \"%s\"."
+  },
+  {
+   "name": "aiPromptTitle",
+   "value": "Euria"
+  },
+  {
+   "name": "aiPromptValidateButton",
+   "value": "Genera"
+  },
+  {
+   "name": "aiReplaceSubjectDescription",
+   "value": "Il soggetto diventerà:\n\n%s"
+  },
+  {
+   "name": "aiReplaceSubjectTitle",
+   "value": "Sostituire l’oggetto attuale con la proposta di Euria?"
+  },
+  {
+   "name": "aiReplacementDialogDescription",
+   "value": "Facendo clic su \"Sostituisci\", il contenuto preesistente andrà perso."
+  },
+  {
+   "name": "aiReplacementDialogPositiveButton",
+   "value": "Sostituisci"
+  },
+  {
+   "name": "aiReplacementDialogTitle",
+   "value": "Sostituire i contenuti esistenti?"
+  },
+  {
+   "name": "alertBlockedImagesDescription",
+   "value": "Per la vostra sicurezza abbiamo bloccato alcuni contenuti del vostro messaggio."
+  },
+  {
+   "name": "alertBlockedImagesDisplayContent",
+   "value": "Visualizza il contenuto"
+  },
+  {
+   "name": "alertNotificationsDisabledButton",
+   "value": "Vedi i parametri"
+  },
+  {
+   "name": "alertNotificationsDisabledDescription",
+   "value": "Attiva le notifiche per Infomaniak Mail **nelle impostazioni di sistema** per essere avvisati quando si ricevono nuovi messaggi"
+  },
+  {
+   "name": "alertNotificationsDisabledTitle",
+   "value": "Notifiche disabilitate"
+  },
+  {
+   "name": "alertSenderNoReply",
+   "value": "Attenzione, il mittente di questa e-mail sembra non voler ricevere una risposta."
+  },
+  {
+   "name": "appSecurityDescription",
+   "value": "Proteggete l’accesso alla vostra applicazione attivando il blocco del telefono."
+  },
+  {
+   "name": "applock_buttonUnlock",
+   "value": "Sblocca"
+  },
+  {
+   "name": "applock_lockAppTitle",
+   "value": "Applicazione bloccata"
+  },
+  {
+   "name": "archiveFolder",
+   "value": "Archivio"
+  },
+  {
+   "name": "askEuriaTitle",
+   "value": "Chiedi a Euria"
+  },
+  {
+   "name": "attachMailboxDescription1",
+   "value": "Se hai già un indirizzo e-mail Infomaniak, accedi ora"
+  },
+  {
+   "name": "attachMailboxDescription2",
+   "value": "Sono supportati solo gli indirizzi e-mail Infomaniak"
+  },
+  {
+   "name": "attachMailboxInputHint",
+   "value": "Indirizzo e-mail"
+  },
+  {
+   "name": "attachMailboxPasswordInputHint",
+   "value": "Password"
+  },
+  {
+   "name": "attachMailboxTitle",
+   "value": "Aggiungi indirizzo e-mail"
+  },
+  {
+   "name": "attachmentActionFile",
+   "value": "Allegare un file"
+  },
+  {
+   "name": "attachmentActionPhotoLibrary",
+   "value": "Inviare una foto dalla libreria fotografica"
+  },
+  {
+   "name": "attachmentActionTitle",
+   "value": "Aggiungere un allegato"
+  },
+  {
+   "name": "attachmentFileLimitReached",
+   "value": "I file che si sta tentando di inviare superano il limite di 25 MB per gli allegati"
+  },
+  {
+   "name": "attachmentsReminderDescription",
+   "value": "Hai menzionato un allegato, ma non è stato aggiunto alcun file. Si può inviare lo stesso?"
+  },
+  {
+   "name": "attachmentsReminderTitle",
+   "value": "Allegato mancante"
+  },
+  {
+   "name": "attendeesListTitle",
+   "value": "Elenco dei partecipanti (%d)"
+  },
+  {
+   "name": "bccTitle",
+   "value": "Bcc:"
+  },
+  {
+   "name": "blockAnExpeditorTitle",
+   "value": "Blocca un mittente"
+  },
+  {
+   "name": "blockExpeditorTitle",
+   "value": "Blocca %s"
+  },
+  {
+   "name": "blockMultipleExpeditorsTitle",
+   "value": "Blocca %d mittenti"
+  },
+  {
+   "name": "buttonAccept",
+   "value": "Accetta"
+  },
+  {
+   "name": "buttonAccountDelete",
+   "value": "Cancella l’account"
+  },
+  {
+   "name": "buttonAccountLogOut",
+   "value": "Disconnettersi"
+  },
+  {
+   "name": "buttonAccountSwitch",
+   "value": "Modifica account"
+  },
+  {
+   "name": "buttonActivate",
+   "value": "Attivare"
+  },
+  {
+   "name": "buttonAddAccount",
+   "value": "Aggiungi un account"
+  },
+  {
+   "name": "buttonAddEmailAddress",
+   "value": "Aggiungi un indirizzo e-mail"
+  },
+  {
+   "name": "buttonAddReaction",
+   "value": "Aggiungi una reazione"
+  },
+  {
+   "name": "buttonAllReactions",
+   "value": "Tutte"
+  },
+  {
+   "name": "buttonAttachMailbox",
+   "value": "Aggiungi l’indirizzo e-mail"
+  },
+  {
+   "name": "buttonAttachment",
+   "value": "Aggiungi un allegato"
+  },
+  {
+   "name": "buttonAttendees",
+   "value": "Partecipanti"
+  },
+  {
+   "name": "buttonBackToApp",
+   "value": "Torna all’applicazione Mail"
+  },
+  {
+   "name": "buttonBlockAnExpeditor",
+   "value": "Blocca"
+  },
+  {
+   "name": "buttonBold",
+   "value": "In grassetto"
+  },
+  {
+   "name": "buttonCamera",
+   "value": "Scattare una foto"
+  },
+  {
+   "name": "buttonCancel",
+   "value": "Annulla"
+  },
+  {
+   "name": "buttonCancelFormatting",
+   "value": "Annullamento della formattazione"
+  },
+  {
+   "name": "buttonCancelReminder",
+   "value": "Annulla promemoria"
+  },
+  {
+   "name": "buttonClose",
+   "value": "Chiudi"
+  },
+  {
+   "name": "buttonConfirm",
+   "value": "Conferma"
+  },
+  {
+   "name": "buttonConfirmRestoreEmails",
+   "value": "Ripristino"
+  },
+  {
+   "name": "buttonContinue",
+   "value": "Continua"
+  },
+  {
+   "name": "buttonCopy",
+   "value": "Copia"
+  },
+  {
+   "name": "buttonCopyPassword",
+   "value": "Copia la password"
+  },
+  {
+   "name": "buttonCreate",
+   "value": "Crea"
+  },
+  {
+   "name": "buttonCreateFolder",
+   "value": "Aggiungi una cartella"
+  },
+  {
+   "name": "buttonCustomSchedule",
+   "value": "Programma personalizzato"
+  },
+  {
+   "name": "buttonDownload",
+   "value": "Scarica"
+  },
+  {
+   "name": "buttonDownloadAll",
+   "value": "Scarica tutti"
+  },
+  {
+   "name": "buttonEditText",
+   "value": "Modifica del testo"
+  },
+  {
+   "name": "buttonFeedback",
+   "value": "Feedback"
+  },
+  {
+   "name": "buttonFolders",
+   "value": "Cartelle"
+  },
+  {
+   "name": "buttonGoToSettings",
+   "value": "Vai alle impostazioni"
+  },
+  {
+   "name": "buttonHelp",
+   "value": "Aiuto"
+  },
+  {
+   "name": "buttonHyperlink",
+   "value": "Aggiungi un collegamento ipertestuale"
+  },
+  {
+   "name": "buttonImDone",
+   "value": "Ho finito"
+  },
+  {
+   "name": "buttonImportEmails",
+   "value": "Importazione di e-mail"
+  },
+  {
+   "name": "buttonItalic",
+   "value": "Corsivo"
+  },
+  {
+   "name": "buttonLater",
+   "value": "Più tardi"
+  },
+  {
+   "name": "buttonLoadMore",
+   "value": "Carica altre conversazioni"
+  },
+  {
+   "name": "buttonLogInDifferentAccount",
+   "value": "Accedi con un altro account"
+  },
+  {
+   "name": "buttonLogin",
+   "value": "Accesso"
+  },
+  {
+   "name": "buttonMaybe",
+   "value": "Forse"
+  },
+  {
+   "name": "buttonModify",
+   "value": "Modificare"
+  },
+  {
+   "name": "buttonMore",
+   "value": "Altro"
+  },
+  {
+   "name": "buttonMultiselect",
+   "value": "Seleziona"
+  },
+  {
+   "name": "buttonNewMessage",
+   "value": "Nuovo messaggio"
+  },
+  {
+   "name": "buttonNewWindow",
+   "value": "Nuova finestra"
+  },
+  {
+   "name": "buttonNo",
+   "value": "No"
+  },
+  {
+   "name": "buttonOpenKdrive",
+   "value": "Aprire in kDrive"
+  },
+  {
+   "name": "buttonOpenMyCalendar",
+   "value": "Apri nel mio calendario"
+  },
+  {
+   "name": "buttonRefuse",
+   "value": "Rifiuta"
+  },
+  {
+   "name": "buttonReschedule",
+   "value": "Riprogrammare"
+  },
+  {
+   "name": "buttonRestoreEmails",
+   "value": "Ripristino delle e-mail"
+  },
+  {
+   "name": "buttonSee",
+   "value": "Vedi"
+  },
+  {
+   "name": "buttonSelectAll",
+   "value": "Tutti"
+  },
+  {
+   "name": "buttonSendWithDifferentAddress",
+   "value": "Invia con un indirizzo diverso"
+  },
+  {
+   "name": "buttonSetNow",
+   "value": "Imposta ora"
+  },
+  {
+   "name": "buttonShare",
+   "value": "Condividi"
+  },
+  {
+   "name": "buttonShowOriginal",
+   "value": "Mostra il messaggio originale"
+  },
+  {
+   "name": "buttonStart",
+   "value": "Inizia"
+  },
+  {
+   "name": "buttonStrikeThrough",
+   "value": "Sciopero attraverso"
+  },
+  {
+   "name": "buttonTextOptionsClose",
+   "value": "Chiudere la formattazione del testo"
+  },
+  {
+   "name": "buttonTextOptionsOpen",
+   "value": "Formattazione del testo aperto"
+  },
+  {
+   "name": "buttonTranslate",
+   "value": "Tradurre"
+  },
+  {
+   "name": "buttonTry",
+   "value": "Prova"
+  },
+  {
+   "name": "buttonUnderline",
+   "value": "Sottolineatura"
+  },
+  {
+   "name": "buttonUnlock",
+   "value": "Sblocca"
+  },
+  {
+   "name": "buttonUnorderedList",
+   "value": "Elenco non ordinato"
+  },
+  {
+   "name": "buttonUnselectAll",
+   "value": "Nessuno"
+  },
+  {
+   "name": "buttonUpdate",
+   "value": "Aggiorna"
+  },
+  {
+   "name": "buttonUpgrade",
+   "value": "Aggiornamento"
+  },
+  {
+   "name": "buttonValid",
+   "value": "Convalidare"
+  },
+  {
+   "name": "buttonYes",
+   "value": "Sì"
+  },
+  {
+   "name": "calendarAllDayLong",
+   "value": "Tutta la giornata"
+  },
+  {
+   "name": "calendarNotInvited",
+   "value": "Non fai parte degli invitati"
+  },
+  {
+   "name": "calendarOrganizerName",
+   "value": "%s (Organizzatore)"
+  },
+  {
+   "name": "ccTitle",
+   "value": "Cc:"
+  },
+  {
+   "name": "cc_addUrl",
+   "value": "Aggiungi URL"
+  },
+  {
+   "name": "cc_alertDescription",
+   "value": "Si prega di compilare tutti i campi obbligatori (nome, cognome, e-mail, numero di telefono)."
+  },
+  {
+   "name": "cc_alertTitle",
+   "value": "Campi obbligatori"
+  },
+  {
+   "name": "cc_buttonCreate",
+   "value": "Crea"
+  },
+  {
+   "name": "cc_buttonMore",
+   "value": "Altro"
+  },
+  {
+   "name": "cc_company",
+   "value": "Azienda"
+  },
+  {
+   "name": "cc_contactCardOnBoardingDescription",
+   "value": "Fai scansionare il tuo codice QR con un solo gesto. I tuoi contatti potranno aggiungerti in un batter d’occhio, con o senza connessione a Internet."
+  },
+  {
+   "name": "cc_contactCardOnBoardingFirstItem",
+   "value": "Tutte le tue informazioni in un codice QR"
+  },
+  {
+   "name": "cc_contactCardOnBoardingSecondItem",
+   "value": "Non è necessario che il destinatario disponga di un account"
+  },
+  {
+   "name": "cc_contactCardOnBoardingStart",
+   "value": "Inizia"
+  },
+  {
+   "name": "cc_contactCardOnBoardingThirdItem",
+   "value": "Sempre accessibile, anche offline"
+  },
+  {
+   "name": "cc_contactCardOnBoardingTitle",
+   "value": "Crea il tuo biglietto da visita"
+  },
+  {
+   "name": "cc_contactCardTitle",
+   "value": "Scheda di contatto"
+  },
+  {
+   "name": "cc_continueButton",
+   "value": "Continua"
+  },
+  {
+   "name": "cc_deleteAlertDescription",
+   "value": "Sei sicuro di voler eliminare la scheda del contatto associata a questo account?"
+  },
+  {
+   "name": "cc_deleteAlertTitle",
+   "value": "Elimina la scheda del contatto"
+  },
+  {
+   "name": "cc_deleteButton",
+   "value": "Elimina"
+  },
+  {
+   "name": "cc_email",
+   "value": "E-mail"
+  },
+  {
+   "name": "cc_facebook",
+   "value": "Facebook"
+  },
+  {
+   "name": "cc_firstName",
+   "value": "Nome"
+  },
+  {
+   "name": "cc_generalInformation",
+   "value": "Informazioni generali"
+  },
+  {
+   "name": "cc_instagram",
+   "value": "Instagram"
+  },
+  {
+   "name": "cc_lastName",
+   "value": "Cognome"
+  },
+  {
+   "name": "cc_linkedIn",
+   "value": "LinkedIn"
+  },
+  {
+   "name": "cc_linksAndSocialNetwork",
+   "value": "Link e social network"
+  },
+  {
+   "name": "cc_menuEdit",
+   "value": "Modifica"
+  },
+  {
+   "name": "cc_otherUrl",
+   "value": "Altro URL"
+  },
+  {
+   "name": "cc_phone",
+   "value": "Telefono"
+  },
+  {
+   "name": "cc_qrCodeGenerationError",
+   "value": "Impossibile generare il codice QR"
+  },
+  {
+   "name": "cc_sharedButton",
+   "value": "Condividi"
+  },
+  {
+   "name": "cc_webSite",
+   "value": "Sito web"
+  },
+  {
+   "name": "cc_x",
+   "value": "X"
+  },
+  {
+   "name": "comingSoon",
+   "value": "Prossimamente…"
+  },
+  {
+   "name": "commercialFolder",
+   "value": "Promozioni"
+  },
+  {
+   "name": "composeMailboxCurrentTitle",
+   "value": "Invia un messaggio con l’indirizzo:"
+  },
+  {
+   "name": "composeMailboxSelectionTitle",
+   "value": "Seleziona l’indirizzo di invio:"
+  },
+  {
+   "name": "confirmLogoutDescription",
+   "value": "Sei sicuro di volerti disconnettere da %s?"
+  },
+  {
+   "name": "confirmLogoutTitle",
+   "value": "Disconnettersi"
+  },
+  {
+   "name": "confirmationToBlockAnExpeditorText",
+   "value": "Tutti i futuri messaggi di %s saranno spostati nella cartella della posta indesiderata."
+  },
+  {
+   "name": "confirmationToBlockMultipleExpeditorsText",
+   "value": "Tutti i futuri messaggi provenienti da questi mittenti saranno spostati nella cartella Junk."
+  },
+  {
+   "name": "contactActionAddToContacts",
+   "value": "Aggiungi ai contatti"
+  },
+  {
+   "name": "contactActionCopyEmailAddress",
+   "value": "Copia l’indirizzo e-mail"
+  },
+  {
+   "name": "contactActionWriteEmail",
+   "value": "Scrivi un’e-mail"
+  },
+  {
+   "name": "contactMe",
+   "value": "Me"
+  },
+  {
+   "name": "contactsSearch",
+   "value": "Contatti"
+  },
+  {
+   "name": "contentDescriptionButtonBack",
+   "value": "Indietro"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteDraft",
+   "value": "Cancella la bozza"
+  },
+  {
+   "name": "contentDescriptionButtonDeleteHistory",
+   "value": "Cancella la voce della cronologia"
+  },
+  {
+   "name": "contentDescriptionButtonExpandAccountSelection",
+   "value": "Ampliare la selezione degli account"
+  },
+  {
+   "name": "contentDescriptionButtonExpandCustomFolders",
+   "value": "Espandi le cartelle personalizzate"
+  },
+  {
+   "name": "contentDescriptionButtonExpandFolder",
+   "value": "Espandi la cartella %s"
+  },
+  {
+   "name": "contentDescriptionButtonExpandHeader",
+   "value": "Espandi intestazione"
+  },
+  {
+   "name": "contentDescriptionButtonExpandRecipients",
+   "value": "Vedi dettagli"
+  },
+  {
+   "name": "contentDescriptionButtonFilterSearch",
+   "value": "Filtro di ricerca"
+  },
+  {
+   "name": "contentDescriptionButtonMenu",
+   "value": "Menu"
+  },
+  {
+   "name": "contentDescriptionButtonNext",
+   "value": "Avanti"
+  },
+  {
+   "name": "contentDescriptionButtonSelectSignature",
+   "value": "Seleziona una firma diversa"
+  },
+  {
+   "name": "contentDescriptionButtonSettings",
+   "value": "Impostazioni"
+  },
+  {
+   "name": "contentDescriptionButtonShowPassword",
+   "value": "Mostra password"
+  },
+  {
+   "name": "contentDescriptionButtonWarning",
+   "value": "Avvertenza"
+  },
+  {
+   "name": "contentDescriptionContactAlreadyUsed",
+   "value": "Contatto già utilizzato come destinatario"
+  },
+  {
+   "name": "contentDescriptionIconAttachments",
+   "value": "Dispone di allegati"
+  },
+  {
+   "name": "contentDescriptionIconCalendar",
+   "value": "Ha un evento di calendario"
+  },
+  {
+   "name": "contentDescriptionIconFavorite",
+   "value": "È il preferito"
+  },
+  {
+   "name": "contentDescriptionIconForward",
+   "value": "Inoltrato"
+  },
+  {
+   "name": "contentDescriptionIconMention",
+   "value": "Sei stato menzionato."
+  },
+  {
+   "name": "contentDescriptionIconNewMail",
+   "value": "Nuovo"
+  },
+  {
+   "name": "contentDescriptionIconReply",
+   "value": "Risposta"
+  },
+  {
+   "name": "contentDescriptionIconStorage",
+   "value": "Stato di conservazione"
+  },
+  {
+   "name": "contentDescriptionSelectedItem",
+   "value": "Selezionato"
+  },
+  {
+   "name": "contentDescriptionUnreadPastille",
+   "value": "Questa cartella contiene i messaggi non letti"
+  },
+  {
+   "name": "contentDescriptionUserAvatar",
+   "value": "Avatar utente"
+  },
+  {
+   "name": "contentDescriptionWarningIcon",
+   "value": "Avviso"
+  },
+  {
+   "name": "core_anErrorHasOccurred",
+   "value": "Si è verificato un errore"
+  },
+  {
+   "name": "core_buttonCancel",
+   "value": "Annulla"
+  },
+  {
+   "name": "core_buttonClose",
+   "value": "Chiudere"
+  },
+  {
+   "name": "core_buttonCreateAccount",
+   "value": "Crea un account"
+  },
+  {
+   "name": "core_buttonLater",
+   "value": "Più tardi"
+  },
+  {
+   "name": "core_buttonLogin",
+   "value": "Accesso"
+  },
+  {
+   "name": "core_buttonMaybe",
+   "value": "Forse"
+  },
+  {
+   "name": "core_buttonNext",
+   "value": "Avanti"
+  },
+  {
+   "name": "core_buttonNo",
+   "value": "No"
+  },
+  {
+   "name": "core_buttonRetry",
+   "value": "Riprova"
+  },
+  {
+   "name": "core_buttonSave",
+   "value": "Salva"
+  },
+  {
+   "name": "core_buttonUploadFromCamera",
+   "value": "Macchina fotografica"
+  },
+  {
+   "name": "core_buttonUploadFromFiles",
+   "value": "Sfoglia i file"
+  },
+  {
+   "name": "core_buttonUploadFromGallery",
+   "value": "Galleria di foto e video"
+  },
+  {
+   "name": "core_buttonYes",
+   "value": "Sì"
+  },
+  {
+   "name": "core_errorAppIntegrity",
+   "value": "Il dispositivo non è riconosciuto come sicuro"
+  },
+  {
+   "name": "core_errorDownload",
+   "value": "Errore durante il download"
+  },
+  {
+   "name": "core_errorDownloadInsufficientSpace",
+   "value": "Impossibile scaricare: spazio insufficiente"
+  },
+  {
+   "name": "core_errorLoginTitle",
+   "value": "Errore di accesso"
+  },
+  {
+   "name": "core_joinTheBetaButton",
+   "value": "Partecipa al programma beta"
+  },
+  {
+   "name": "core_reviewAlertTitle",
+   "value": "Ti piace %s?"
+  },
+  {
+   "name": "core_themeDark",
+   "value": "Scuro"
+  },
+  {
+   "name": "core_themeLight",
+   "value": "Chiaro"
+  },
+  {
+   "name": "core_themeSystem",
+   "value": "Sistema"
+  },
+  {
+   "name": "core_themeTitle",
+   "value": "Tema"
+  },
+  {
+   "name": "core_youHaveBeenDisconnectedLabel",
+   "value": "Sei stato disconnesso"
+  },
+  {
+   "name": "createFolderName",
+   "value": "Nome della cartella"
+  },
+  {
+   "name": "datePickerTitle",
+   "value": "Scegli una data e un’ora"
+  },
+  {
+   "name": "dateTitle",
+   "value": "Data:"
+  },
+  {
+   "name": "deleteAccountWarning",
+   "value": "La cancellazione dell’account sarà definitiva. Non sarà possibile riattivare l’account."
+  },
+  {
+   "name": "deleteFolderDialogDescription",
+   "value": "Il contenuto della cartella %s verrà eliminato definitivamente senza passare per il cestino."
+  },
+  {
+   "name": "deleteFolderDialogTitle",
+   "value": "Eliminare la cartella"
+  },
+  {
+   "name": "disabledFeatureFlagDescription",
+   "value": "Presto sarai in grado di sbloccare i limiti del tuo indirizzo email ik.me\n(limite di archiviazione, pianificazione personalizzata, invio e altro…)"
+  },
+  {
+   "name": "disabledFeatureFlagTitle",
+   "value": "Hai bisogno di più spazio di archiviazione e funzionalità?"
+  },
+  {
+   "name": "downloadAlertDescription",
+   "value": "Il download potrebbe richiedere del tempo."
+  },
+  {
+   "name": "draftFolder",
+   "value": "Bozze"
+  },
+  {
+   "name": "draftPrefix",
+   "value": "(Bozza)"
+  },
+  {
+   "name": "editSendDescription",
+   "value": "Questo messaggio verrà spostato nelle tue bozze per essere inviato quando vuoi."
+  },
+  {
+   "name": "editSendTitle",
+   "value": "Modifica invio"
+  },
+  {
+   "name": "emailWithoutSubjectDescription",
+   "value": "Stai per inviare un messaggio senza oggetto. Vuoi continuare?"
+  },
+  {
+   "name": "emailWithoutSubjectTitle",
+   "value": "Oggetto vuoto"
+  },
+  {
+   "name": "emojiPickerCategoryActivities",
+   "value": "Attività"
+  },
+  {
+   "name": "emojiPickerCategoryAnimalsAndNature",
+   "value": "Animali e natura"
+  },
+  {
+   "name": "emojiPickerCategoryFlags",
+   "value": "Bandiere"
+  },
+  {
+   "name": "emojiPickerCategoryFoodAndDrink",
+   "value": "Cibo e bevande"
+  },
+  {
+   "name": "emojiPickerCategoryObjects",
+   "value": "Oggetti"
+  },
+  {
+   "name": "emojiPickerCategoryPeopleAndBody",
+   "value": "Persone e corpi"
+  },
+  {
+   "name": "emojiPickerCategoryRecentlyUsed",
+   "value": "Utilizzato di recente"
+  },
+  {
+   "name": "emojiPickerCategorySmileysAndEmotion",
+   "value": "Faccine ed emozioni"
+  },
+  {
+   "name": "emojiPickerCategorySymbols",
+   "value": "Simboli"
+  },
+  {
+   "name": "emojiPickerCategoryTravelAndPlaces",
+   "value": "Viaggi e luoghi"
+  },
+  {
+   "name": "emojiPickerResultsTitle",
+   "value": "Risultati"
+  },
+  {
+   "name": "emptyStateFolderDescription",
+   "value": "Non c’è nulla da vedere qui."
+  },
+  {
+   "name": "emptyStateFolderTitle",
+   "value": "Questa cartella è vuota"
+  },
+  {
+   "name": "emptyStateHistoryDescription",
+   "value": "Ricerca per contatto o parole chiave"
+  },
+  {
+   "name": "emptyStateInboxDescription",
+   "value": "Scrivete una nuova e-mail facendo clic su \"Nuovo messaggio\" nell’angolo in basso a destra."
+  },
+  {
+   "name": "emptyStateInboxTitle",
+   "value": "Non c’è nessuna e-mail"
+  },
+  {
+   "name": "emptyStateNetworkDescription",
+   "value": "Controllare la connessione o collegarsi a Internet per controllare le e-mail."
+  },
+  {
+   "name": "emptyStateNetworkTitle",
+   "value": "Non si è connessi a Internet"
+  },
+  {
+   "name": "emptyStateSearchDescription",
+   "value": "Non abbiamo trovato alcuna e-mail corrispondente alla ricerca."
+  },
+  {
+   "name": "emptyStateSearchTitle",
+   "value": "Nessun risultato"
+  },
+  {
+   "name": "emptyStateTrashDescription",
+   "value": "Sposta i messaggi nel cestino. Verranno eliminati definitivamente dopo 30 giorni."
+  },
+  {
+   "name": "emptyStateTrashTitle",
+   "value": "Il cestino è vuoto"
+  },
+  {
+   "name": "enableFilterButton",
+   "value": "Abilita il filtro"
+  },
+  {
+   "name": "encryptedButtonSeeConcernedRecipients",
+   "value": "Vedere i destinatari interessati"
+  },
+  {
+   "name": "encryptedMessageAddPasswordButton",
+   "value": "Proteggere con una password"
+  },
+  {
+   "name": "encryptedMessageAddPasswordInformation",
+   "value": "La password è necessaria solo per i destinatari esterni a Infomaniak. Per questi ultimi, il messaggio scadrà 30 giorni dopo l‘invio."
+  },
+  {
+   "name": "encryptedMessageDisableEncryptionButton",
+   "value": "Disattiva la crittografia"
+  },
+  {
+   "name": "encryptedMessageHeader",
+   "value": "Questo messaggio è criptato."
+  },
+  {
+   "name": "encryptedMessageHeaderPasswordExpiryDate",
+   "value": "Questo messaggio è stato crittografato e scadrà il %s solo per i destinatari che non possono usufruire della crittografia automatica."
+  },
+  {
+   "name": "encryptedMessagePasswordConcernedUserTitle",
+   "value": "Destinatari interessati"
+  },
+  {
+   "name": "encryptedMessagePasswordLabel",
+   "value": "Condividi questa password tramite messaggio privato. Non sarà possibile copiarla una volta inviata."
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionActivated",
+   "value": "La crittografia è stata attivata"
+  },
+  {
+   "name": "encryptedMessageSnackbarEncryptionDisabled",
+   "value": "La crittografia è stata disattivata"
+  },
+  {
+   "name": "encryptedMessageSnackbarProtectAction",
+   "value": "Proteggi"
+  },
+  {
+   "name": "encryptedMessageSnackbarScheduledUnavailable",
+   "value": "Email programmate non disponibili per i messaggi criptati"
+  },
+  {
+   "name": "encryptedMessageUpdatePasswordButton",
+   "value": "Modifica della password"
+  },
+  {
+   "name": "encryptedPasswordProtectionTitle",
+   "value": "Protezione con password"
+  },
+  {
+   "name": "encryptedProtectionAdDescription",
+   "value": "Proteggete i vostri messaggi dall’accesso non autorizzato con la crittografia Infomaniak."
+  },
+  {
+   "name": "encryptedProtectionAdDescription1",
+   "value": "L’oggetto del messaggio rimane visibile, ma il contenuto è completamente protetto."
+  },
+  {
+   "name": "encryptedProtectionAdDescription2",
+   "value": "Per i destinatari esterni a Infomaniak sarà necessaria una password."
+  },
+  {
+   "name": "encryptedProtectionAdTitle",
+   "value": "Crittografia dei messaggi riservati"
+  },
+  {
+   "name": "encryptedRecipientRequiringPasswordTitle",
+   "value": "Destinatari con password (%d)"
+  },
+  {
+   "name": "encryptedStatePanelEnable",
+   "value": "Il tuo messaggio è protetto."
+  },
+  {
+   "name": "encryptedStatePanelIncomplete",
+   "value": "Per completare la trasmissione è necessaria una password."
+  },
+  {
+   "name": "encryptedStatePanelStatePartialLabel",
+   "value": "Parziale"
+  },
+  {
+   "name": "encryptedStatePanelTitle",
+   "value": "Crittografia"
+  },
+  {
+   "name": "enterPasswordTitle",
+   "value": "Inserisci la password"
+  },
+  {
+   "name": "errorAlreadyLinkedMailbox",
+   "value": "Questo indirizzo e-mail è già collegato al vostro account"
+  },
+  {
+   "name": "errorAtLeastOneRecipient",
+   "value": "È richiesto almeno un destinatario"
+  },
+  {
+   "name": "errorAttachmentNotFound",
+   "value": "Allegato non trovato"
+  },
+  {
+   "name": "errorCalendarChoiceCouldNotBeSent",
+   "value": "Si è verificato un errore nell’invio della risposta"
+  },
+  {
+   "name": "errorCancelAttachmentsUploadInProgress",
+   "value": "Alcuni allegati vengono ancora importati. Se si chiude la vista, gli allegati andranno persi."
+  },
+  {
+   "name": "errorDraftNotFound",
+   "value": "Bozza non trovata"
+  },
+  {
+   "name": "errorEditScheduledMessage",
+   "value": "Impossibile modificare un messaggio pianificato o inviato"
+  },
+  {
+   "name": "errorEmojiReactionAlreadyUsed",
+   "value": "Hai già reagito con questa reazione"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedDraft",
+   "value": "Non puoi reagire a una bozza"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedScheduledDraft",
+   "value": "Non puoi reagire a un email programmato"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedSpam",
+   "value": "Non puoi reagire a un’email contrassegnata come spam"
+  },
+  {
+   "name": "errorEmojiReactionFolderNotAllowedTrash",
+   "value": "Non puoi reagire a un’email nel cestino"
+  },
+  {
+   "name": "errorEmojiReactionMaxReactionReached",
+   "value": "Hai raggiunto il numero massimo di reazioni per questa email"
+  },
+  {
+   "name": "errorEmojiReactionMaxRecipient",
+   "value": "Non puoi reagire a un’email con più di 20 destinatari"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyEncrypted",
+   "value": "Non puoi reagire a un’email criptata"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotAllowed",
+   "value": "Non puoi reagire a questo tipo di email"
+  },
+  {
+   "name": "errorEmojiReactionMessageInReplyToNotValid",
+   "value": "Non puoi reagire a questa email"
+  },
+  {
+   "name": "errorEmojiReactionRecipientNotAllowed",
+   "value": "Solo i destinatari e i mittenti possono reagire a questa email"
+  },
+  {
+   "name": "errorEventCouldNotBeOpenedInMyCalendar",
+   "value": "Si è verificato un errore durante l’apertura dell’evento in Infomaniak Calendar"
+  },
+  {
+   "name": "errorFolderDoesNotExist",
+   "value": "La cartella è inesistente"
+  },
+  {
+   "name": "errorFolderNotFound",
+   "value": "File non trovato"
+  },
+  {
+   "name": "errorInvalidAttachment",
+   "value": "Allegato non valido"
+  },
+  {
+   "name": "errorInvalidCredentials",
+   "value": "Email o password non valide"
+  },
+  {
+   "name": "errorInvalidEmailAddress",
+   "value": "Indirizzo e-mail non valido"
+  },
+  {
+   "name": "errorLoadingMessage",
+   "value": "Non è stato possibile scaricare questo messaggio dal server."
+  },
+  {
+   "name": "errorLoginDescription",
+   "value": "La connessione non è riuscita."
+  },
+  {
+   "name": "errorMailboxLocked",
+   "value": "Questo indirizzo e-mail è bloccato"
+  },
+  {
+   "name": "errorMailboxUnavailable",
+   "value": "Questo indirizzo e-mail non è disponibile"
+  },
+  {
+   "name": "errorMaxNumberOfScheduledSnoozeReached",
+   "value": "Hai raggiunto il numero massimo di posticipi programmati"
+  },
+  {
+   "name": "errorMessageCannotBeSnoozed",
+   "value": "Questo messaggio non può essere posticipato"
+  },
+  {
+   "name": "errorMessageNotFound",
+   "value": "Messaggio non trovato"
+  },
+  {
+   "name": "errorMessageNotSnoozed",
+   "value": "Questo messaggio non è stato posticipato"
+  },
+  {
+   "name": "errorMessageSnoozeAlreadyScheduled",
+   "value": "Questo messaggio ha già un posticipo programmato"
+  },
+  {
+   "name": "errorMoveDestinationNotFound",
+   "value": "La cartella di destinazione è inesistente"
+  },
+  {
+   "name": "errorNewFolderAlreadyExists",
+   "value": "La cartella è già esistente"
+  },
+  {
+   "name": "errorNewFolderInvalidCharacter",
+   "value": "Il nome della cartella contiene caratteri non validi"
+  },
+  {
+   "name": "errorNewFolderNameTooLong",
+   "value": "Il nome della cartella non deve superare i 255 caratteri"
+  },
+  {
+   "name": "errorRefusedRecipients",
+   "value": "Il server respinge tutti i destinatari"
+  },
+  {
+   "name": "errorRefusedSender",
+   "value": "Il server respinge il mittente"
+  },
+  {
+   "name": "errorScheduleDelayTooShort",
+   "value": "Non puoi programmare l’invio di una e-mail tra meno di %d minuti"
+  },
+  {
+   "name": "errorScheduledSnoozeDelayTooShort",
+   "value": "Il tempo minimo per posticipare un’email è di %d minuti"
+  },
+  {
+   "name": "errorSendLimitExceeded",
+   "value": "Limite d’invio raggiunto"
+  },
+  {
+   "name": "errorTooManyRecipients",
+   "value": "Troppi destinatari"
+  },
+  {
+   "name": "errorUnableToCreateFolder",
+   "value": "Impossibile creare la cartella"
+  },
+  {
+   "name": "errorUnableToFlushFolder",
+   "value": "Impossibile svuotare la cartella"
+  },
+  {
+   "name": "errorUnknown",
+   "value": "Errore sconosciuto"
+  },
+  {
+   "name": "euriaTranslateMessage",
+   "value": "Euria traduce il tuo messaggio…"
+  },
+  {
+   "name": "expandMessage",
+   "value": "Espandi il messaggio"
+  },
+  {
+   "name": "expeditorAuthenticationDescription",
+   "value": "L’origine del mittente è stata autenticata."
+  },
+  {
+   "name": "externalDialogConfirmButton",
+   "value": "Capisco"
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor",
+   "value": "Il mittente %s non fa parte della vostra organizzazione o dei vostri contatti. Fate attenzione se state condividendo informazioni sensibili."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural",
+   "value": "Alcuni mittenti non fanno parte della vostra organizzazione o dei vostri contatti. Fate attenzione se state condividendo informazioni sensibili."
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionExpeditor_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient",
+   "value": "Il destinatario %s non fa parte della vostra organizzazione o dei vostri contatti. Fate attenzione se state condividendo informazioni sensibili."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural",
+   "value": "Alcuni destinatari non fanno parte della vostra organizzazione o dei vostri contatti. Fate attenzione se condividete informazioni sensibili."
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_2",
+   "value": ""
+  },
+  {
+   "name": "externalDialogDescriptionRecipient_plural_3",
+   "value": ""
+  },
+  {
+   "name": "externalDialogTitleExpeditor",
+   "value": "Mittente sconosciuto"
+  },
+  {
+   "name": "externalDialogTitleRecipient",
+   "value": "Destinatario sconosciuto"
+  },
+  {
+   "name": "externalTag",
+   "value": "Sconosciuto"
+  },
+  {
+   "name": "failToOpenDraft",
+   "value": "Impossibile aprire la bozza"
+  },
+  {
+   "name": "faqUrl",
+   "value": "https://www.infomaniak.com/it/assistenza/faq/admin2/servizio-mail"
+  },
+  {
+   "name": "favoritesFolder",
+   "value": "Preferiti"
+  },
+  {
+   "name": "filterFocusAllowedMailboxesTitle",
+   "value": "Cassette postali autorizzate"
+  },
+  {
+   "name": "filterFocusDescription",
+   "value": "Consentire le notifiche per le caselle postali selezionate."
+  },
+  {
+   "name": "filterFocusTitle",
+   "value": "Filtrare le caselle di posta"
+  },
+  {
+   "name": "fromTitle",
+   "value": "Da:"
+  },
+  {
+   "name": "genericMessageTranslated",
+   "value": "Messaggio tradotto"
+  },
+  {
+   "name": "groupContactsTitle",
+   "value": "Gruppo: %s"
+  },
+  {
+   "name": "helpChatbot",
+   "value": "Chatbot"
+  },
+  {
+   "name": "helpFAQ",
+   "value": "FAQ"
+  },
+  {
+   "name": "helpSubtitle",
+   "value": "Per aiutarvi"
+  },
+  {
+   "name": "ial_buttonCreateAccount",
+   "value": "Crea un account"
+  },
+  {
+   "name": "ial_buttonLogin",
+   "value": "Accesso"
+  },
+  {
+   "name": "ial_buttonStart",
+   "value": "Inizia"
+  },
+  {
+   "name": "ial_buttonUseOtherAccount",
+   "value": "Utilizza un altro account"
+  },
+  {
+   "name": "ial_crossAppLoginAccountsLoaderTitle",
+   "value": "Recuperare i conti…"
+  },
+  {
+   "name": "ial_selectAccountPanelTitle",
+   "value": "Seleziona uno o più account"
+  },
+  {
+   "name": "ial_selectSingleAccountPanelTitle",
+   "value": "Selezionare un account"
+  },
+  {
+   "name": "inboxFolder",
+   "value": "Posta in arrivo"
+  },
+  {
+   "name": "kSuiteProQuotasAlertDescription",
+   "value": "Lo spazio di archiviazione della posta è quasi esaurito. Modificate la vostra offerta per ottenere uno spazio di archiviazione illimitato e sbloccare nuove funzionalità."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullDescription",
+   "value": "Lo spazio di archiviazione della posta è esaurito. Modificate la vostra offerta per ottenere uno spazio di archiviazione illimitato e sbloccare nuove funzionalità."
+  },
+  {
+   "name": "kSuiteProQuotasAlertFullTitle",
+   "value": "Lo spazio di archiviazione di Mail è pieno"
+  },
+  {
+   "name": "ks_kSuiteBusinessKChatLabel",
+   "value": "kChat: canali condivisi, integrazione illimitata con altre applicazioni"
+  },
+  {
+   "name": "ks_kSuiteBusinessKDriveLabel",
+   "value": "kDrive: ricerca dei contenuti, cronologia estesa delle versioni"
+  },
+  {
+   "name": "ks_kSuiteBusinessMicrosoftLabel",
+   "value": "Integrazione di Microsoft Office Online"
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferDescription",
+   "value": "Ottimizzate gli scambi e strutturate la collaborazione in tutta l’organizzazione."
+  },
+  {
+   "name": "ks_kSuiteBusinessOfferTitle",
+   "value": "Ottenere impatto e controllo con l’offerta commerciale"
+  },
+  {
+   "name": "ks_kSuiteBusinessSecurityLabel",
+   "value": "Sicurezza: login SSO, backup del PC, ecc."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseFunctionalityLabel",
+   "value": "Caratteristiche avanzate: supporto premium, marchio personalizzato, ecc."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKChatLabel",
+   "value": "kChat: 200 utenti esterni, fino a 1000 canali pubblici/privati"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseKDriveLabel",
+   "value": "kDrive: conservazione delle versioni dei file per 365 giorni"
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferDescription",
+   "value": "Un ambiente di collaborazione sicuro per i vostri team, anche i più esigenti."
+  },
+  {
+   "name": "ks_kSuiteEnterpriseOfferTitle",
+   "value": "Sicurezza, centralizzazione e controllo con l’offerta Enterprise"
+  },
+  {
+   "name": "ks_kSuiteGetProDescription",
+   "value": "Creare e collaborare senza limiti"
+  },
+  {
+   "name": "ks_kSuiteGetProTitle",
+   "value": "Ottenere kSuite"
+  },
+  {
+   "name": "ks_kSuiteMoreLabel",
+   "value": "E molto altro ancora!"
+  },
+  {
+   "name": "ks_kSuiteStandardEuriaLabel",
+   "value": "Euria: trascrizione di video, creazione di immagini, ecc."
+  },
+  {
+   "name": "ks_kSuiteStandardKChatLabel",
+   "value": "kChat: cronologia dei messaggi illimitata, più canali, ecc."
+  },
+  {
+   "name": "ks_kSuiteStandardMailLabel",
+   "value": "Posta: archiviazione illimitata della posta, consegna programmata, ecc."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferDescription",
+   "value": "Fornite al vostro team gli strumenti essenziali per collaborare efficacemente ogni giorno."
+  },
+  {
+   "name": "ks_kSuiteStandardOfferTitle",
+   "value": "Un passo avanti con l’offerta standard"
+  },
+  {
+   "name": "ks_kSuiteStorageLabel",
+   "value": "%s per utente di cloud storage kDrive e kChat"
+  },
+  {
+   "name": "ks_kSuiteUpgradeButton",
+   "value": "EVOLVERE"
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetails",
+   "value": "Per aggiornare l’offerta, utilizzare l’interfaccia web."
+  },
+  {
+   "name": "ks_kSuiteUpgradeDetailsContactAdmin",
+   "value": "Contattare l’amministratore per aggiornare l’offerta."
+  },
+  {
+   "name": "lastEventOccurrence",
+   "value": "Evento ricorrente, ultima occorrenza il"
+  },
+  {
+   "name": "lastSelectedSchedule",
+   "value": "Ultimo programma selezionato"
+  },
+  {
+   "name": "laterThisMorning",
+   "value": "Più tardi stamattina"
+  },
+  {
+   "name": "loadingText",
+   "value": "Caricamento…"
+  },
+  {
+   "name": "lockAppTitle",
+   "value": "Applicazione bloccata"
+  },
+  {
+   "name": "lockedMailboxBottomSheetDescription",
+   "value": "L’accesso al tuo indirizzo e-mail è attualmente bloccato.\nPer ulteriori informazioni, leggi le FAQ."
+  },
+  {
+   "name": "lockedMailboxBottomSheetTitle",
+   "value": "L’indirizzo e-mail %s è bloccato"
+  },
+  {
+   "name": "lockedMailboxViewDescription",
+   "value": "Per ulteriori informazioni:"
+  },
+  {
+   "name": "lockedMailboxViewTitle",
+   "value": "Alcuni indirizzi e-mail bloccati"
+  },
+  {
+   "name": "macUsageDisclaimerTitle",
+   "value": "Questa applicazione funziona su macOS, ma è ottimizzata per l’uso su cellulari e tablet."
+  },
+  {
+   "name": "mailPremiumUpgradeDescription",
+   "value": "Ottenete più spazio di archiviazione e nuove funzionalità con il vostro indirizzo e-mail."
+  },
+  {
+   "name": "mailPremiumUpgradeDetails",
+   "value": "Per usufruire di Premium, modificate la vostra offerta dalla vostra interfaccia web."
+  },
+  {
+   "name": "mailPremiumUpgradeTitle",
+   "value": "Passare al livello successivo con il piano Premium"
+  },
+  {
+   "name": "manageSignatures",
+   "value": "Gestisci le mie firme"
+  },
+  {
+   "name": "menuDrawerAdvancedActions",
+   "value": "Azioni avanzate"
+  },
+  {
+   "name": "menuDrawerMailboxStorage",
+   "value": "%1$s / %2$s usato"
+  },
+  {
+   "name": "messageComesFromDiscussionList",
+   "value": "Questo messaggio proviene da una lista di discussione."
+  },
+  {
+   "name": "messageDetailsDateAt",
+   "value": "%1$s alle %2$s"
+  },
+  {
+   "name": "messageDetailsYesterday",
+   "value": "Ieri"
+  },
+  {
+   "name": "messageForwardHeader",
+   "value": "Messaggio inoltrato"
+  },
+  {
+   "name": "messageHideQuotedText",
+   "value": "Nascondi la conversazione"
+  },
+  {
+   "name": "messageIsDraftOption",
+   "value": "Bozza"
+  },
+  {
+   "name": "messageIsSending",
+   "value": "Invio…"
+  },
+  {
+   "name": "messageIsSpamBecauseSenderIsBlocked",
+   "value": "Questo messaggio appare nella cartella spam perché %s è nell’elenco dei mittenti bloccati."
+  },
+  {
+   "name": "messageIsSpamShouldActivateFilter",
+   "value": "Questo messaggio è considerato spam. Per sicurezza, si consiglia di attivare il filtro antispam."
+  },
+  {
+   "name": "messageIsSpamShouldMoveToSpam",
+   "value": "Questo messaggio è considerato spam. Si consiglia di spostarlo nella cartella \"Spam\"."
+  },
+  {
+   "name": "messageMenuTitle",
+   "value": "Messaggio"
+  },
+  {
+   "name": "messageReplyHeader",
+   "value": "Il %1$s, %2$s ha scritto:"
+  },
+  {
+   "name": "messageShowQuotedText",
+   "value": "Visualizza la conversazione"
+  },
+  {
+   "name": "messageSummary",
+   "value": "Riepilogo del messaggio"
+  },
+  {
+   "name": "messageSummaryErrorRetry",
+   "value": "Euria non è riuscito a riassumere questo messaggio. Riprova."
+  },
+  {
+   "name": "messageSummaryLoading",
+   "value": "Riepilogo del messaggio…"
+  },
+  {
+   "name": "messageTranslateErrorRetry",
+   "value": "Euria non è riuscito a tradurre questo messaggio. Riprova."
+  },
+  {
+   "name": "messageTranslatedTitle",
+   "value": "Tradotto in %s"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionButton",
+   "value": "Gestire l’abbonamento"
+  },
+  {
+   "name": "mks_iOSMyKSuiteDashboardSubscriptionLabel",
+   "value": "Per annullare o modificare la frequenza dell’abbonamento, accedere alle impostazioni dell’Apple Store."
+  },
+  {
+   "name": "mks_myKSuiteDashboardDataUnlimited",
+   "value": "Illimitato"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeMailLabel",
+   "value": "Un indirizzo e-mail gratuito a vita"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialButton",
+   "value": "Inizia la prova gratuita"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialDescription",
+   "value": "Ottieni più funzionalità e spazio di archiviazione con la my kSuite+"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFreeTrialTitle",
+   "value": "30 giorni gratis"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityCustomReminders",
+   "value": "Personalizzare gli orari di indisponibilità per i promemoria e gli invii programmati"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityLimit",
+   "value": "Spedizioni giornaliere limitate"
+  },
+  {
+   "name": "mks_myKSuiteDashboardFunctionalityMailAndDrive",
+   "value": "Archiviazione per posta e kDrive"
+  },
+  {
+   "name": "mks_myKSuiteDashboardLimitedFunctionalityLabel",
+   "value": "Funzionalità limitata"
+  },
+  {
+   "name": "mks_myKSuiteDashboardPaymentMethod",
+   "value": "Metodo di pagamento"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTitle",
+   "value": "Il mio abbonamento"
+  },
+  {
+   "name": "mks_myKSuiteDashboardTrialPeriod",
+   "value": "Periodo di prova"
+  },
+  {
+   "name": "mks_myKSuiteDashboardUntil",
+   "value": "Fino a %s"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionButton",
+   "value": "Gestire la mia offerta"
+  },
+  {
+   "name": "mks_myKSuiteManageSubscriptionDescription",
+   "value": "Per gestire o annullare l’abbonamento, accedere all’interfaccia web di kSuite"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeBenefitsTitle",
+   "value": "I VOSTRI BENEFICI"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDescription",
+   "value": "Più spazio, più possibilità e più flessibilità per fare ciò che amate."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDetails",
+   "value": "Per beneficiare della my kSuite+, modificate la vostra offerta dalla vostra interfaccia web."
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDriveLabel",
+   "value": "1 o 6 TB per foto, documenti e file"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeDropboxLabel",
+   "value": "Cassette di deposito, edizione PDF…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeLabel",
+   "value": "E anche di più!"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeRedirectLabel",
+   "value": "Reindirizzamenti, promemoria personalizzati…"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeTitle",
+   "value": "Date più spazio alle vostre idee"
+  },
+  {
+   "name": "mks_myKSuiteUpgradeUnlimitedMailLabel",
+   "value": "Archiviazione e invio illimitato di e-mail"
+  },
+  {
+   "name": "mondayAfternoon",
+   "value": "Lunedì pomeriggio"
+  },
+  {
+   "name": "mondayMorning",
+   "value": "Lunedì mattina"
+  },
+  {
+   "name": "moreInfo",
+   "value": "Ulteriori informazioni"
+  },
+  {
+   "name": "moveInSpamButton",
+   "value": "Spostarsi in Spam"
+  },
+  {
+   "name": "myKSuiteQuotasAlertDescription",
+   "value": "Una volta raggiunto questo limite, non sarà più possibile inviare o ricevere messaggi. Liberate spazio o passate a my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullDescription",
+   "value": "Liberate spazio o passate alla my kSuite+."
+  },
+  {
+   "name": "myKSuiteQuotasAlertFullTitle",
+   "value": "Blocco della ricezione e dell’invio di messaggi"
+  },
+  {
+   "name": "myKSuiteQuotasAlertTitle",
+   "value": "Limite di memoria quasi raggiunto"
+  },
+  {
+   "name": "myKSuiteSpaceFullAlert",
+   "value": "Lo spazio di memoria non è sufficiente per eseguire questa azione."
+  },
+  {
+   "name": "myKSuiteSubscriptionTitle",
+   "value": "Il mio abbonamento"
+  },
+  {
+   "name": "newAccountDescription",
+   "value": "Comunicare e archiviare documenti e foto in un ecosistema privo di pubblicità che rispetta la vostra privacy"
+  },
+  {
+   "name": "newAccountStorageDrive",
+   "value": "15 GB di memoria kDrive"
+  },
+  {
+   "name": "newAccountStorageMail",
+   "value": "20 GB di memoria per la posta"
+  },
+  {
+   "name": "newAccountTitle",
+   "value": "Crea il tuo indirizzo e-mail gratuito a vita"
+  },
+  {
+   "name": "newFolderDialogHint",
+   "value": "Nome della cartella"
+  },
+  {
+   "name": "newFolderDialogMovePositiveButton",
+   "value": "Crea e sposta"
+  },
+  {
+   "name": "newFolderDialogTitle",
+   "value": "Nuova cartella"
+  },
+  {
+   "name": "newMessagePlaceholderTitle",
+   "value": "Digitare il messaggio"
+  },
+  {
+   "name": "nextEventOccurrence",
+   "value": "Evento ricorrente, prossima occorrenza il"
+  },
+  {
+   "name": "nextMonday",
+   "value": "Lunedì prossimo"
+  },
+  {
+   "name": "noBodyDescription",
+   "value": "Questo messaggio è vuoto."
+  },
+  {
+   "name": "noConnection",
+   "value": "Nessuna connessione"
+  },
+  {
+   "name": "noConversationSelected",
+   "value": "Nessuna conversazione selezionata in %s"
+  },
+  {
+   "name": "noFolderTitle",
+   "value": "Non hai ancora nessuna cartella…"
+  },
+  {
+   "name": "noMailboxDescription",
+   "value": "Non hai un indirizzo e-mail associato al tuo account Infomaniak."
+  },
+  {
+   "name": "noMailboxTitle",
+   "value": "Nessun indirizzo e-mail associato a questo account"
+  },
+  {
+   "name": "noNetwork",
+   "value": "Nessuna connessione internet"
+  },
+  {
+   "name": "noSubjectTitle",
+   "value": "(senza soggetto)"
+  },
+  {
+   "name": "noUpdatedAt",
+   "value": "Mai aggiornato"
+  },
+  {
+   "name": "notification2faApproval",
+   "value": "Confermare l’accesso"
+  },
+  {
+   "name": "notificationGeneralChannelName",
+   "value": "Notifiche generali"
+  },
+  {
+   "name": "notificationNewEmail",
+   "value": "Potresti aver ricevuto nuovi messaggi"
+  },
+  {
+   "name": "notificationTitle2faApproval",
+   "value": "Infomaniak Mail"
+  },
+  {
+   "name": "notificationTitleArchive",
+   "value": "Archiviato"
+  },
+  {
+   "name": "notificationTitleCouldNotSaveDraft",
+   "value": "Non è stato possibile salvare la bozza"
+  },
+  {
+   "name": "notificationTitleCouldNotSendDraft",
+   "value": "Non è stato possibile inviare l’e-mail"
+  },
+  {
+   "name": "notificationTitleDelete",
+   "value": "Soppresso"
+  },
+  {
+   "name": "onBoardingContactsDescription",
+   "value": "Questo accesso ti permetterà di scrivere facilmente ai tuoi contatti da Infomaniak Mail.\nRispettiamo la tua privacy e i tuoi contatti non saranno utilizzati per altri scopi."
+  },
+  {
+   "name": "onBoardingContactsTitle",
+   "value": "Consenti all’applicazione di accedere ai contatti"
+  },
+  {
+   "name": "onBoardingDescription2",
+   "value": "Personalizza liberamente i tuoi collegamenti nelle impostazioni dell’app."
+  },
+  {
+   "name": "onBoardingDescription3",
+   "value": "Archivia, elimina, sposta o inserisci tra i preferiti più messaggi contemporaneamente."
+  },
+  {
+   "name": "onBoardingDescription4",
+   "value": "Crea un indirizzo gratuito o collegati a un account Infomaniak esistente."
+  },
+  {
+   "name": "onBoardingNotificationsDescription",
+   "value": "Non perdere le e-mail importanti e rispondi rapidamente attivando le notifiche."
+  },
+  {
+   "name": "onBoardingNotificationsTitle",
+   "value": "Attiva le notifiche"
+  },
+  {
+   "name": "onBoardingTitle1",
+   "value": "Scegli il tuo tema"
+  },
+  {
+   "name": "onBoardingTitle2",
+   "value": "Risparmia tempo con le azioni a scorrimento"
+  },
+  {
+   "name": "onBoardingTitle3",
+   "value": "Premi un messaggio per alcuni secondi per selezionare più messaggi"
+  },
+  {
+   "name": "onBoardingTitle4",
+   "value": "Inizia!"
+  },
+  {
+   "name": "organizationName",
+   "value": "Organizzazione: %s"
+  },
+  {
+   "name": "otherOrganisation",
+   "value": "Altro"
+  },
+  {
+   "name": "pickerNoSelection",
+   "value": "Nessuna selezione"
+  },
+  {
+   "name": "pleaseLogInFirst",
+   "value": "Effettua prima il login nell’app Infomaniak Mail."
+  },
+  {
+   "name": "pm_applicationSourceCode",
+   "value": "Vedi il codice sorgente"
+  },
+  {
+   "name": "pm_authorizeTracking",
+   "value": "Autorizzare il tracciamento"
+  },
+  {
+   "name": "pm_trackingManagementDescription",
+   "value": "Questa app è una versione non ufficiale di Infomaniak Mail per HarmonyOS, realizzata dalla comunità e non da Infomaniak.\n\nNon raccoglie statistiche di utilizzo e non invia rapporti sugli arresti anomali: nessun dato di utilizzo o tecnico lascia il tuo telefono. Le tue e-mail vengono scambiate solo con i server di posta di Infomaniak, come nell’app ufficiale. Il codice sorgente di questa versione è pubblico e può essere verificato."
+  },
+  {
+   "name": "pm_trackingManagementTitle",
+   "value": "Gestione dei dati"
+  },
+  {
+   "name": "pm_trackingMatomoDescription",
+   "value": "Matomo è uno strumento di analisi ospitato e gestito esclusivamente da Infomaniak per capire come viene utilizzata l’applicazione.\n\nStudiando questi dati, il nostro team è in grado di migliorare continuamente l’interfaccia dell’applicazione."
+  },
+  {
+   "name": "pm_trackingMatomoTitle",
+   "value": "Matomo"
+  },
+  {
+   "name": "pm_trackingSentryDescription",
+   "value": "Sentry è uno strumento ospitato e gestito esclusivamente da Infomaniak per monitorare la stabilità dell’applicazione in tempo reale e segnalare automaticamente eventuali errori tecnici ai nostri sviluppatori.\n\nQuesti dati consentono al nostro team di correggere e ottimizzare rapidamente l’applicazione, migliorando l’esperienza dell’utente."
+  },
+  {
+   "name": "pm_trackingSentryTitle",
+   "value": "Sentry"
+  },
+  {
+   "name": "previewMultiReaction",
+   "value": "%1$s %2$s e %3$s persona hanno reagito"
+  },
+  {
+   "name": "previewMultiReaction_plural",
+   "value": "%1$s %2$s e %3$s persone hanno reagito"
+  },
+  {
+   "name": "previewMultiReaction_plural_2",
+   "value": ""
+  },
+  {
+   "name": "previewMultiReaction_plural_3",
+   "value": ""
+  },
+  {
+   "name": "previewReaction",
+   "value": "%2$s %1$s ha reagito"
+  },
+  {
+   "name": "reactionsAll",
+   "value": "Tutte"
+  },
+  {
+   "name": "reactionsTitle",
+   "value": "Reazioni"
+  },
+  {
+   "name": "readFAQ",
+   "value": "Leggi le FAQ"
+  },
+  {
+   "name": "recentSearchesTitle",
+   "value": "Ricerche recenti"
+  },
+  {
+   "name": "renameFolder",
+   "value": "Rinominare la cartella"
+  },
+  {
+   "name": "reportDisplayProblemDescription",
+   "value": "Accetti di condividere i tuoi dati con i nostri sviluppatori in modo che possano aiutarvi a risolvere il vostro problema?"
+  },
+  {
+   "name": "reportDisplayProblemTitle",
+   "value": "Segnala un problema di visualizzazione"
+  },
+  {
+   "name": "reportPhishingTitle",
+   "value": "Segnala un tentativo di phishing"
+  },
+  {
+   "name": "restoreEmailsBackupDate",
+   "value": "Data di backup"
+  },
+  {
+   "name": "restoreEmailsNoBackup",
+   "value": "Nessun backup trovato"
+  },
+  {
+   "name": "restoreEmailsText",
+   "value": "Tutte le e-mail torneranno nella vostra casella di posta."
+  },
+  {
+   "name": "restoreEmailsTitle",
+   "value": "Ripristino delle e-mail"
+  },
+  {
+   "name": "reviewAlertTitle",
+   "value": "Ti piace la posta di Infomaniak?"
+  },
+  {
+   "name": "saveMailInkDrive",
+   "value": "Salva in kDrive"
+  },
+  {
+   "name": "scheduleSendingTitle",
+   "value": "Pianifica l’invio"
+  },
+  {
+   "name": "scheduledEmailHeader",
+   "value": "Questa email verrà inviata in questa data: %s"
+  },
+  {
+   "name": "scheduledMessagesFolder",
+   "value": "Messaggi programmati"
+  },
+  {
+   "name": "searchAction",
+   "value": "Ricerca"
+  },
+  {
+   "name": "searchAllMessages",
+   "value": "Tutti i messaggi"
+  },
+  {
+   "name": "searchFieldPlaceholder",
+   "value": "Ricerca di un’e-mail"
+  },
+  {
+   "name": "searchFilterAttachment",
+   "value": "Allegati"
+  },
+  {
+   "name": "searchFilterFolder",
+   "value": "Tutte le cartelle"
+  },
+  {
+   "name": "searchFilterRead",
+   "value": "Leggi"
+  },
+  {
+   "name": "searchFilterUnread",
+   "value": "Non letti"
+  },
+  {
+   "name": "searchFolderName",
+   "value": "Ricerca"
+  },
+  {
+   "name": "selectSignatureNone",
+   "value": "Nessuna firma"
+  },
+  {
+   "name": "send",
+   "value": "Invia"
+  },
+  {
+   "name": "sendConfirmationAction",
+   "value": "Inviare la conferma"
+  },
+  {
+   "name": "sentFolder",
+   "value": "Messaggi inviati"
+  },
+  {
+   "name": "serverUnavailable",
+   "value": "Server non disponibili"
+  },
+  {
+   "name": "setAsDefaultAppDescription",
+   "value": "Scegli un servizio di posta elettronica sicuro e rispettoso della tua privacy e dell’ambiente."
+  },
+  {
+   "name": "setAsDefaultAppTitle",
+   "value": "Rendi Infomaniak la tua app di Mail predefinita"
+  },
+  {
+   "name": "settingsAccentColor",
+   "value": "Colore d’accento"
+  },
+  {
+   "name": "settingsAccentColorDescription",
+   "value": "Scegliere il colore d’accento per l’applicazione"
+  },
+  {
+   "name": "settingsAccountManagementTitle",
+   "value": "Gestione account"
+  },
+  {
+   "name": "settingsAppLock",
+   "value": "Blocco dell’app"
+  },
+  {
+   "name": "settingsAutoAdvanceDescription",
+   "value": "Selezionare cosa visualizzare quando un messaggio viene archiviato o eliminato"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadDescription",
+   "value": "Visualizza la seguente discussione quando si archivia o si elimina"
+  },
+  {
+   "name": "settingsAutoAdvanceFollowingThreadTitle",
+   "value": "Discussione successiva"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsDescription",
+   "value": "Visualizzazione dell’elenco delle discussioni durante l’archiviazione o la cancellazione"
+  },
+  {
+   "name": "settingsAutoAdvanceListOfThreadsTitle",
+   "value": "Torna a elenco discussioni"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadDescription",
+   "value": "Ripete l’ultima azione eseguita"
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadHint",
+   "value": "Seleziona automaticamente la conversazione successiva o precedente, a seconda dell’ultima interazione."
+  },
+  {
+   "name": "settingsAutoAdvanceNaturalThreadTitle",
+   "value": "Ripetere l’ultima azione"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadDescription",
+   "value": "Visualizzazione della discussione precedente quando si archivia o si elimina"
+  },
+  {
+   "name": "settingsAutoAdvancePreviousThreadTitle",
+   "value": "Discussione precedente"
+  },
+  {
+   "name": "settingsAutoAdvanceTitle",
+   "value": "Avanzamento automatico"
+  },
+  {
+   "name": "settingsCancellationPeriodDescription",
+   "value": "Hai la possibilità di annullare l’invio delle email fino a 30 secondi"
+  },
+  {
+   "name": "settingsCancellationPeriodTitle",
+   "value": "Periodo di cancellazione dell’invio"
+  },
+  {
+   "name": "settingsDataManagementTitle",
+   "value": "Gestione dei dati"
+  },
+  {
+   "name": "settingsDefault",
+   "value": "Predefinito"
+  },
+  {
+   "name": "settingsDelaySeconds",
+   "value": "%d secondi"
+  },
+  {
+   "name": "settingsDensityOptionCompact",
+   "value": "Compatto"
+  },
+  {
+   "name": "settingsDensityOptionLarge",
+   "value": "Grande"
+  },
+  {
+   "name": "settingsDensityOptionNormal",
+   "value": "Normale"
+  },
+  {
+   "name": "settingsDisabled",
+   "value": "Disabilitato"
+  },
+  {
+   "name": "settingsEnableMailDarkMode",
+   "value": "Visualizzazione delle e-mail in modalità scura"
+  },
+  {
+   "name": "settingsEnableNotifications",
+   "value": "Abilitazione delle notifiche"
+  },
+  {
+   "name": "settingsEnabled",
+   "value": "Abilitato"
+  },
+  {
+   "name": "settingsExternalContentDescription",
+   "value": "Visualizza il contenuto esterno"
+  },
+  {
+   "name": "settingsExternalContentTitle",
+   "value": "Contenuto esterno"
+  },
+  {
+   "name": "settingsInboxAlias",
+   "value": "Alias"
+  },
+  {
+   "name": "settingsInboxRedirect",
+   "value": "Reindirizzamenti"
+  },
+  {
+   "name": "settingsInboxRules",
+   "value": "Regole"
+  },
+  {
+   "name": "settingsInboxType",
+   "value": "Tipo di posta in arrivo"
+  },
+  {
+   "name": "settingsMailboxGeneralAutoreply",
+   "value": "Risposta automatica"
+  },
+  {
+   "name": "settingsMailboxGeneralFolders",
+   "value": "Impostazioni delle cartelle"
+  },
+  {
+   "name": "settingsMailboxGeneralNotifications",
+   "value": "Notifiche"
+  },
+  {
+   "name": "settingsMailboxGeneralSignature",
+   "value": "Impostazioni della firma"
+  },
+  {
+   "name": "settingsOptionAlways",
+   "value": "Mostra sempre"
+  },
+  {
+   "name": "settingsOptionAskMe",
+   "value": "Chiedi ogni volta"
+  },
+  {
+   "name": "settingsOptionThreadModeConversation",
+   "value": "Discussioni"
+  },
+  {
+   "name": "settingsOptionThreadModeMessage",
+   "value": "Messaggi"
+  },
+  {
+   "name": "settingsPrivacyDeleteSearchHistory",
+   "value": "Cancella la cronologia delle ricerche"
+  },
+  {
+   "name": "settingsPrivacyViewLogs",
+   "value": "Visualizza i log"
+  },
+  {
+   "name": "settingsSectionAppearance",
+   "value": "Aspetto"
+  },
+  {
+   "name": "settingsSectionDataPrivacy",
+   "value": "Dati e privacy"
+  },
+  {
+   "name": "settingsSectionEmailAddresses",
+   "value": "Indirizzi e-mail"
+  },
+  {
+   "name": "settingsSectionGeneral",
+   "value": "Generale"
+  },
+  {
+   "name": "settingsSectionPrivacy",
+   "value": "Privacy"
+  },
+  {
+   "name": "settingsSectionSecurity",
+   "value": "Sicurezza"
+  },
+  {
+   "name": "settingsSecurityAdsFilter",
+   "value": "Filtro annunci e social network"
+  },
+  {
+   "name": "settingsSecurityBlockedRecipients",
+   "value": "Destinatari bloccati/autorizzati"
+  },
+  {
+   "name": "settingsSecuritySpamFilter",
+   "value": "Filtro antispam"
+  },
+  {
+   "name": "settingsSelectDisplayModeDescription",
+   "value": "Seleziona una modalità di visualizzazione"
+  },
+  {
+   "name": "settingsSendAcknowledgementSubtitle",
+   "value": "Richiedere una ricevuta di lettura per ogni messaggio inviato"
+  },
+  {
+   "name": "settingsSendAcknowledgementTitle",
+   "value": "Accusati di lettura"
+  },
+  {
+   "name": "settingsSendIncludeOriginalMessage",
+   "value": "Includi il messaggio originale nella risposta"
+  },
+  {
+   "name": "settingsSendTitle",
+   "value": "Invia"
+  },
+  {
+   "name": "settingsSignatureDescription",
+   "value": "Seleziona una firma predefinita"
+  },
+  {
+   "name": "settingsSignatureTitle",
+   "value": "Firme"
+  },
+  {
+   "name": "settingsSwipeActionNone",
+   "value": "Nessuna azione"
+  },
+  {
+   "name": "settingsSwipeActionQuickActionsMenu",
+   "value": "Menu Azioni rapide"
+  },
+  {
+   "name": "settingsSwipeActionReadUnread",
+   "value": "Letto / non letto"
+  },
+  {
+   "name": "settingsSwipeActionToDefine",
+   "value": "Per definire"
+  },
+  {
+   "name": "settingsSwipeActionsTitle",
+   "value": "Azioni di scorrimento"
+  },
+  {
+   "name": "settingsSwipeDescription",
+   "value": "Scorri gli elementi nella tua casella di posta e accedi rapidamente alle azioni più frequenti"
+  },
+  {
+   "name": "settingsSwipeLongLeft",
+   "value": "Passaggio lungo a sinistra"
+  },
+  {
+   "name": "settingsSwipeLongRight",
+   "value": "Passaggio lungo a destra"
+  },
+  {
+   "name": "settingsSwipeShortLeft",
+   "value": "Breve strisciata a sinistra"
+  },
+  {
+   "name": "settingsSwipeShortRight",
+   "value": "Breve strisciata a destra"
+  },
+  {
+   "name": "settingsThemeDescription",
+   "value": "Scelta del tema"
+  },
+  {
+   "name": "settingsThreadListDensityTitle",
+   "value": "Densità dell’elenco delle discussioni"
+  },
+  {
+   "name": "settingsThreadModeTitle",
+   "value": "Modalità di visualizzazione dei messaggi"
+  },
+  {
+   "name": "settingsThreadModeWarningDescription",
+   "value": "Si noti che la modifica di questa opzione comporta un nuovo download di tutti i messaggi"
+  },
+  {
+   "name": "settingsThreadModeWarningTitle",
+   "value": "Passa alla modalità %s?"
+  },
+  {
+   "name": "settingsTitle",
+   "value": "Impostazioni"
+  },
+  {
+   "name": "settingsTransferAsAttachment",
+   "value": "Come allegato"
+  },
+  {
+   "name": "settingsTransferEmailsDescription",
+   "value": "Quando si inoltra un’e-mail, scegliere la modalità di visualizzazione più adatta"
+  },
+  {
+   "name": "settingsTransferEmailsTitle",
+   "value": "Trasferimento di e-mail"
+  },
+  {
+   "name": "settingsTransferInBody",
+   "value": "Nel corpo del messaggio"
+  },
+  {
+   "name": "shareEmail",
+   "value": "Condividi e-mail"
+  },
+  {
+   "name": "shortcutContactCardTitle",
+   "value": "La mia scheda contatto"
+  },
+  {
+   "name": "shortcutNewMessageTitle",
+   "value": "Nuovo messaggio"
+  },
+  {
+   "name": "shortcutRefreshAction",
+   "value": "Aggiornare"
+  },
+  {
+   "name": "shortcutSupportTitle",
+   "value": "Aiuto & Assistenza"
+  },
+  {
+   "name": "snackBarAccountDeleted",
+   "value": "Account cancellato"
+  },
+  {
+   "name": "snackbarAcknowledgementFailure",
+   "value": "Invio non riuscito"
+  },
+  {
+   "name": "snackbarAcknowledgementSuccess",
+   "value": "Ricevuta di lettura inviata"
+  },
+  {
+   "name": "snackbarAdminDisabledEmailSendingFromAddress",
+   "value": "Un amministratore ha disabilitato l’invio di email da questo indirizzo"
+  },
+  {
+   "name": "snackbarAdminDisabledMessageSending",
+   "value": "Un amministratore ha disabilitato l’invio di messaggi"
+  },
+  {
+   "name": "snackbarBlockUserConfirmation",
+   "value": "Il mittente è ora bloccato"
+  },
+  {
+   "name": "snackbarCalendarChoiceSent",
+   "value": "Risposta presa in considerazione"
+  },
+  {
+   "name": "snackbarContactSaved",
+   "value": "Nuovo contatto registrato con successo"
+  },
+  {
+   "name": "snackbarDeletedConversation",
+   "value": "La conversazione non esiste più"
+  },
+  {
+   "name": "snackbarDisplayProblemReported",
+   "value": "Problema di visualizzazione segnalato"
+  },
+  {
+   "name": "snackbarDraftDeleted",
+   "value": "Bozza cancellata"
+  },
+  {
+   "name": "snackbarDraftSaved",
+   "value": "Bozza salvata"
+  },
+  {
+   "name": "snackbarDraftSaving",
+   "value": "Salvataggio della bozza"
+  },
+  {
+   "name": "snackbarEmailCopiedToClipboard",
+   "value": "Indirizzo e-mail copiato negli appunti"
+  },
+  {
+   "name": "snackbarEmailSending",
+   "value": "Invio di e-mail in corso"
+  },
+  {
+   "name": "snackbarEmailSent",
+   "value": "Email inviata"
+  },
+  {
+   "name": "snackbarInvalidUrl",
+   "value": "URL non valido"
+  },
+  {
+   "name": "snackbarMessageDeletedPermanently",
+   "value": "Messaggio cancellato"
+  },
+  {
+   "name": "snackbarMessageMoved",
+   "value": "Messaggio spostato a %s"
+  },
+  {
+   "name": "snackbarMessageMovedToSpam",
+   "value": "Messaggio spostato nello spam e utente bloccato"
+  },
+  {
+   "name": "snackbarMoveCancelled",
+   "value": "Spostamento annullato"
+  },
+  {
+   "name": "snackbarPasswordCopied",
+   "value": "Password copiata"
+  },
+  {
+   "name": "snackbarReactionSent",
+   "value": "Reazione %s inviata"
+  },
+  {
+   "name": "snackbarReportPhishingConfirmation",
+   "value": "Segnalato con successo"
+  },
+  {
+   "name": "snackbarReportPhishingError",
+   "value": "Si è verificato un errore durante la segnalazione. Riprova."
+  },
+  {
+   "name": "snackbarRestorationLaunched",
+   "value": "Avvio del restauro"
+  },
+  {
+   "name": "snackbarSaveInDraft",
+   "value": "Il tuo messaggio è stato salvato nelle bozze."
+  },
+  {
+   "name": "snackbarScheduleSaved",
+   "value": "Il messaggio verrà inviato il %s"
+  },
+  {
+   "name": "snackbarScheduling",
+   "value": "Il messaggio è in fase di programmazione"
+  },
+  {
+   "name": "snackbarSendCancelled",
+   "value": "Invio annullato"
+  },
+  {
+   "name": "snackbarSnoozeSuccess",
+   "value": "Riceverai un promemoria per questo messaggio %s"
+  },
+  {
+   "name": "snackbarSubjectCopiedToClipboard",
+   "value": "Soggetto copiato negli appunti"
+  },
+  {
+   "name": "snackbarThreadMoved",
+   "value": "Conversazione spostata in %s"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam",
+   "value": "Conversazione spostata in Spam e utente bloccato"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural",
+   "value": "Conversazioni spostate in Spam e utenti bloccati"
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMovedToSpam_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural",
+   "value": "Conversazioni spostate in %s"
+  },
+  {
+   "name": "snackbarThreadMoved_plural_2",
+   "value": ""
+  },
+  {
+   "name": "snackbarThreadMoved_plural_3",
+   "value": ""
+  },
+  {
+   "name": "snackbarUnsubscribeFailure",
+   "value": "Annullamento dell’iscrizione impossibile"
+  },
+  {
+   "name": "snackbarUnsubscribeSuccess",
+   "value": "Annullamento dell’iscrizione completato"
+  },
+  {
+   "name": "snoozeAlertTitle",
+   "value": "In attesa fino al: %s"
+  },
+  {
+   "name": "snoozedFolder",
+   "value": "In attesa"
+  },
+  {
+   "name": "socialNetworksFolder",
+   "value": "Social Network"
+  },
+  {
+   "name": "spamFolder",
+   "value": "Spam"
+  },
+  {
+   "name": "subjectTitle",
+   "value": "Oggetto:"
+  },
+  {
+   "name": "superCollapsedBlock",
+   "value": "Vedi tutti (%d)"
+  },
+  {
+   "name": "syncCalendarsAndContactsDescription",
+   "value": "Visualizza i contatti e il calendario direttamente dal dispositivo."
+  },
+  {
+   "name": "syncCalendarsAndContactsTitle",
+   "value": "Sincronizzazione di calendari e contatti"
+  },
+  {
+   "name": "syncTutorialCopyPasswordDescription",
+   "value": "Copia la password, che ti servirà per convalidare il passaggio successivo."
+  },
+  {
+   "name": "syncTutorialCopyPasswordTitle",
+   "value": "Copiare la password di convalida"
+  },
+  {
+   "name": "syncTutorialDownloadProfileDescription",
+   "value": "Per scaricare il profilo, fare clic su \"Download\" e poi autorizzare il download."
+  },
+  {
+   "name": "syncTutorialDownloadProfileTitle",
+   "value": "Scarica il profilo di configurazione"
+  },
+  {
+   "name": "syncTutorialInstallProfileStep1",
+   "value": "Nelle impostazioni, aprire la scheda \"Profilo scaricato\" e fare clic su installa."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep2",
+   "value": "Inserisci il codice: inserire il **codice PIN** del telefono."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep3",
+   "value": "Fai clic su **Installazione**."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep4",
+   "value": "Incolla la password di convalida **due volte**: una per i calendari e una per le rubriche."
+  },
+  {
+   "name": "syncTutorialInstallProfileStep5",
+   "value": "Torna all’applicazione Mail."
+  },
+  {
+   "name": "syncTutorialInstallProfileTip",
+   "value": "Digita \"Profilo scaricato\" nella ricerca delle impostazioni per trovare facilmente la scheda!"
+  },
+  {
+   "name": "syncTutorialInstallProfileTitle",
+   "value": "Installare il profilo"
+  },
+  {
+   "name": "syncTutorialStepCount",
+   "value": "%1$d di %2$d"
+  },
+  {
+   "name": "tfa_buttonApprove",
+   "value": "Approvare"
+  },
+  {
+   "name": "tfa_buttonDeny",
+   "value": "Negare"
+  },
+  {
+   "name": "tfa_buttonEditPassword",
+   "value": "Modifica della password"
+  },
+  {
+   "name": "tfa_twoFactorAuthAlreadyProcessedErrorTitle",
+   "value": "Questa richiesta è già stata elaborata"
+  },
+  {
+   "name": "tfa_twoFactorAuthCheckOriginDescription",
+   "value": "Non hai avviato tu questa azione?\nControlla i tuoi dispositivi attivi e disconnetti quelli che non riconosci."
+  },
+  {
+   "name": "tfa_twoFactorAuthConfirmationDescription",
+   "value": "Confermando questa connessione, autorizzi questo dispositivo ad accedere al tuo account Infomaniak."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedDescription",
+   "value": "È stato rifiutato un tentativo di connessione. Per proteggere il vostro account, cambiate la password.\n\nSe siete voi la fonte di questo tentativo, provate ad accedere di nuovo."
+  },
+  {
+   "name": "tfa_twoFactorAuthConnectionRejectedTitle",
+   "value": "Connessione rifiutata"
+  },
+  {
+   "name": "tfa_twoFactorAuthDeviceLabel",
+   "value": "Dispositivo"
+  },
+  {
+   "name": "tfa_twoFactorAuthExpiredErrorTitle",
+   "value": "Questa richiesta di connessione è scaduta"
+  },
+  {
+   "name": "tfa_twoFactorAuthGenericErrorDescription",
+   "value": "Impossibile completare l’operazione.\nRiprova."
+  },
+  {
+   "name": "tfa_twoFactorAuthJustNowLabel",
+   "value": "Ora"
+  },
+  {
+   "name": "tfa_twoFactorAuthLocationLabel",
+   "value": "Luogo"
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorDescription",
+   "value": "Impossibile completare l’operazione.\nControllare la connessione e riprovare."
+  },
+  {
+   "name": "tfa_twoFactorAuthNoNetworkErrorTitle",
+   "value": "Nessuna rete"
+  },
+  {
+   "name": "tfa_twoFactorAuthTryingToLogInTitle",
+   "value": "Stai cercando di accedere?"
+  },
+  {
+   "name": "tfa_twoFactorAuthWhenLabel",
+   "value": "Quando"
+  },
+  {
+   "name": "thisAfternoon",
+   "value": "Questo pomeriggio"
+  },
+  {
+   "name": "thisEvening",
+   "value": "Questa sera"
+  },
+  {
+   "name": "threadListEmptyFolderAlertDescription",
+   "value": "Sei sicuro di voler eliminare definitivamente tutti i messaggi in questa cartella?"
+  },
+  {
+   "name": "threadListEmptySpamButton",
+   "value": "Cartella Spam vuota"
+  },
+  {
+   "name": "threadListEmptyTrashButton",
+   "value": "Svuota il cestino"
+  },
+  {
+   "name": "threadListHeaderLastUpdate",
+   "value": "Aggiornato %s"
+  },
+  {
+   "name": "threadListHeaderUnreadCount",
+   "value": "%s non letto"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural",
+   "value": "%s non letti"
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_2",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUnreadCount_plural_3",
+   "value": ""
+  },
+  {
+   "name": "threadListHeaderUpdating",
+   "value": "Recupero in corso"
+  },
+  {
+   "name": "threadListSectionLastWeek",
+   "value": "La scorsa settimana"
+  },
+  {
+   "name": "threadListSectionThisMonth",
+   "value": "Questo mese"
+  },
+  {
+   "name": "threadListSectionThisWeek",
+   "value": "Questa settimana"
+  },
+  {
+   "name": "threadListSectionToday",
+   "value": "Oggi"
+  },
+  {
+   "name": "threadListSpamHint",
+   "value": "I messaggi che sono rimasti nella cartella spam per più di 30 giorni saranno eliminati automaticamente."
+  },
+  {
+   "name": "threadListTrashHint",
+   "value": "I messaggi rimasti nel cestino per più di 30 giorni saranno automaticamente eliminati."
+  },
+  {
+   "name": "toTitle",
+   "value": "A:"
+  },
+  {
+   "name": "tomorrowMorning",
+   "value": "Domani mattina"
+  },
+  {
+   "name": "tooManyRecipients",
+   "value": "Non è possibile aggiungere questo indirizzo perché è stato raggiunto il limite di destinatari"
+  },
+  {
+   "name": "translationTargetSameAsSource",
+   "value": "Questo messaggio è già nella tua lingua"
+  },
+  {
+   "name": "trashFolder",
+   "value": "Cestino"
+  },
+  {
+   "name": "unblockButton",
+   "value": "Sbloccare"
+  },
+  {
+   "name": "unknownDialogTitleExpeditor",
+   "value": "Spedizioniere sconosciuto"
+  },
+  {
+   "name": "unknownDialogTitleRecipient",
+   "value": "Destinatario sconosciuto"
+  },
+  {
+   "name": "unknownRecipientTitle",
+   "value": "(sconosciuto)"
+  },
+  {
+   "name": "unknownTag",
+   "value": "Sconosciuto"
+  },
+  {
+   "name": "unsubscribeButtonTitle",
+   "value": "Annulla iscrizione"
+  },
+  {
+   "name": "updateAvailableDescription",
+   "value": "Per vivere la migliore esperienza con Infomaniak Mail, ti consigliamo di aggiornare la tua applicazione."
+  },
+  {
+   "name": "updateAvailableTitle",
+   "value": "Aggiornamento disponibile!"
+  },
+  {
+   "name": "updateVersionDescription",
+   "value": "Per la tua sicurezza e per migliorare la tua esperienza, aggiorna il tuo dispositivo."
+  },
+  {
+   "name": "updateVersionTitle",
+   "value": "L’esperienza potrebbe essere degradata perché il dispositivo non è aggiornato"
+  },
+  {
+   "name": "urlEntryTitle",
+   "value": "Crea un collegamento ipertestuale"
+  },
+  {
+   "name": "urlPlaceholder",
+   "value": "URL"
+  },
+  {
+   "name": "urlUserReportiOS",
+   "value": "https://feedback.userreport.com/b0fada78-1555-4c59-abad-423e887534d5/"
+  },
+  {
+   "name": "usernameTitle",
+   "value": "Nome utente"
+  },
+  {
+   "name": "vc_buttonLater",
+   "value": "Più tardi"
+  },
+  {
+   "name": "vc_updateAvailableDescription",
+   "value": "Per un'esperienza ottimale, si consiglia di aggiornare l'applicazione."
+  },
+  {
+   "name": "vc_updateAvailableTitle",
+   "value": "Aggiornamento disponibile!"
+  },
+  {
+   "name": "vc_updateRequiredButton",
+   "value": "Aggiorna"
+  },
+  {
+   "name": "vc_updateRequiredDescription",
+   "value": "La versione dell’applicazione in uso non è più supportata.\nInstalla la versione più recente e approfitta degli ultimi miglioramenti e delle nuove funzionalità."
+  },
+  {
+   "name": "vc_updateRequiredTitle",
+   "value": "Aggiornamento richiesto"
+  },
+  {
+   "name": "warningEventHasPassed",
+   "value": "Questo evento è già passato"
+  },
+  {
+   "name": "warningEventIsCancelled",
+   "value": "Questo evento è stato cancellato"
+  },
+  {
+   "name": "warningNotificationsDisabledButton",
+   "value": "Abilitarli nelle impostazioni"
+  },
+  {
+   "name": "warningNotificationsDisabledDescription",
+   "value": "ATTENZIONE: le notifiche push sono disattivate."
+  },
+  {
+   "name": "workInProgressTitle",
+   "value": "Disponibile a breve"
+  },
+  {
+   "name": "buttonSave",
+   "value": "Salva"
+  }
+ ]
+}

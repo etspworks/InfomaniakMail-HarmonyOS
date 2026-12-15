@@ -1,0 +1,445 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d załącznik"
+    },
+    {
+     "quantity": "few",
+     "value": "%d załączniki"
+    },
+    {
+     "quantity": "many",
+     "value": "%d załączników"
+    },
+    {
+     "quantity": "other",
+     "value": "%d załącznika"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Moje konto"
+    },
+    {
+     "quantity": "few",
+     "value": "Moje konta"
+    },
+    {
+     "quantity": "many",
+     "value": "Moje konta"
+    },
+    {
+     "quantity": "other",
+     "value": "Moje konta"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Szyfrowanie nie jest obsługiwane przez %d odbiorcę."
+    },
+    {
+     "quantity": "few",
+     "value": "Szyfrowanie nie jest obsługiwane przez %d odbiorców."
+    },
+    {
+     "quantity": "many",
+     "value": "Szyfrowanie nie jest obsługiwane przez %d odbiorców."
+    },
+    {
+     "quantity": "other",
+     "value": "Szyfrowanie nie jest obsługiwane przez %d odbiorców."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d plik wysłany przez SwissTransfer"
+    },
+    {
+     "quantity": "few",
+     "value": "%d pliki wysłane przez SwissTransfer"
+    },
+    {
+     "quantity": "many",
+     "value": "%d plików wysłanych przez SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d plików wysłanych przez SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Kontynuuj z tym kontem"
+    },
+    {
+     "quantity": "few",
+     "value": "Kontynuuj z tymi kontami"
+    },
+    {
+     "quantity": "many",
+     "value": "Kontynuuj z tymi kontami"
+    },
+    {
+     "quantity": "other",
+     "value": "Kontynuuj z tymi kontami"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Wybrano %d konto"
+    },
+    {
+     "quantity": "few",
+     "value": "Wybrano %d konta"
+    },
+    {
+     "quantity": "many",
+     "value": "Wybrano %d kont"
+    },
+    {
+     "quantity": "other",
+     "value": "Wybrano %d kont"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Zablokowana skrzynka pocztowa"
+    },
+    {
+     "quantity": "few",
+     "value": "Zablokowane skrzynki pocztowe"
+    },
+    {
+     "quantity": "many",
+     "value": "Zablokowanych skrzynek pocztowych"
+    },
+    {
+     "quantity": "other",
+     "value": "Zablokowanych skrzynek pocztowych"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Usuń %d wiadomość"
+    },
+    {
+     "quantity": "few",
+     "value": "Usuń %d wiadomości"
+    },
+    {
+     "quantity": "many",
+     "value": "Usuń %d wiadomości"
+    },
+    {
+     "quantity": "other",
+     "value": "Usuń %d wiadomości"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Wybrano %d"
+    },
+    {
+     "quantity": "few",
+     "value": "Wybrano %d"
+    },
+    {
+     "quantity": "many",
+     "value": "Wybrano %d"
+    },
+    {
+     "quantity": "other",
+     "value": "Wybrano %d"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Jeśli ta wiadomość próbuje wykradać wrażliwe informacje (hasło, dane bankowe itp.) i/lub podszywa się pod rozpoznawaną tożsamość, to jest to phishing.\n\nZgłaszając ją nam, przyspieszasz wykrywanie niebezpiecznych wiadomości dla wszystkich naszych użytkowników.\n\nZgłoszenie zostanie wysłane do naszego zespołu bezpieczeństwa w celu analizy i podjęcia działań. Wiadomość zostanie również automatycznie przeniesiona do folderu spam."
+    },
+    {
+     "quantity": "few",
+     "value": "Jeśli te wiadomości próbują wykradać wrażliwe informacje (hasła, dane bankowe itp.) i/lub podszywają się pod rozpoznawane tożsamości, to jest to phishing.\n\nZgłaszając je nam, przyspieszasz wykrywanie niebezpiecznych wiadomości dla wszystkich naszych użytkowników.\n\nZgłoszenia zostaną wysłane do naszego zespołu bezpieczeństwa w celu analizy i podjęcia działań. Wiadomości zostaną również automatycznie przeniesione do folderu spam."
+    },
+    {
+     "quantity": "many",
+     "value": "Jeśli te wiadomości próbują wykradać wrażliwe informacje (hasła, dane bankowe itp.) i/lub podszywają się pod rozpoznawane tożsamości, to jest to phishing.\n\nZgłaszając je nam, przyspieszasz wykrywanie niebezpiecznych wiadomości dla wszystkich naszych użytkowników.\n\nZgłoszenia zostaną wysłane do naszego zespołu bezpieczeństwa w celu analizy i podjęcia działań. Wiadomości zostaną również automatycznie przeniesione do folderu spam."
+    },
+    {
+     "quantity": "other",
+     "value": "Jeśli te wiadomości próbują wykradać wrażliwe informacje (hasła, dane bankowe itp.) i/lub podszywają się pod rozpoznawane tożsamości, to jest to phishing.\n\nZgłaszając je nam, przyspieszasz wykrywanie niebezpiecznych wiadomości dla wszystkich naszych użytkowników.\n\nZgłoszenia zostaną wysłane do naszego zespołu bezpieczeństwa w celu analizy i podjęcia działań. Wiadomości zostaną również automatycznie przeniesione do folderu spam."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ta rozmowa zostanie usunięta, a wszystkie zaplanowane dostawy zostaną anulowane."
+    },
+    {
+     "quantity": "few",
+     "value": "Te rozmowy zostaną usunięte, a wszystkie zaplanowane dostawy zostaną anulowane."
+    },
+    {
+     "quantity": "many",
+     "value": "Te rozmowy zostaną usunięte, a wszystkie zaplanowane dostawy zostaną anulowane."
+    },
+    {
+     "quantity": "other",
+     "value": "Te rozmowy zostaną usunięte, a wszystkie zaplanowane dostawy zostaną anulowane."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Nadawca pomyślnie dodany do czarnej listy"
+    },
+    {
+     "quantity": "few",
+     "value": "Nadawcy pomyślnie dodani do czarnej listy"
+    },
+    {
+     "quantity": "many",
+     "value": "Nadawców pomyślnie dodanych do czarnej listy"
+    },
+    {
+     "quantity": "other",
+     "value": "Nadawców pomyślnie dodanych do czarnej listy"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Konwersacja usunięta"
+    },
+    {
+     "quantity": "few",
+     "value": "Konwersacje usunięte"
+    },
+    {
+     "quantity": "many",
+     "value": "Konwersacji usuniętych"
+    },
+    {
+     "quantity": "other",
+     "value": "Konwersacji usuniętych"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Przypomnienie anulowane. Twoja wiadomość wróciła do skrzynki odbiorczej"
+    },
+    {
+     "quantity": "few",
+     "value": "Przypomnienia anulowane. Twoje wiadomości wróciły do skrzynki odbiorczej"
+    },
+    {
+     "quantity": "many",
+     "value": "Przypomnień anulowanych. Twoje wiadomości wróciły do skrzynki odbiorczej"
+    },
+    {
+     "quantity": "other",
+     "value": "Przypomnień anulowanych. Twoje wiadomości wróciły do skrzynki odbiorczej"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ta konwersacja nie będzie już wstrzymana i zostanie zarchiwizowana"
+    },
+    {
+     "quantity": "few",
+     "value": "Te konwersacje nie będą już wstrzymane i zostaną zarchiwizowane"
+    },
+    {
+     "quantity": "many",
+     "value": "Tych konwersacji nie będzie już wstrzymanych i zostaną zarchiwizowane"
+    },
+    {
+     "quantity": "other",
+     "value": "Tych konwersacji nie będzie już wstrzymanych i zostaną zarchiwizowane"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ta konwersacja nie będzie już wstrzymana i zostanie usunięta"
+    },
+    {
+     "quantity": "few",
+     "value": "Te konwersacje nie będą już wstrzymane i zostaną usunięte"
+    },
+    {
+     "quantity": "many",
+     "value": "Tych konwersacji nie będzie już wstrzymanych i zostaną usunięte"
+    },
+    {
+     "quantity": "other",
+     "value": "Tych konwersacji nie będzie już wstrzymanych i zostaną usunięte"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Ta konwersacja nie będzie już wstrzymana i zostanie przeniesiona"
+    },
+    {
+     "quantity": "few",
+     "value": "Te konwersacje nie będą już wstrzymane i zostaną przeniesione"
+    },
+    {
+     "quantity": "many",
+     "value": "Tych konwersacji nie będzie już wstrzymanych i zostaną przeniesione"
+    },
+    {
+     "quantity": "other",
+     "value": "Tych konwersacji nie będzie już wstrzymanych i zostaną przeniesione"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Minutę temu"
+    },
+    {
+     "quantity": "few",
+     "value": "%d minuty temu"
+    },
+    {
+     "quantity": "many",
+     "value": "%d minut temu"
+    },
+    {
+     "quantity": "other",
+     "value": "%d minut temu"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Czy na pewno chcesz trwale usunąć tę konwersację?"
+    },
+    {
+     "quantity": "few",
+     "value": "Czy na pewno chcesz trwale usunąć te konwersacje?"
+    },
+    {
+     "quantity": "many",
+     "value": "Czy na pewno chcesz trwale usunąć te konwersacje?"
+    },
+    {
+     "quantity": "other",
+     "value": "Czy na pewno chcesz trwale usunąć te konwersacje?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Usuń %d konwersację"
+    },
+    {
+     "quantity": "few",
+     "value": "Usuń %d konwersacje"
+    },
+    {
+     "quantity": "many",
+     "value": "Usuń %d konwersacji"
+    },
+    {
+     "quantity": "other",
+     "value": "Usuń %d konwersacji"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Moje konto"
+    },
+    {
+     "quantity": "few",
+     "value": "Moje konta"
+    },
+    {
+     "quantity": "many",
+     "value": "Moich kont"
+    },
+    {
+     "quantity": "other",
+     "value": "Moich kont"
+    }
+   ]
+  }
+ ]
+}

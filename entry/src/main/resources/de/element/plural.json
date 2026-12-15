@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d Anhang"
+    },
+    {
+     "quantity": "other",
+     "value": "%d Anhänge"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mein Konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Meine Konten"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Die Verschlüsselung wird von %d Empfänger nicht unterstützt."
+    },
+    {
+     "quantity": "other",
+     "value": "Die Verschlüsselung wird von %d Empfängern nicht unterstützt."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d Datei gesendet von SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d Dateien gesendet von SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Weiter mit diesem Konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Weiter mit diesen Konten"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d Konto ausgewählt"
+    },
+    {
+     "quantity": "other",
+     "value": "%d Konten ausgewählt"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Blockierte E-Mail-Adresse"
+    },
+    {
+     "quantity": "other",
+     "value": "Gesperrte Mailadressen"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d Nachricht löschen"
+    },
+    {
+     "quantity": "other",
+     "value": "%d Nachrichten löschen"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d ausgewählt"
+    },
+    {
+     "quantity": "other",
+     "value": "%d ausgewählt"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Wenn diese Nachricht versucht, vertrauliche Informationen (Passwort, Bankdaten usw.) zu stehlen und/oder sich als eine anerkannte Identität ausgibt, handelt es sich um Phishing.\n\nIndem Sie uns diese Nachricht melden, können Sie die Erkennung gefährlicher Nachrichten für alle unsere Nutzer beschleunigen.\n\nDie Meldung wird an unser Sicherheitsteam weitergeleitet, das sie analysiert und Massnahmen ergreift. Die E-Mail wird ausserdem automatisch in Ihren Spam-Ordner verschoben."
+    },
+    {
+     "quantity": "other",
+     "value": "Wenn diese Nachrichten versuchen, vertrauliche Informationen (Passwörter, Bankdaten usw.) zu stehlen und/oder sich als anerkannte Identitäten ausgeben, handeln es sich um Phishing.\n\nIndem Sie uns diese Nachrichten melden, können Sie die Erkennung gefährlicher Nachrichten für alle unsere Nutzer beschleunigen.\n\nDie Meldungen werden an unser Sicherheitsteam weitergeleitet, das sie analysiert und Massnahmen ergreift. Die E-Mails werden ausserdem automatisch in Ihre Spam-Ordner verschoben."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Diese Konversation wird gelöscht und alle geplanten Lieferungen werden storniert."
+    },
+    {
+     "quantity": "other",
+     "value": "Diese Konversationen werden gelöscht und alle geplanten Lieferungen werden storniert."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Absender erfolgreich auf die schwarze Liste gesetzt"
+    },
+    {
+     "quantity": "other",
+     "value": "Erfolgreich auf die schwarze Liste gesetzte Absender"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Konversation gelöscht"
+    },
+    {
+     "quantity": "other",
+     "value": "Konversationen gelöscht"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Erinnerung storniert. Ihre Nachricht ist zurück in Ihrem Posteingang"
+    },
+    {
+     "quantity": "other",
+     "value": "Erinnerungen storniert. Ihre Nachrichten sind zurück in Ihrem Posteingang"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Diese Unterhaltung wird nicht länger verschoben und wird archiviert"
+    },
+    {
+     "quantity": "other",
+     "value": "Diese Unterhaltungen werden nicht länger verschoben und werden archiviert"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Diese Unterhaltung wird nicht länger verschoben und wird gelöscht"
+    },
+    {
+     "quantity": "other",
+     "value": "Diese Unterhaltungen werden nicht länger verschoben und werden gelöscht"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Diese Unterhaltung wird nicht länger verschoben und wird nun bewegt"
+    },
+    {
+     "quantity": "other",
+     "value": "Diese Unterhaltungen werden nicht länger verschoben und werden nun bewegt"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "vor einer Minute"
+    },
+    {
+     "quantity": "other",
+     "value": "vor %d Minuten"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Sind Sie sicher, dass Sie diese Konversation endgültig löschen wollen?"
+    },
+    {
+     "quantity": "other",
+     "value": "Sind Sie sicher, dass Sie diese Konversationen endgültig löschen wollen?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d Konversation löschen"
+    },
+    {
+     "quantity": "other",
+     "value": "%d Konversationen löschen"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Mein Konto"
+    },
+    {
+     "quantity": "other",
+     "value": "Meine Konten"
+    }
+   ]
+  }
+ ]
+}

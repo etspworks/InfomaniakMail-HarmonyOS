@@ -1,0 +1,277 @@
+{
+ "plural": [
+  {
+   "name": "attachmentQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d anexo"
+    },
+    {
+     "quantity": "other",
+     "value": "%d anexos"
+    }
+   ]
+  },
+  {
+   "name": "core_myAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "A minha conta"
+    },
+    {
+     "quantity": "other",
+     "value": "As minhas contas"
+    }
+   ]
+  },
+  {
+   "name": "encryptedMessageIncompleteUser",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "A encriptação não é suportada por %d destinatário."
+    },
+    {
+     "quantity": "other",
+     "value": "A encriptação não é suportada por %d destinatários."
+    }
+   ]
+  },
+  {
+   "name": "fileQuantity",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d ficheiro enviado via SwissTransfer"
+    },
+    {
+     "quantity": "other",
+     "value": "%d ficheiros enviados via SwissTransfer"
+    }
+   ]
+  },
+  {
+   "name": "ial_buttonContinueWithAccounts",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Continuar com esta conta"
+    },
+    {
+     "quantity": "other",
+     "value": "Continuar com estas contas"
+    }
+   ]
+  },
+  {
+   "name": "ial_selectedAccountCountLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d conta selecionada"
+    },
+    {
+     "quantity": "other",
+     "value": "%d contas selecionadas"
+    }
+   ]
+  },
+  {
+   "name": "lockedMailboxTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Caixa de correio bloqueada"
+    },
+    {
+     "quantity": "other",
+     "value": "Caixas de correio bloqueadas"
+    }
+   ]
+  },
+  {
+   "name": "messageDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Eliminar %d mensagem"
+    },
+    {
+     "quantity": "other",
+     "value": "Eliminar %d mensagens"
+    }
+   ]
+  },
+  {
+   "name": "multipleSelectionCount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "%d selecionado"
+    },
+    {
+     "quantity": "other",
+     "value": "%d selecionados"
+    }
+   ]
+  },
+  {
+   "name": "reportPhishingDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Se esta mensagem tentar roubar informações sensíveis (palavra-passe, dados bancários, etc.) e/ou usurpar uma identidade reconhecida, trata-se de phishing.\n\nAo reportá-la, acelera a deteção de mensagens perigosas para todos os nossos utilizadores.\n\nO reporte será enviado à nossa equipa de segurança para análise e ação. O e-mail também será automaticamente movido para a sua pasta de spam."
+    },
+    {
+     "quantity": "other",
+     "value": "Se estas mensagens tentarem roubar informações sensíveis (palavras-passe, dados bancários, etc.) e/ou usurparem identidades reconhecidas, tratam-se de phishing.\n\nAo reportá-las, acelera a deteção de mensagens perigosas para todos os nossos utilizadores.\n\nOs reportes serão enviados à nossa equipa de segurança para análise e ação. Os e-mails também serão automaticamente movidos para a sua pasta de spam."
+    }
+   ]
+  },
+  {
+   "name": "scheduleDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversa será apagada e todas as entregas programadas serão canceladas."
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversas serão apagadas e todas as entregas programadas serão canceladas."
+    }
+   ]
+  },
+  {
+   "name": "snackbarSenderBlacklisted",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Remetente colocado na lista negra com sucesso"
+    },
+    {
+     "quantity": "other",
+     "value": "Remetentes colocados na lista negra com sucesso"
+    }
+   ]
+  },
+  {
+   "name": "snackbarThreadDeletedPermanently",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Conversa eliminada"
+    },
+    {
+     "quantity": "other",
+     "value": "Conversas eliminadas"
+    }
+   ]
+  },
+  {
+   "name": "snackbarUnsnoozeSuccess",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Lembrete cancelado. A sua mensagem voltou para a caixa de entrada"
+    },
+    {
+     "quantity": "other",
+     "value": "Lembretes cancelados. As suas mensagens voltaram para a caixa de entrada"
+    }
+   ]
+  },
+  {
+   "name": "snoozeArchiveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversa já não estará adiada e será arquivada"
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversas já não estarão adiadas e serão arquivadas"
+    }
+   ]
+  },
+  {
+   "name": "snoozeDeleteConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversa já não estará adiada e será eliminada"
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversas já não estarão adiadas e serão eliminadas"
+    }
+   ]
+  },
+  {
+   "name": "snoozeMoveConfirmAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Esta conversa já não estará adiada e será movida"
+    },
+    {
+     "quantity": "other",
+     "value": "Estas conversas já não estarão adiadas e serão movidas"
+    }
+   ]
+  },
+  {
+   "name": "tfa_twoFactorAuthMinutesAgoLabel",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Há um minuto"
+    },
+    {
+     "quantity": "other",
+     "value": "Há %d minutos"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertDescription",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Tem a certeza de que deseja eliminar esta conversa permanentemente?"
+    },
+    {
+     "quantity": "other",
+     "value": "Tem a certeza de que deseja eliminar estas conversas permanentemente?"
+    }
+   ]
+  },
+  {
+   "name": "threadListDeletionConfirmationAlertTitle",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "Eliminar %d conversa"
+    },
+    {
+     "quantity": "other",
+     "value": "Eliminar %d conversas"
+    }
+   ]
+  },
+  {
+   "name": "titleMyAccount",
+   "value": [
+    {
+     "quantity": "one",
+     "value": "A minha conta"
+    },
+    {
+     "quantity": "other",
+     "value": "As minhas contas"
+    }
+   ]
+  }
+ ]
+}
